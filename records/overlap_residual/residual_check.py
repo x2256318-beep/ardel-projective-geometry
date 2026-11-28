@@ -4,6 +4,7 @@
 (a) 残り r(χ) = 𝔀(χ)/∏_p ε_p と (−i)^a の差（法 N ≤ 120 の原始指標すべて）。
 (b) 端点 1「∏_p ε_p = 1（残りが全体と一致、ε_∞ = 𝔀）」になる原始指標の数と、そのときの 𝔀 の値。
 (c) 端点 2「N ∣ 24」：𝔀(χ) と残り r(χ)。
+(e) U_N = I となる N（N ≤ 120）。U_N = Σ_χ phaseA1(χ)·P_χ、phaseA1(χ) = 𝔀(χ*)（PAG258 `UA1`）なので、U_N = I ⇔ 導手が N を割る原始指標すべてで 𝔀 = 1（導手 1 の自明な指標は 𝔀 = 1（PAG258）、導手 2 の原始指標はない）。2026-11-29、統合照合 XIX の中 1 を受けて足した。
 (d) 作用素として：分岐素点の J_p∘F_p は幅 e ≥ 1 の平行移動（恒等にならない）、不分岐素点の記号 σ(z) は恒等的に 1 ではない（段 9 のログの再掲。ここでは計算しない）。
 """
 import cmath, math, itertools
@@ -63,3 +64,17 @@ print(f"(a) 原始指標 {len(res)} 個（法 3〜120）：残り r と (−i)^a
 print(f"(b) ∏ε_p = 1 となる原始指標 {len(end1)} 個。そのときの (法, a, 𝔀) の例：", [(N,a,round(W.real,6)+1j*round(W.imag,6)) for N,a,W in end1[:8]])
 print(f"    𝔀 の値の集合：", sorted({(round(W.real,6),round(W.imag,6)) for _,_,W in end1}))
 print("(c) N ∣ 24 の原始指標：", [(N,a,round(W.real,6)+1j*round(W.imag,6),round(r.real,6)+1j*round(r.imag,6)) for N,a,W,r in end2])
+
+bad=set()
+for N in range(3,121):
+    f=factor(N); mods=[p**k for p,k in f.items()]
+    if any(len(prims(q))==0 for q in mods): continue
+    for combo in itertools.product(*[prims(q) for q in mods]):
+        chi={u:np.prod([c[u%q] for c,q in zip(combo,mods)]) for u in units(N)}
+        a=0 if abs(chi[N-1]-1)<1e-8 else 1
+        W=sum(chi[u]*e(u/N) for u in chi)/((1j)**a*math.sqrt(N))
+        if abs(W-1)>1e-8: bad.add(N); break
+good=[N for N in range(1,121) if not any(N%f==0 for f in bad)]
+print(f"(e) 𝔀 ≠ 1 の原始指標を持つ導手の最小の 10 個：{sorted(bad)[:10]}")
+print(f"    U_N = I となる N（1 ≤ N ≤ 120）：{good}（24 の約数は {[d for d in range(1,25) if 24%d==0]}）")
+print("(d) スクリプトは計算しない（段 9 のログの再掲。ログの (d) の行は手で書き足したもの）。")

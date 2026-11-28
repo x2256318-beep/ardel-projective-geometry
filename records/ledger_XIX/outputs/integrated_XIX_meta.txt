@@ -1,0 +1,7 @@
+統合照合 XIX
+開始 2026-11-29 08:03:12
+終了 2026-11-29 08:07:41（通知の受信時刻）
+所要 259.8 秒（エージェントの報告）、ツール 10 回
+種類 general-purpose、背景実行
+依頼文 records/ledger_XIX/integrated/request_XIX.md（全文）
+入力 records/ledger_XIX/integrated/input_XIX.md（986 行）
