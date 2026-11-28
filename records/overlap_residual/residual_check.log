@@ -4,4 +4,4 @@
 (c) N ∣ 24 の原始指標： [(3, 1, np.complex128(1+0j), np.complex128(-1j)), (4, 1, np.complex128(1+0j), np.complex128(-1j)), (8, 0, np.complex128(1+0j), np.complex128(1+0j)), (8, 1, np.complex128(1+0j), np.complex128(-1j)), (12, 0, np.complex128(1+0j), np.complex128(1+0j)), (24, 1, np.complex128(1+0j), np.complex128(-1j)), (24, 0, np.complex128(1+0j), np.complex128(1+0j))]
 (e) 𝔀 ≠ 1 の原始指標を持つ導手の最小の 10 個：[5, 7, 9, 11, 13, 15, 16, 17, 19, 20]
     U_N = I となる N（1 ≤ N ≤ 120）：[1, 2, 3, 4, 6, 8, 12, 24]（24 の約数は [1, 2, 3, 4, 6, 8, 12, 24]）
-(d) スクリプトは計算しない（段 9 のログの再掲。ログの (d) の行は手で書き足したもの）。
+(d) スクリプトは計算しない（段 9 のログ records/toy_origin/stage9/padic_axis.log の (a)・(b) を参照。旧ログ（コミット c3552b2）の (d) の行は手で書き足したものだった）。

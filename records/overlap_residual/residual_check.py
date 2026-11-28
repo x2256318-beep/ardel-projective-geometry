@@ -77,4 +77,4 @@ for N in range(3,121):
 good=[N for N in range(1,121) if not any(N%f==0 for f in bad)]
 print(f"(e) 𝔀 ≠ 1 の原始指標を持つ導手の最小の 10 個：{sorted(bad)[:10]}")
 print(f"    U_N = I となる N（1 ≤ N ≤ 120）：{good}（24 の約数は {[d for d in range(1,25) if 24%d==0]}）")
-print("(d) スクリプトは計算しない（段 9 のログの再掲。ログの (d) の行は手で書き足したもの）。")
+print("(d) スクリプトは計算しない（段 9 のログ records/toy_origin/stage9/padic_axis.log の (a)・(b) を参照。旧ログ（コミット c3552b2）の (d) の行は手で書き足したものだった）。")
