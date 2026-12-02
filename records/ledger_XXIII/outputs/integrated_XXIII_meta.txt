@@ -1,0 +1,7 @@
+統合照合 XXIII
+開始 2026-12-02 21:07:57
+終了 2026-12-02 21:14:10（通知の受信時刻）
+所要 355.5 秒（通知の記録 duration_ms から。照合者は計測していない）、ツール 14 回
+種類 general-purpose、背景実行
+依頼文 records/ledger_XXIII/integrated/request_XXIII.md（全文）
+入力 records/ledger_XXIII/integrated/input_XXIII.md（§5 は依頼の後、照合の前に 1〜145 行に広げた）
