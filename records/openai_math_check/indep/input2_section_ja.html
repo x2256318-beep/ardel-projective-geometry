@@ -1,0 +1,62 @@
+<section id="openai">
+  <div class="sec-head">
+    <span class="no">ADDENDUM — OPENAI TENSOR GEOMETRY (UNREVIEWED)</span>
+    <h2>OpenAI『テンソルの漸近スペクトルにおけるユークリッド幾何』との比較</h2>
+    <p>OpenAI の公式リポジトリ <span class="mono">openai/math</span> に 2026-11-24 付で公開された原稿（86 ページ、著者表記は OpenAI、未公開の内部モデルの生成）と、その応用の原稿 2 本（行列積の指数 9/4、ひまわり）を、PAG と並べます。<strong>これらは検証済みの定理ではなく、未査読・未検証の主張として扱います。Lean 形式化は部分的で、無限次元ヒルベルト空間への拡張は形式化されていません。</strong>以下の確認は 2026-12-03 に、リポジトリのコミット <span class="mono">3344da5</span>（2026-11-24）について行いました。</p>
+  </div>
+
+  <div class="bc-box">
+    <h3>原稿の主張（本文の記述。証明は照合していない） <span class="badge b-prog">未査読の主張</span></h3>
+    <p>・<strong>定理 1.1（ユークリッドの価格）</strong>：任意の体 k と任意の実ヒルベルト空間 K について、添字を K の点（サイト）に置いたテンソルに「価格」H を割り当てる系がある。2 点を結ぶ 1 ビットの配線の価格はその距離に等しく、有限集合 S の全点で共有される q 値のラベル Δ<sub>S</sub>(q) の価格は W(S) log<sub>2</sub> q。ここで W(S) は凸包の平均幅（ガウス型、線分の長さが長さになる正規化：W(S) = √(2π) E max<sub>s∈S</sub>⟨g, s⟩）で、三角形なら周の半分。直径が正の各 S で、価格は Strassen の漸近スペクトルの点 F<sub>S</sub>（テンソル積で乗法的、直和で加法的、局所線形写像で増えない）の対数の定数倍になる。</p>
+    <p>・<strong>定理 5.3（強制）</strong>：ユークリッドの平坦（距離を実現する ℝ<sup>D</sup> の写し）の上では、共有ラベルの価格は平均幅に一意に決まる。<strong>定理 4.3</strong>：完備な測地的スペクトル空間は CAT(0)（非正曲率）。<strong>定理 1.2</strong>：すべての体の上に、すべての有限次元の平坦がある（背理法、第 II・III 部）。<strong>第 6 節</strong>：高次元の枠への集中で極限を取り、非可算次元を含む任意のヒルベルト空間の上の系を作る。</p>
+    <p>・<strong>応用（別原稿）</strong>：行列積の指数の下界 ω ≥ 9/4（上界 9/4 は既出とされる）と、Erdős–Rado のひまわり予想（花びらの数 r を固定し、底 B<sub>r</sub> が k によらない）。行列積の原稿は、ユークリッドの平坦から来る価格は比 2 を与え、9/4 に届くには別の幾何が要る（“A different geometry is needed to reach 9/4.”）と書き、臨界配置を腕の長さ 1 の三脚（tripod）としています。</p>
+  </div>
+
+  <div class="bc-box">
+    <h3>地位と、構築側が確かめたこと</h3>
+    <p>・<strong>リポジトリの位置づけ</strong>：README は原稿を「洗練された論文ではなく生の研究データ」とし、検証の段階がまちまちで、形式化されていない結果には問題がありうると書いている。最上位の結果のうち約 42% が形式化済み（2026-10-07 の時点で 300/719）。同日、符号の誤りで 3 本を撤回した記録がある（<span class="mono">history.md</span>）。</p>
+    <p>・<strong>Lean の範囲</strong>（<span class="mono">lean/docs/379.md</span>）：有限次元のユークリッド空間での価格の構成と、CAT(0) 空間の中の凸なユークリッドの区画で、対角の価格が同時凸であるときの平均幅の法則が形式化の範囲。<strong>無限次元ヒルベルト空間への拡張は形式化されていない</strong>（379.md の明記）。コードでは、平均幅の定理 <span class="mono">flatDiagonalLaw_chart</span> は同時凸性を仮定に取り、その仮定は別の定理 <span class="mono">rawDiagonalJointConvexity</span>（<span class="mono">BinaryJointConvexity.lean</span>）から供給される使われ方をしている（読んだ範囲）。<span class="mono">meanWidth</span> の定義は本文の式と同じ。</p>
+    <p>・<strong>読んだもの、しなかったこと</strong>：<span class="mono">SpectralBooks</span>（<span class="mono">.lean</span> 840 ファイル、84,747 行）と <span class="mono">Sunflower</span> のディレクトリをテキスト検索し、<span class="mono">sorry</span>・<span class="mono">axiom</span> は見つからなかった。ただし取得はリポジトリの一部だけで、この 2 つのディレクトリが import する名前空間のうち少なくとも 11 個（<span class="mono">OAI.LinearAlgebra.MatrixExponent</span>、<span class="mono">OAI.Geometry.HyperbolicGroups</span> など）は検索していない。Comparator が検査する依存の全体は覆っていない。Comparator の設定は許可する公理を <span class="mono">propext</span>・<span class="mono">Quot.sound</span>・<span class="mono">Classical.choice</span> の 3 つに限る。<strong>Lean のビルドと Comparator の実行はしていない。</strong>ひまわりの Comparator の文は k 一様族についての Erdős–Rado の標準形で、底 C を k と台集合より先に選ぶ量化の順序になっている（空虚でない）。行列積の文は除算なしの直線プログラムと多項式としての恒等式で ω を定める。</p>
+    <p>・<strong>食い違い</strong>（第 11 の型）：Lean の文書と Comparator の文は双対指数 α = 1/2 と長方形の指数の厳密な式を主張するが、行列積の原稿（111 ページ）の系 1.3 は <strong>1/2 ≤ α ≤ 2/3</strong> しか述べない。文として比べれば Lean の主張が原稿より強い。ただし量の定義が少し違う（原稿の α は n × n<sup>β</sup> の形で除算を許す回路、Lean は (N<sup>t</sup>, N, N) の形で除算なし。置換の対称性と双線形化で埋まると読めるが、厳密には別の量）。Lean の解の側（<span class="mono">ExactExponent.lean</span>）は <span class="mono">dual_exponent</span> を <span class="mono">MatrixExponent.omega_eq_and_rigidity</span> から導いており、原稿の内部の結果（剛性、命題 8.1）からの強化である可能性があるが、その依存先は取得しておらず確かめていない。主張された式は、指数関数が満たすべき必要条件を、無作為な 20 万点でどれも破らなかった（数値。必要条件であって十分条件ではない。6 条件のうち中身のある検査は劣加法性・単調性・因子の分割の 3 つで、対称性・同次性・入出力の大きさ以上は式の形から自動的に成り立つ。自明な上界 a+b+c と系 1.3 の下界 ¾(a+b+c) も破らなかった）。</p>
+    <p>・<strong>初等的な部分の数値</strong>：平均幅について、線分は長さ、三角形と正方形は周の半分、凸包の内部の点を足しても不変、を確かめた（2 次元は Cauchy の公式を通した数値積分。3 次元に埋めたモンテカルロは 3 桁まで一致）。</p>
+    <p>・<strong>構造の整合</strong>：Strassen の双対定理により、ω = 9/4 なら ⟨2,2,2⟩ での値が 2<sup>9/4</sup> のスペクトル点が要る。3 点のユークリッドの価格では、三角形の配線の価格は周 × log q、共有ラベルの率は周の半分なので、比は常に 2 になる。原稿自身の記述（上の応用の項）と合う。したがって 9/4 はユークリッドの原稿だけからは出ず、別原稿の非ユークリッドの段（三脚の排除）と圧縮の議論に依存する（確信度：高）。</p>
+    <p>・<strong>外部の状況</strong>（調べた範囲）：上界 9/4 は人間の研究者による解説と再証明がある（Amanov–van den Berg–Zuiddam、arXiv:2610.30054。Doğan–Lysikov–Sakabe–Walter、arXiv:2611.09716。どちらも行列積の原稿の文献表 [5]・[26] に載る）。下界については、代数的計算量の専門家による公開の評価は報告されておらず、Comparator の独立した実行も報告されていない（2026-12-01 時点の解説記事による）。</p>
+  </div>
+
+  <div class="tbl-wrap" style="margin-top:20px">
+    <table class="cmp oa">
+      <thead><tr><th scope="col">軸</th><th scope="col">OpenAI のテンソル幾何［未査読の主張］</th><th scope="col">PAG［著者の記述］</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">幾何の出どころ</th>
+          <td data-who="OpenAI">代数的な不変量（漸近スペクトルの点の対数＝価格）から距離が決まる。代数から強制されると主張されるのは、三角不等式と非正曲率（定理 4.3）と、ユークリッドの平坦の上での共有ラベルの価格（定理 5.3）。ユークリッドの距離を実現する系と平坦があることは、存在の主張（定理 1.1・1.2）</td>
+          <td data-who="PAG">著者の定義（確定事項）：点＝素数＋無限素点。「射影」は P¹ の上の貼り合わせ U の合成と読む（解釈の層、留保つき）</td></tr>
+        <tr><th scope="row">幾何の地位</th>
+          <td data-who="OpenAI">定理として主張され、有限次元の部分は Lean の範囲（ビルドは未確認）</td>
+          <td data-who="PAG">解釈の層。形式化されているのは有限レベルの対象（A<sub>N</sub> ＝ Terwilliger 代数 T(0)、有限レベルの P¹、<span class="mono">JH</span>、<span class="mono">rootNum</span> など、Part 262 まで）で、幾何の読みは形式化済みの定理ではない</td></tr>
+        <tr><th scope="row">連続体と完備化</th>
+          <td data-who="OpenAI">任意のヒルベルト空間（非可算次元を含む）を目標にし、極限で系を作る（原稿の第 6 節）。無限次元への拡張は未形式化（379.md）</td>
+          <td data-who="PAG">完備化（ℚ<sub>p</sub>、𝔸<sub>f</sub>、L²、ℝ など）は計算の道具として使い、有効な姿や目標としては書かない（構築側の補足、2026-11-28）。「解像度」と命題 3 は 2026-11-28 20:02 の著者の決定で構築から外し、記録としてだけ残す</td></tr>
+        <tr><th scope="row">一意性</th>
+          <td data-who="OpenAI">平坦の上で共有ラベルの価格は平均幅に一意に強制される（定理 5.3）</td>
+          <td data-who="PAG">U は赤道の上の作用素で、P¹ 全体には自然な条件だけでは一意に延びない（性質として記録）。重なりは、大域のねじれ 𝔀(χ) から素点の寄与を差し引いた残り（ε<sub>∞</sub> の側）として定義を配置した（2026-11-28 20:59、著者の決定）。残りが (−i)<sup>a</sup> になるのは構成から自明な一致で、A1 の導出ではない</td></tr>
+        <tr><th scope="row">幾何の役割</th>
+          <td data-who="OpenAI">下界の証明の機関。ただし 9/4 にはユークリッドでない配置が要る</td>
+          <td data-who="PAG">構築の目的そのもの（新しい幾何を作る）</td></tr>
+        <tr><th scope="row">検証の仕組み</th>
+          <td data-who="OpenAI">Comparator（許可公理 3 つ）、最上位の結果の約 42% が形式化、撤回の記録を公開。族 379 の Comparator の文は応用の結果のもので、ユークリッド幾何の原稿そのものの文はない</td>
+          <td data-who="PAG">Lean（sorry 0・<span class="mono">#print axioms</span>）、文脈なしのエージェントによる独立照合、既知／再導出／新規候補のラベル、台帳と停止規則</td></tr>
+        <tr><th scope="row">数学的な接点</th>
+          <td data-who="OpenAI">同じ族の別原稿が、有限アーベル群の Fourier 変換に Ω(n√log n) 個の 2 入力の線形ゲートが要ると主張（群の指数の位数の 1 の原始根を含み n が可逆な体の上で。379.md では Lean の範囲）</td>
+          <td data-who="PAG">PAG は ℤ/N 上の Fourier 型の変換（Hartley 核）を定義に使うが、計算量は扱わない。接点はこの 1 点で、PAG の内容には影響しない <span class="badge b-judge">判断</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="bc-box">
+    <h3>PAG にとっての含意 <span class="badge b-judge">判断</span></h3>
+    <p><strong>(a) 「幾何を代数から強制する」型の文。</strong>OpenAI の原稿の中心の 1 つは、代数の公理（乗法性・加法性・単調性）から、三角不等式と非正曲率が出て、ユークリッドの平坦を与えれば共有ラベルの価格が平均幅に一意に決まる、という形の主張です（距離の系と平坦の存在は別の存在の主張）。PAG の幾何の読み（重なり＝貼り合わせ U、2026-11-28 からは大域のねじれから素点の寄与を差し引いた残りとして配置、射影＝貼り合わせの合成）は、いまのところ形式文から一意に出る形にはなっていません（U の延長は一意でなく、重なりの残りが (−i)<sup>a</sup> になるのは構成から自明な一致）。PAG の解釈の層を測る物差しとして、「どの読みが形式化された公理から一意に出るか」を問う型は参考になります。</p>
+    <p><strong>(b) 完備化の側が未形式化であること。</strong>OpenAI でも、無限次元への極限の部分が形式化の外に残っています。PAG で、残余のある問いが A1 か完備化（無限素点の側）を通るという見立てと、形の上で似ています <span class="badge b-abs">観察</span>（確信度：低。2 つの例からの類推にすぎない）。なお PAG の「無限素点の中身」の問いは、2026-12-02 の著者の決定で「データとしては空」と閉じています。</p>
+    <p><strong>(c) 原稿と Lean の範囲のずれ。</strong>α の食い違いは、PAG の規則でいう形式文のずれ（第 11 の型）の例です（原稿と Lean が別の版から来たという工程のドリフト（第 9 の型）かどうかは、資料からは判断できません）。外部の主張を引くときも、原稿の文・Lean の文書・Comparator の文の 3 つを照らしてから書くことにします。</p>
+  </div>
+</section>
+

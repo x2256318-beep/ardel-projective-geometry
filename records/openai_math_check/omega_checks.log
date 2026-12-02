@@ -1,9 +1,8 @@
-violations out of 200000 : {1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0}
+violations out of 200000 : {1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0}
 omega=w(1,1,1)= 2.25
 alpha (grid)= 0.5
 w(1,1,2)= 3.125  w(1,1,0.5)= 2.0  w(1,1,0.75)= 2.0833333333333335
-published: omega<=2.371339 -> claim 2.25 needs a NEW upper bound (algorithm) and a NEW lower bound >2
-published: alpha>=0.321334 -> claim 0.5 needs a NEW upper-side improvement
+keys 7,8: trivial upper bound a+b+c; Corollary 1.3 lower bound (3/4)(a+b+c)
 (0, 0, 0) 0
 (1, 0, 0) 1
 (1, 1, 0) 2
