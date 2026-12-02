@@ -1,7 +1,7 @@
 統合照合 XX
 開始 2026-11-29 08:12:20
 終了 2026-11-29 08:15:46（通知の受信時刻）
-所要 196.1 秒（エージェントの報告）、ツール 8 回
+所要 196.1 秒（通知の記録 duration_ms から。2026-12-02 に出所を直した、統合照合 XXI の極低 1 と同じ件）、ツール 8 回
 種類 general-purpose、背景実行
 依頼文 records/ledger_XX/integrated/request_XX.md（全文）
 入力 records/ledger_XX/integrated/input_XX.md（938 行）

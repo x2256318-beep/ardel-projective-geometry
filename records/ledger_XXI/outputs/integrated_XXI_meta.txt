@@ -1,0 +1,7 @@
+統合照合 XXI
+開始 2026-12-02 19:27:39
+終了 2026-12-02 19:31:54（通知の受信時刻）
+所要 238.7 秒（通知の記録 duration_ms から。照合者の報告ではない）、ツール 6 回
+種類 general-purpose、背景実行
+依頼文 records/ledger_XXI/integrated/request_XXI.md（全文）
+入力 records/ledger_XXI/integrated/input_XXI.md（943 行）
