@@ -1,0 +1,7 @@
+統合照合 XXVI
+開始 2026-12-03 06:07:24
+終了 2026-12-03 06:11:58（通知の受信時刻）
+所要 252.2 秒（通知の記録 duration_ms から。照合者は約 4 分と書いた）、ツール 10 回
+種類 general-purpose、背景実行
+依頼文 records/ledger_XXVI/integrated/request_XXVI.md（全文）
+入力 records/ledger_XXVI/integrated/input_XXVI.md（697 行。頭書きの時刻「06:1x」は誤りで、実際の組み立ては 06:07 より前）
