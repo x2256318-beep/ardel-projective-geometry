@@ -1,0 +1,7 @@
+盲検の問いテスト K-D
+開始 2026-12-02 18:46:24
+終了 2026-12-02 18:51:12（通知の受信時刻）
+所要 255.2 秒（エージェントの報告）、ツール 12 回（Read 1、Bash 2、WebSearch 4、WebFetch 5）
+種類 general-purpose、背景実行
+依頼文 records/new_part_gate_20261202/prompt_blind.md
+注：照合者は文脈に CLAUDE.md が入っていたと申告した（S1・S2 とほぼ同じ内容と Burnol の文献を含む）。完全な盲検ではない。
