@@ -1,0 +1,7 @@
+統合照合 XXVII
+開始 2026-12-03 08:29:54
+終了 2026-12-03 08:32:56 ごろ（開始と duration_ms からの計算。integrated_XXVII_end.txt の 08:33:42 は構築側が記録を書いた時刻）
+所要 181.7 秒（通知の記録 duration_ms から。照合者は約 4 分と書いた）、ツール 4 回（通知の記録。照合者は 5 回と書いた）
+種類 general-purpose、背景実行
+依頼文 records/ledger_XXVII/integrated/request_XXVII.md（全文）
+入力 records/ledger_XXVII/integrated/input_XXVII.md（468 行。頭書きの時刻「08:3x」は誤りで、ファイルの更新時刻は 08:29:39。照合者の極低 6）
