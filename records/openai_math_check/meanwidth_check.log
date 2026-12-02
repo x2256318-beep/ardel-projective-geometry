@@ -1,0 +1,8 @@
+singleton -4.571618997709873e-16
+segment len 5: 5.00000000008233
+collinear 3 pts (len 5): 5.00000000008233
+triangle: W= 4.032247550918738  P/2= 4.03224755112299
+square: W= 1.999999999835506  P/2= 2.0
+triangle+interior pt: 4.032247550918738
+3D MC, segment len 2: 1.9968264981804573
+3D MC, triangle in plane z=0 (P/2=4.0322): 4.028895183749136
