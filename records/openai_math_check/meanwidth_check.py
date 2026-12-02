@@ -1,7 +1,8 @@
 """Numerical check of W(S)=sqrt(2pi) E max<g,s> (paper Sec.1; Lean def meanWidth):
 segment -> length, planar polygon -> half perimeter, inserting a point inside the
-hull leaves W unchanged, monotone under inclusion. Exact via Cauchy formula in 2D,
-Monte Carlo in 3D. Degenerate cases included (singleton, collinear)."""
+hull leaves W unchanged. 2D: numerical integration over angles through Cauchy's
+formula (E|g| * mean support function); 3D: Monte Carlo (agreement to ~3 digits).
+Monotonicity under inclusion is not tested. (Docstring corrected 2026-12-03.) Degenerate cases included (singleton, collinear)."""
 import numpy as np, math
 rng=np.random.default_rng(0)
 def W_mc(S,n=2_000_000):
