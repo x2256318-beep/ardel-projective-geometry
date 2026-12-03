@@ -1,0 +1,7 @@
+統合照合 XXVIII
+開始 2026-12-03 15:57:47
+終了 2026-12-03 16:04:42 ごろ（開始と duration_ms からの計算）
+所要 415.2 秒（通知の記録 duration_ms。照合者は約 15 分と書いた）、ツール 10 回（通知の記録。照合者は 9 回と書いた）
+種類 general-purpose、背景実行
+依頼文 records/ledger_XXVIII/integrated/request_XXVIII.md（全文）
+入力 records/ledger_XXVIII/integrated/input_XXVIII.md（763 行）
