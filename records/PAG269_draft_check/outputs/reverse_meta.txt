@@ -1,0 +1,13 @@
+形式文の逆翻訳（第 11 の型）1 回目
+開始 2026-12-03 17:37:51
+所要 210.8 秒（通知の記録 duration_ms）、ツール 4 回
+依頼文 records/PAG269_draft_check/prompt_reverse.md
+入力 definitions.lean・formal_statements.lean（1 回目の版）
+不備 構築側の切り出しの道具が最初の `:=` で文を切ったため、`UA1 (N := N)` を含む 8 件（主定理を含む）が途中で切れていた。照合者が指摘。
+
+形式文の逆翻訳（第 11 の型）2 回目
+開始 2026-12-03 17:42:17
+所要 278.0 秒（通知の記録 duration_ms）、ツール 5 回（通知の記録。照合者は Bash 6 回と申告）
+依頼文 records/PAG269_draft_check/prompt_reverse_v2.md
+入力 definitions.lean（PAG258 の phaseA1_of_isPrimitive・phaseA1_changeLevel・UA1_charU と PAG256 の isPrimitive_of_prime_of_ne_one の文、名前空間と変数の注を追記）・formal_statements_v2.lean（括弧の深さを見て最上位の := で切った版、33 件すべて全文）
+文脈 照合者の文脈に CLAUDE.md が入っていた。使ったのは「Part n = PAG(n+4)」の対応の 1 か所だけと申告。
