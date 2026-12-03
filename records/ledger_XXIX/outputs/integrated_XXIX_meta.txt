@@ -1,0 +1,8 @@
+統合照合 XXIX
+開始 2026-12-03 17:55:35
+終了 2026-12-03 18:02:16 ごろ（開始と duration_ms からの計算）
+所要 401.2 秒（通知の記録 duration_ms。照合者は約 20 分と申告）、ツール 12 回（通知の記録・照合者の申告とも）
+種類 general-purpose、背景実行
+依頼文 records/ledger_XXIX/integrated/request_XXIX.md（全文）
+入力 records/ledger_XXIX/integrated/input_XXIX.md（884 行）
+構築側の追計算（18:0x）：q = 5・m = t² + 2 の奇の指標 18 個はすべて W ≠ 1、偶の指標 5 個はすべて W = 1（records/UN24/ff_check.py の analyse）。U = I となる N（1 ≤ N ≤ 48）は、規約 T で {1,2,3,4,6,8,12,24}、素朴な位相 τ/√f で {1,2}、加法指標を共役にした規約で {1,2}。照合者の中 1・中 2 と一致。
