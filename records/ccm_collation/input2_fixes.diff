@@ -1,0 +1,118 @@
+diff --git a/docs/four-way-comparison.en.html b/docs/four-way-comparison.en.html
+index 9a36a25..f76a0a9 100644
+--- a/docs/four-way-comparison.en.html
++++ b/docs/four-way-comparison.en.html
+@@ -345,7 +345,7 @@
+     <p><strong>Precedents (each checked at abstract/introduction level only).</strong> Connes (1999), <em>Trace formula in noncommutative geometry and the zeros of the Riemann zeta function</em>, Selecta Math. (N.S.) 5: the explicit formulas as a trace formula on the noncommutative adele class space, with a Λ-cutoff and zeros read as an absorption spectrum. Connes–Consani (2023), <em>Spectral triples and ζ-cycles</em>, Enseign. Math. 69, 93–148: the canonical spectral triple of a circle of length L conditioned by eigenvectors (built from prolate spheroidal functions) of the Weil quadratic form. Connes–Consani–Moscovici (2025), <em>Zeta Spectral Triples</em>, arXiv:2511.22755: self-adjoint operators as rank-one perturbations of the scaling operator on [λ<sup>−1</sup>, λ] with <strong>periodic boundary conditions</strong>.</p>
+     <p><strong>Overlap.</strong> Cutting the ℝ<sub>&gt;0</sub> direction to a finite interval and building the end-gluing (boundary condition) into the operator is formally the same type as (4)'s Λ-cutoff and boundary unitary U. “Cut and glue at the boundary” therefore cannot by itself be claimed as PAG's novelty <span class="src">[judgement]</span>.</p>
+     <p><strong>Differences (per the author's description).</strong> (a) PAG fixes the phases of the boundary unitary on primitive characters by postulate A1 to Tate's local-constant values; the abstracts/introductions above show no element that postulates ε-factors as boundary phases (full texts not checked; confidence low–medium). (b) Aims differ: the Connes lineage seeks a spectral realization bearing on the Riemann hypothesis; PAG does not take that direction, and its monograph records the negative result that attempts to approach the zeros ended in injection or circularity (PAG is not an approach to the Riemann hypothesis). (c) PAG's finite levels are the non-commutative Terwilliger algebras A<sub>N</sub>, a different object from the Connes lineage's finite-dimensional approximations (prolate functions, Sonin spaces).</p>
+-    <p class="src">Open question: the relation between (4)'s compatibility classification of boundary unitaries (Theorem 2.6) and CCM 2025's periodic boundary condition plus rank-one perturbation. CCM 2025 was checked against its full text on 2026-12-04 (<span class="mono">notes/pag2_ccm_boundary_phase_collation.md</span>; read through WebFetch summaries). CCM treats only the zeta function (the trivial-character sector); Dirichlet characters, root numbers and ε-factors do not appear, so it does not force A1's non-trivial phases (confidence: high). In the trivial-character sector, CCM's periodic boundary condition (phase 0) agrees with A1's phase (𝔀 = 1) [observation]. Whether a transfer to L(s, χ) fixes the boundary phases remains open.</p>
++    <p class="src">Open question: the relation between (4)'s compatibility classification of boundary unitaries (Theorem 2.6) and CCM 2025's periodic boundary condition plus rank-one perturbation. CCM 2025's full text had already been read by automated reading on 2026-11-12 (<span class="mono">notes/pag2_thm26_A1_collation.md</span> §3; the earlier “not checked” here contradicted that record). It was re-read on 2026-12-04 (<span class="mono">notes/pag2_ccm_boundary_phase_collation.md</span>; read through WebFetch summaries). CCM treats only the zeta function (in the builder side's reading, the trivial-character sector); Dirichlet characters, root numbers and ε-factors do not appear, so it does not force A1's non-trivial phases (confidence: high). CCM describes the rank-one perturbation that inserts the zeros as a modification of the periodic boundary condition; the modification is not of phase type. In the trivial-character sector, CCM's periodic boundary condition (phase 0) agrees with A1's phase (𝔀 = 1); since Theorem 2.6 allows {0, π} there, this is an observation that one of two options matched [observation]. Whether a transfer to L(s, χ) fixes the boundary phases remains open.</p>
+   </div>
+ </section>
+ 
+diff --git a/docs/four-way-comparison.html b/docs/four-way-comparison.html
+index 5722df9..13a3a21 100644
+--- a/docs/four-way-comparison.html
++++ b/docs/four-way-comparison.html
+@@ -602,7 +602,7 @@
+     <h3>重なる点と違う点</h3>
+     <p><strong>重なる点。</strong>ℝ<sub>&gt;0</sub> 方向を有限の区間で切り、端の貼り合わせ（境界条件）を作用素の定義に入れること。これは（4）の Λ 切断と境界ユニタリ U と形の上で同じ型です。したがって「切断して境界で貼る」こと自体を PAG の新しさとして書くことはできません <span class="badge b-judge">判断</span>。</p>
+     <p><strong>違う点（著者の記述による）。</strong>(a) PAG は境界ユニタリの原始指標ごとの位相を、Tate の局所定数の値に一致するよう公準 A1 で置く。上の3つの要旨・導入には、ε 因子を境界の位相として公準で置く要素は見当たりません（本文は未照合、確信度：低〜中）。(b) ねらいが違う：Connes 系統はリーマン予想に関わるスペクトル実現を目指すが、PAG はその方向を取らず、モノグラフは零点への接近が注入や循環に行き着いたという否定的な結果を記録しています（PAG はリーマン予想へのアプローチではない）。(c) PAG の有限レベルは非可換な Terwilliger 代数 A<sub>N</sub> で組まれ、Connes 系統の有限次元近似（扁長関数・Sonin 空間）とは別の対象です。</p>
+-    <p class="small">残る問い：（4）の境界ユニタリの両立分類（定理 2.6）と、CCM 2025 の周期境界条件＋ランク1摂動との関係。2026-12-04 に CCM 2025 の本文を照合しました（<span class="mono">notes/pag2_ccm_boundary_phase_collation.md</span>。WebFetch の要約を通した読み）。CCM はゼータ関数（自明な指標の成分）だけを扱い、ディリクレ指標・ルート数・ε 因子は出てこないので、A1 の非自明な位相を強制しません（確信度：高）。自明な指標の成分では、CCM の周期的境界条件（位相 0）と A1 の位相（𝔀 = 1）が一致します［観察］。L(s, χ) への移し替えで境界の位相が決まるかは、開いたままです。</p>
++    <p class="small">残る問い：（4）の境界ユニタリの両立分類（定理 2.6）と、CCM 2025 の周期境界条件＋ランク1摂動との関係。CCM 2025 の本文は、2026-11-12 に自動の読み取りで照合済みでした（<span class="mono">notes/pag2_thm26_A1_collation.md</span> §3。この行の「未実施」はその記録と食い違っていました）。2026-12-04 に読み直しました（<span class="mono">notes/pag2_ccm_boundary_phase_collation.md</span>。WebFetch の要約を通した読み）。CCM はゼータ関数だけを扱い（構築側の読みでは自明な指標の成分に当たる）、ディリクレ指標・ルート数・ε 因子は出てこないので、A1 の非自明な位相を強制しません（確信度：高）。CCM は、零点を入れる階数 1 の摂動を、周期的境界条件を変える操作として述べています。その変え方は位相の型ではありません。自明な指標の成分では、CCM の周期的境界条件（位相 0）と A1 の位相（𝔀 = 1）が一致します。定理 2.6 はここで {0, π} を許すので、2 択のうちの 1 つが合ったという観察です［観察］。L(s, χ) への移し替えで境界の位相が決まるかは、開いたままです。</p>
+   </div>
+ </section>
+ 
+diff --git a/notes/pag2_ccm_boundary_phase_collation.md b/notes/pag2_ccm_boundary_phase_collation.md
+index 3e9df63..24afd2a 100644
+--- a/notes/pag2_ccm_boundary_phase_collation.md
++++ b/notes/pag2_ccm_boundary_phase_collation.md
+@@ -1,27 +1,29 @@
+ # アーデル射影幾何 — CCM 2025（Zeta Spectral Triples）の境界条件と公理 A1 の位相の照合
+ 
+-2026-12-04。著者の選択（07:24「1」。構築側が出した選択肢 1「CCM 2025 の本文と A1 の位相を照らす（文献の作業）」）による。パートではなく文献照合で、Lean と xlsx は変えていない。
++2026-12-04（同日、独立照合 1 回目の後に直した）。著者の選択（07:24「1」。構築側が出した選択肢 1「CCM 2025 の本文と A1 の位相を照らす（文献の作業）」）による。パートではなく文献照合で、Lean と xlsx は変えていない。
+ 
+ **仕える問い**：本来の道のうち「重なり（ねじれた貼り合わせ U）」の位相を決める A1 が、Connes の系統の構成から導かれる側に移るか、それとも PAG が足す独立の入力として残るか（2026-12-04 07:20 の会話で、構築側が統合の成否を決める問いとして挙げたもの）。
+ 
+ ## 0. 要点
+ 
++- **既存の記録との重複（第 12 の型、照合の後に気づいた）**：CCM 2025 と Connes 1999 の本文は、2026-11-12 の `notes/pag2_thm26_A1_collation.md` §3 の文献表で、すでに自動の読み取りで照合されていた。CCM 2025 については「L²([λ⁻¹, λ], d*u)、周期境界条件。位相つきの境界条件や拡張の族はない」「Z/2 の次数 γ で Dγ = −γD」「指標は出てこない」「ルート数などは出てこない」。Connes 1999 については「境界条件・貼り合わせはない。切断は P_Λ と P̂_Λ = F P_Λ F⁻¹」「H = ⊕_χ H_χ の分解はある」「ルート数などは出てこない」。このノートの §2 の大部分は、その記録と**同じ文（A）**である。着手前に自分の記録を検索しなかった構築側の手落ちで、四者比較の「本文での照合は未実施」という行も、この記録と食い違っていた。このノートで新しく足したのは、(i) CCM が階数 1 の摂動を「周期的境界条件を変える」操作として述べていること（照合者の指摘）、(ii) 自明な指標の成分での一致が 2 択の 1 つであるという整理、(iii) §5 の 3 の問いと文献の候補、だけである。
++
+ - **CCM 2025 の構成は、A1 の位相を強制しない（確信度：高。読み方の留保は §1）。** 論文が扱うのはリーマンのゼータ関数だけで、ディリクレ指標、L(s, χ)、ルート数、ε 因子、ガウス和は出てこない。アデール類空間やイデール類群の上でも働かず、Ẑ^× の指標ごとの成分にも分けない。
+ - **重なるのは自明な指標の成分だけで、そこでは一致する（確信度：中〜高）。** CCM の境界条件は周期的（位相 0）で、自由な位相の母数はない。A1 は自明な指標に 𝔀 = 1（位相 0）を選ぶ。定理 2.6 は自明な指標に α ∈ {0, π} を許すので、一致は 2 択のうちの 1 つが合ったという内容（1 ビット）である。
+-- **構造の違い：算術の内容をどこに置くか。** CCM では、零点を生むのは階数 1 の摂動（切断した Weil の二次形式の最小固有ベクトル。素数 p ≤ λ² のオイラー積だけを使う）で、境界条件は固定された入力である。PAG では、A1 で算術の内容（ルート数）を境界の位相に入れ、モノグラフは境界の位相だけでは零点に届かないという否定的な結果を記録している（構築側の整理、判断）。
++- **構造の違い：境界の変え方の型。** CCM は、周期的境界条件を変えて、切断した Weil の二次形式の最小固有ベクトル ξ を変形した伸縮作用素の核に入れる（第 5 節の冒頭の意図の文）。変え方は、端 λ での値（δ_N）を通した階数 1 の変更で、ξ で決まり、位相の型（局所のねじれた貼り合わせ）ではない。素数は Weil の二次形式の中に、1 < k ≤ λ² の Λ(k) の和として入る（論文の要旨は「素数 p ≤ λ² のオイラー積」と言う）。PAG は、境界の変え方を位相の型（U）に限り、A1 で算術の内容（ルート数）をその位相に入れる。モノグラフの記録では、位相の型の境界条件だけで零点を実現する試みは、注入か同値性の循環に終わった（CLAUDE-history.md の第 2 の型の例、N7：全位相の自己共役な実現 ⇔ Hermite–Biehler ⇔ GRH と本質的に同値）（構築側の整理、判断）。
+ - **A1 の地位は変わらない。** A1 は解釈の層の公準のまま（CLAUDE.md §2・§5）。
+ 
+ ## 1. 読んだもの・読み方の留保
+ 
+-- **CCM 2025**：A. Connes, C. Consani, H. Moscovici, *Zeta Spectral Triples*, arXiv:2511.22755v1（2025-11-27 投稿）。PDF の全体を WebFetch で読んだ。**WebFetch は小さいモデルによる要約を返す道具で、本文そのものではない。** 下の引用や式番号はその要約を通したもので、原文の一字一句は確かめていない。
+-- **2026 年の版**：同じ題の EMS Series of Lectures in Mathematics（2026）の要旨のページ（alainconnes.org）。要旨はゼータ関数だけを扱い、ディリクレ指標や L 関数には触れていない。2026 年の版の PDF の本文は読んでいない。
+-- **Connes 1999**：*Trace formula in noncommutative geometry and the zeros of the Riemann zeta function*（arXiv:math/9811068、ar5iv の HTML）。全 166 万字のうち先頭の 20 万字（序論から第 III 節の初めまで）だけを読んだ。第 III 節に、空間を K の指標 χ ごとの直和 H_χ に分ける式 (23) がある。Λ 切断（第 VII 節）、ε 因子・ルート数の扱い、付録 I は読んでいない。
++- **CCM 2025**：A. Connes, C. Consani, H. Moscovici, *Zeta Spectral Triples*, arXiv:2511.22755v1（2025-11-27 投稿）。PDF の全体を WebFetch で読んだ（2026-11-12 の自動の読み取り（thm26 ノート §3）に続いて 2 回目。照合者は HTML の全文 873,888 字も 9 区間で読んだ）。**WebFetch は小さいモデルによる要約を返す道具で、本文そのものではない。** 下の引用や式番号はその要約を通したもので、原文の一字一句は確かめていない。
++- **2026 年の版**：同じ題の EMS Series of Lectures in Mathematics（2026）の要旨のページ（alainconnes.org。照合者は EMS Press のページで、巻 *Applications of Noncommutative Geometry to Gauge Theories, Field Theories, and Quantum Space-Time*、pp. 39–76、DOI 10.4171/ELM/37/3、目次の 8 節が arXiv 版と同じことを確かめた）。要旨はゼータ関数だけを扱い、ディリクレ指標や L 関数には触れていない。2026 年の版の PDF の本文は読んでいない。
++- **Connes 1999**：*Trace formula in noncommutative geometry and the zeros of the Riemann zeta function*（arXiv:math/9811068、ar5iv の HTML）。全 166 万字のうち先頭の 20 万字（序論から第 III 節の初めまで）だけを今回読んだ。第 III 節に、余核 L²_δ(C_k)/Im(E) を K の指標 χ ごとの直和 H_χ に分ける式 (23) がある。全文は 2026-11-12 に自動の読み取りで 2 回読まれており（thm26 ノート §3）、境界条件・貼り合わせはなく、ルート数などは出てこないと記録されている。照合者によれば、定理 1 は H_χ の上のスペクトルを、グレッセンカラクター付きの L 関数の零点と結ぶ。
+ - **PAG 側**：定理 2.6 と A1 の文面は `notes/pag2_thm26_A1_collation.md` §1 から取った。その文面は Part 249 のノートと著者の精査報告から取ったもので、モノグラフ本文とは照合していない（同ノートの留保）。
+ 
+ ## 2. CCM 2025 の構成（読んだ範囲）
+ 
+-- **空間と作用素**：L²([λ⁻¹, λ], d*u) の上の伸縮の作用素 D_log^(λ) = −iu∂_u = −i∂_{log u}（式 5.14）。**周期的境界条件**のもとで働く（式 5.14、第 5 節の冒頭）。
+-- **境界の位相の母数はない**：自由な境界の位相は導入されていない。位相らしい選択は補題 5.8 の正則化行列式の計算の規約 (−1)^{−z} := e^{−iπz} だけで、ねじれた境界条件ではない。
++- **空間と作用素**：L²([λ⁻¹, λ], d*u) の上の伸縮の作用素 D_log^(λ) = −iu∂_u = −i∂_{log u}（式 5.14）。**周期的境界条件**のもとで働く（式 5.14、§5.3。第 5 節の冒頭にも同じ語）。第 5 節の冒頭は、この周期的境界条件を変えて ξ を変形した作用素の核に入れることを意図として述べる（"The intent is to modify the periodic boundary conditions in order to insert in the kernel of the modified scaling operator …"、照合者が PDF と HTML で確認）。
++- **境界の位相の母数はない**：自由な境界の位相は導入されていない。位相らしい選択は補題 5.8 の正則化行列式の計算の規約 (−1)^{−z} := e^{−iπz} だけで、ねじれた境界条件ではない（「phase」の語は §5.5 のこの規約の説明に 1 回だけ出る）。
+ - **階数 1 の摂動**：定理 1.1(i) と補題 5.4 から、摂動した作用素は D − |Dξ⟩⟨δ_N| の形（正規化を除く）。ξ は、Weil の二次形式を span{V_n : |n| ≤ N} に制限した QW_λ^N の最小固有値 ε_N の固有ベクトルで、δ_N(ξ) = 1 と正規化する。δ_N = L^{−1/2} Σ_{|n|≤N} V_n は、区間の端 λ での値をディリクレ核で近似するベクトル（式 5.15）。素数は Weil の二次形式の中の、1 < k ≤ λ² にわたる Λ(k) の和として入る（式 4.3）。
+ - **偶奇**：Z/2 の次数づけ γ(V_j) = V_{−j}（補題 5.2(i)。u ↦ u⁻¹ に当たる）。「偶単純」（定義 5.3：最小固有値が単純で、固有ベクトルが γξ = ξ）を定理 1.1 で仮定する。第 8 節によれば、QW_λ についてこの性質は証明されていない（扁長作用素 PW_λ について成り立つことが傍証）。
+ - **指標を扱わない**：χ、L(s, χ)、ルート数、ε 因子、ガウス和、Tate の局所定数、関数等式の符号は出てこない。「phase」の語は補題 5.8 の規約の説明にだけ出る。ほかの L 関数への拡張の議論はない（第 7・8 節はゼータ関数と扁長作用素だけ）。
+@@ -30,26 +32,30 @@
+ 
+ - 切断した円筒 Ẑ^× × [Λ⁻¹, Λ]。欠損空間は L²(Ẑ^×) と同型で、自己共役拡張は境界条件 f(·, Λ) = U f(·, Λ⁻¹) で番号づけられる。
+ - **定理 2.6**：(a) U は L²(Ẑ^×) のユニタリで、すべての T_p と可換で、JUJ = U*（(Jg)(k) = g(k⁻¹)）⇔ (b) Uχ = e^{iα_χ}χ、α_χ̄ = −α_χ。Lean は有限レベルの (a)⇒(b)（PAG253 `thm26_full`）。
+-- **A1**：α_χ = arg 𝔀(χ)、𝔀(χ) = τ(χ)/(i^a√N)。実指標では、定理 2.6 の許す {0, π} から 0 を選ぶ（ガウスの符号）。
++- **A1**：α_χ = arg 𝔀(χ)、𝔀(χ) = τ(χ)/(i^a√N)。実指標では、定理 2.6 の許す {0, π} から 0 を選ぶ（自明でない実指標ではガウスの符号による。自明な指標では定義から直ちに 𝔀 = 1：法 1、τ = 1、a = 0。法 N の自明な指標も phaseA1(χ) = 𝔀(χ*) で 1）。
+ 
+ ## 4. 項目ごとの照合
+ 
+ | 項目 | CCM 2025 | PAG | 照合 |
+ |---|---|---|---|
+ | 空間 | 区間 [λ⁻¹, λ] の上の関数（自明な指標の成分に当たる） | Ẑ^× × [Λ⁻¹, Λ]、すべての指標の成分 | CCM は PAG の自明な指標の成分に当たる（構築側の読み） |
+-| 境界条件 | 周期的に固定（位相 0）。母数なし | 指標ごとの位相 α_χ。定理 2.6 で α_χ̄ = −α_χ に制限、A1 で arg 𝔀(χ) に固定 | 自明な指標では、A1 の位相 0 と CCM の周期的境界条件が一致する。定理 2.6 は {0, π} を許すので、一致は 2 択のうちの 1 つ |
++| 境界条件 | 周期的（位相 0）。位相の母数はない。零点を入れるために、端での値を通した階数 1 の変更を加える | 指標ごとの位相 α_χ。定理 2.6 で α_χ̄ = −α_χ に制限、A1 で arg 𝔀(χ) に固定 | 自明な指標では、A1 の位相 0 と CCM の周期的境界条件が一致する。定理 2.6 は {0, π} を許すので、一致は 2 択のうちの 1 つ |
+ | 反転 | 次数づけ γ（u ↦ u⁻¹）と偶の固有ベクトルの仮定 | W（反転）と JUJ = U* | 自明な指標の成分で、同じ反転に当たる（構築側の読み） |
+-| 零点を生むもの | 階数 1 の摂動（Weil の二次形式、p ≤ λ²） | 境界の位相だけでは零点に届かない（モノグラフの否定的な結果） | 算術の置き場が違う（摂動か、境界か） |
+-| 位相の決まり方 | 周期的境界条件は円周のスペクトル三つ組として置かれた入力で、論文の中で導かれていない（読んだ範囲） | A1 は公準 | どちらも入力。CCM は指標を扱わないので、A1 の非自明な位相（複素指標）について何も言わない |
++| 零点を生むもの | 境界条件の階数 1 の変更（ξ で決まる非局所の変更。Weil の二次形式、1 < k ≤ λ²） | 位相の型の境界条件だけで零点を実現する試みは注入か循環に終わった（モノグラフ、N7） | 境界の変え方の型が違う（階数 1 の非局所の変更か、位相の型か） |
++| 位相の決まり方 | 周期的境界条件は置かれた入力で、論文の中で導かれていない（読んだ範囲。論文は「円周」とは呼ばず、区間の上の周期的境界条件と書く。円周の言い方は Connes–Consani 2023 の側） | A1 は公準 | どちらも入力。CCM は指標を扱わないので、A1 の非自明な位相（複素指標）について何も言わない |
+ 
+ ## 5. 結論と残る問い
+ 
+ 1. **統合の決め手の問い（CCM の構成が A1 の位相を強制するか）への答え：強制しない。** CCM 2025 は自明な指標の成分しか扱わないので、A1 の内容のうち非自明な指標の部分には触れない（確信度：高。WebFetch の要約に依る点は §1）。
+ 2. **自明な指標の成分では、境界の位相が一致する。** ゼータ関数のルート数は 1 で、周期的境界条件の位相 0 と合う。これは A1 の導出ではなく、両方の入力が同じ値を選んでいるという観察［観察］。
+-3. **残る問い（構築側の見立て、確信度：低）**：CCM の構成を L(s, χ) に移すなら、指標の成分ごとに境界条件を決める必要がある。L(s, χ) の関数等式は χ と χ̄ を組にするので、Weil の二次形式も χ の成分だけでは自己双対にならず、(χ, χ̄) の組の上で 𝔀(χ) を含む貼り合わせが要る見込みがある。そうなれば、A1 の位相がその構成から出るかどうかは、意味のある問いになる。ただし、この見立てを支える文献は見つかっていない（§6）。
++3. **残る問い（構築側の見立て、確信度：低）**：CCM の構成を L(s, χ) に移すなら、指標の成分ごとに境界条件を決める必要がある。道は少なくとも 2 つ考えられる。
++   - (a) L(s, χ) の関数等式は χ と χ̄ を組にするので、複素指標では γ（反転）に関して χ の成分だけでは対称にならない。(χ, χ̄) の組の上で 𝔀(χ) を含む貼り合わせを置く道。（初版の「自己双対にならず」は、Weil の二次形式の Hermite 性の意味に読めて誤りだった。Hermite 性は χ 単独で成り立つ。）
++   - (b) χ 単独で、ルート数の平方根の位相 W(χ)^{−1/2} を掛けて実の構造を作る道（Hardy の Z 関数の χ 版。Ξ_χ(t) := W(χ)^{−1/2}Λ(1/2 + it, χ) は実軸の上で実数値。thm26 ノート §11 の 16 にも記録がある。照合者の指摘）。ただし Ξ_χ は偶関数でないので、CCM や Connes–van Suijlekom の論法（偶の固有ベクトル ⇒ 零点が実）はそのままは使えない。
++   - どちらの道でも、A1 の位相が構成から出るかどうかは意味のある問いになる。ただし、全位相の自己共役な実現が GRH と本質的に同値になるという N7 の記録があり、同値性の循環（第 2 の型）に入る危険がある。始めるなら、着手前の 4 点でこれを確かめる。
++   - 文献：CCM の構成そのものを L(s, χ) に拡げた論文は見つかっていない（§6）。照合者の報告では、最も近いのは Groskin, arXiv:2605.20224（2026-05）で、切断した Weil 形式の計算を法 3 の奇の実指標の L(s, χ₃) に移した数値計算。CCM の階数 1 の摂動ではなく、複素指標・ルート数・境界条件の変更は扱っていない（構築側は本文を読んでいない。査読の有無は不明）。
+    - 対照群テスト（予備）：ルート数と関数等式は大域体に共通なので、この問いは ℚ に固有ではなく、関数体 F_q(t) にも同じ形がある（`notes/pag2_thm26_A1_collation.md` の対照群テストの結論と同じ）。
+    - この問いを新しいパートにするかどうかは、着手前の 4 点と盲検の問いテストを通してから決める（CLAUDE.md §4）。このノートでは始めない。
+-4. **Connes 1999 での位相の入り方**は、読んだ範囲（第 III 節の初めまで）では確かめられなかった。指標ごとの分解 H_χ（式 (23)）はある。Λ 切断とルート数・ε 因子の扱いは未照合のまま残す。関門 K-A の記録（`notes/pag2_new_part_gate_20261128.md`）には、付録 I の補題 2 のポアソン和の形 E(f̂)(g) = E(f)(g⁻¹) が書かれている（その照合はこのノートの範囲外）。
++4. **Connes 1999**：2026-11-12 の自動の読み取り（thm26 ノート §3）では、境界条件・貼り合わせはなく、ルート数などは出てこない。指標の成分ごとのスペクトルの構成（定理 1、式 (23) の H_χ）は古典としてある。今回の読みはその先頭の 20 万字の確認だけで、記録を変えるものはない。関門 K-A の記録（`notes/pag2_new_part_gate_20261128.md`）には、付録 I の補題 2 のポアソン和の形 E(f̂)(g) = E(f)(g⁻¹) が書かれている（その照合はこのノートの範囲外）。
+ 
+ ## 6. 検索の記録
+ 
+@@ -57,11 +63,12 @@
+   - 「Connes Consani Moscovici "Zeta Spectral Triples" arXiv 2511.22755」
+   - 「Connes Consani Moscovici spectral triples Dirichlet L-functions characters 2026」（extended）
+   - 「Connes 1999 trace formula noncommutative geometry zeros Riemann zeta function Hecke L-functions grossencharacter arXiv math/9811068」
++- 照合者の探索（2026-12-04、WebSearch 約 12 回・WebFetch 約 30 回、`records/ccm_collation/output_1.md`）：CCM の HTML の全文で、Dirichlet・character・χ・L-function・root number・Gauss・epsilon・Tate・adele・idele・Ẑ・Hecke・Grössencharakter・functional equation・sign・twist・phase を探し、算術の意味の出現はなかった（Dirichlet は Dirichlet kernel、χ は扁長作用素の固有値の記号）。近い候補として Groskin 2026 を挙げた。
+ - 見つかったもの：CCM 2025 の arXiv のページと PDF、2026 年の EMS の版の要旨のページ、Connes–van Suijlekom 2026（Quadratic forms, real zeros and echoes of the spectral action）の要旨、Consani の 2026 年の業績一覧。CCM の構成を L(s, χ) に拡げた論文は、この検索の範囲では見つからなかった。**見つからなかったことは、不存在の証明ではない。**
+ 
+ ## 7. 地位のまとめ
+ 
+-- CCM が指標を扱わないこと：［文献の照合］（WebFetch の要約を通す）。
++- CCM が指標を扱わないこと：［文献の照合］（WebFetch の要約を通す。2026-11-12 の記録と同じ文（A））。
+ - 自明な指標の成分での一致：［観察］（両方の入力の値の一致で、導出ではない）。
+ - §5 の 3 の L(s, χ) への移し替えの見立て：構築側の見立て（確信度：低）。
+ - A1：公準のまま。導いたとは書かない。
