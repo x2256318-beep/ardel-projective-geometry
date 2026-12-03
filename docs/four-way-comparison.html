@@ -593,7 +593,7 @@
     <p>四者比較の（1）–（3）には、（4）の境界ユニタリの対応物がありません。しかし（1）–（3）の外には、ℝ<sub>&gt;0</sub> 方向（スケーリング）の切断と境界条件を構成に持つ研究があります。PAG の新しさを述べるなら、まずこちらと比べる必要があります。基本構造の比較はリポジトリの <span class="mono">docs/overview-and-comparison.md</span> §5 にあり、本節はそこで扱っていない切断と境界条件の点だけを補います。</p>
   </div>
   <div class="bc-box">
-    <h3>先行研究（いずれも要旨・導入の水準で確認）</h3>
+    <h3>先行研究（Connes 1999 と CCM 2025 は本文を自動の読み取りで照合、Connes–Consani 2023 は要旨と講演スライドの抜粋だけ。<span class="mono">notes/pag2_thm26_A1_collation.md</span> §3、<span class="mono">notes/pag2_ccm_boundary_phase_collation.md</span>）</h3>
     <p>・<strong>Connes（1999）</strong>『Trace formula in noncommutative geometry and the zeros of the Riemann zeta function』Selecta Math. (N.S.) 5：明示公式をアデール類の非可換空間上の跡公式として幾何学的に解釈する。Λ 切断を使い、零点を吸収スペクトルとして読む。</p>
     <p>・<strong>Connes–Consani（2023）</strong>『Spectral triples and ζ-cycles』Enseign. Math. 69, 93–148：長さ L の円の標準的なスペクトル三つ組を、Weil の明示公式の二次形式の小さい固有値の固有ベクトル（扁長楕円体波動関数から作る）で条件づける。</p>
     <p>・<strong>Connes–Consani–Moscovici（2025）</strong>『Zeta Spectral Triples』arXiv:2511.22755：区間 [λ<sup>−1</sup>, λ] 上のスケーリング作用素に<strong>周期境界条件</strong>を課し、そのランク1摂動として自己共役作用素を構成する。</p>
@@ -601,8 +601,8 @@
   <div class="bc-box">
     <h3>重なる点と違う点</h3>
     <p><strong>重なる点。</strong>ℝ<sub>&gt;0</sub> 方向を有限の区間で切り、端の貼り合わせ（境界条件）を作用素の定義に入れること。これは（4）の Λ 切断と境界ユニタリ U と形の上で同じ型です。したがって「切断して境界で貼る」こと自体を PAG の新しさとして書くことはできません <span class="badge b-judge">判断</span>。</p>
-    <p><strong>違う点（著者の記述による）。</strong>(a) PAG は境界ユニタリの原始指標ごとの位相を、Tate の局所定数の値に一致するよう公準 A1 で置く。上の3つの要旨・導入には、ε 因子を境界の位相として公準で置く要素は見当たりません（本文は未照合、確信度：低〜中）。(b) ねらいが違う：Connes 系統はリーマン予想に関わるスペクトル実現を目指すが、PAG はその方向を取らず、モノグラフは零点への接近が注入や循環に行き着いたという否定的な結果を記録しています（PAG はリーマン予想へのアプローチではない）。(c) PAG の有限レベルは非可換な Terwilliger 代数 A<sub>N</sub> で組まれ、Connes 系統の有限次元近似（扁長関数・Sonin 空間）とは別の対象です。</p>
-    <p class="small">残る問い：（4）の境界ユニタリの両立分類（定理 2.6）と、CCM 2025 の周期境界条件＋ランク1摂動との関係。CCM 2025 の本文は、2026-11-12 に自動の読み取りで照合済みでした（<span class="mono">notes/pag2_thm26_A1_collation.md</span> §3。この行の「未実施」はその記録と食い違っていました）。2026-12-04 に読み直しました（<span class="mono">notes/pag2_ccm_boundary_phase_collation.md</span>。WebFetch の要約を通した読み）。CCM はゼータ関数だけを扱い（構築側の読みでは自明な指標の成分に当たる）、ディリクレ指標・ルート数・ε 因子は出てこないので、A1 の非自明な位相を強制しません（確信度：高）。CCM は、零点を入れる階数 1 の摂動を、周期的境界条件を変える操作として述べています。その変え方は位相の型ではありません。自明な指標の成分では、CCM の周期的境界条件（位相 0）と A1 の位相（𝔀 = 1）が一致します。定理 2.6 はここで {0, π} を許すので、2 択のうちの 1 つが合ったという観察です［観察］。L(s, χ) への移し替えで境界の位相が決まるかは、開いたままです。</p>
+    <p><strong>違う点（著者の記述による）。</strong>(a) PAG は境界ユニタリの原始指標ごとの位相を、Tate の局所定数の値に一致するよう公準 A1 で置く。上の3つには、ε 因子を境界の位相として公準で置く要素は見当たりません（Connes 1999 と CCM 2025 は本文を自動の読み取りで照合し、ルート数・ε 因子は出てこない。Connes–Consani 2023 は要旨とスライドの抜粋だけ。自動の読み取りは網羅的ではない。確信度：中）。(b) ねらいが違う：Connes 系統はリーマン予想に関わるスペクトル実現を目指すが、PAG はその方向を取らず、モノグラフは零点への接近が注入や循環に行き着いたという否定的な結果を記録しています（PAG はリーマン予想へのアプローチではない）。(c) PAG の有限レベルは非可換な Terwilliger 代数 A<sub>N</sub> で組まれ、Connes 系統の有限次元近似（扁長関数・Sonin 空間）とは別の対象です。</p>
+    <p class="small">残る問い：（4）の境界ユニタリの両立分類（定理 2.6）と、CCM 2025 の周期境界条件＋ランク1摂動との関係。CCM 2025 の本文は、2026-11-12 に自動の読み取りで照合済みでした（<span class="mono">notes/pag2_thm26_A1_collation.md</span> §3。以前の版のこの行の「本文での照合は未実施」は、その記録と食い違っていました）。2026-12-04 に読み直しました（<span class="mono">notes/pag2_ccm_boundary_phase_collation.md</span>。WebFetch の要約を通した読み）。CCM はゼータ関数だけを扱い（構築側の読みでは自明な指標の成分に当たる）、ディリクレ指標・ルート数・ε 因子は出てこないので、A1 の非自明な位相を強制しません（確信度：高）。CCM は、Weil の二次形式の最小固有ベクトルを核に入れる階数 1 の摂動を、周期的境界条件を変える操作として意図の形で述べています（有限の切断では有界な階数 1 の摂動で、定義域は周期的なまま、という照合者の読みがあります）。その変え方は位相の型ではありません（構築側の判断）。自明な指標の成分では、CCM の周期的境界条件（位相 0）と A1 の位相（𝔀 = 1）が一致します。定理 2.6 はここで {0, π} を許すので、2 択のうちの 1 つが合ったという観察です［観察］。L(s, χ) への移し替えで境界の位相が決まるかは、開いたままです。</p>
   </div>
 </section>
 
@@ -683,7 +683,7 @@
       <li><strong>（3）におけるアルキメデス素点のセル</strong>（D(ii)）は、サーベイ水準の読みと arXiv:2301.10342 の Artin–Schreier に関する注意に基づきます。「遠アーベル幾何学に無限素点は不在」とその言葉で述べる単一の出典はありません。</li>
       <li><strong>Neukirch の個人的経路</strong>（類体論から1969年の定理へ）は、定理の内容と証明技法（局所理論、Brauer 群）と二次的な言及の水準でのみ記録されており、自伝的な出典は見つかりませんでした。</li>
       <li><strong>PAG（4）は調査対象外</strong>です。（4）のセルは、調査への依頼文に含まれた著者側の要約と、本改訂で参照したリポジトリの CLAUDE.md（著者の記録：Part 252・258–261、規約 T、A1 の読み）に基づきます。</li>
-      <li><strong>Connes 系統の3文献</strong>は、要旨・導入の水準で確認しただけです。「ε 因子を境界の位相として公準で置く要素はない」は本文未照合の不在の所見です。</li>
+      <li><strong>Connes 系統の3文献</strong>のうち、Connes 1999 と CCM 2025 は本文を自動の読み取りで照合しました（2026-11-12、CCM は 2026-12-04 にも）。Connes–Consani 2023 は要旨とスライドの抜粋だけです。「ε 因子を境界の位相として公準で置く要素はない」は、網羅的でない読みに基づく不在の所見です。</li>
       <li><strong>OpenAI の原稿（2026-12-03 の追加）</strong>は未査読・未検証の主張として扱いました。86 ページの原稿は導入・定理の文・目次の水準で読み、証明は照合していません。Lean はビルドも Comparator の実行もしておらず、ファイルを読んでテキスト検索しただけです。「専門家の評価は報告されていない」は調べた範囲での不在の報告です。</li>
       <li><strong>本改訂（2026-11-20）の修正そのものは独立照合を受けていません。</strong>修正の一覧は下の改訂記録にあります。照合を受けるまで、これらの直しは未照合として扱ってください。</li>
     </ul>
@@ -723,7 +723,7 @@
       <li><i>Two-step nilpotent extensions are not anabelian</i>, arXiv:2301.10342（Neukirch の局所理論、Artin–Schreier の洞察）— <a href="https://arxiv.org/pdf/2301.10342">https://arxiv.org/pdf/2301.10342</a> — 索引。</li>
       <li>A. Connes, <i>Trace formula in noncommutative geometry and the zeros of the Riemann zeta function</i>, Selecta Math. (N.S.) 5 (1999) — <a href="https://arxiv.org/abs/math/9811068">arXiv:math/9811068</a> — 改訂で追加、要旨を確認。</li>
       <li>A. Connes, C. Consani, <i>Spectral triples and ζ-cycles</i>, Enseign. Math. 69 (2023), 93–148 — <a href="https://doi.org/10.4171/LEM/1049">doi:10.4171/LEM/1049</a>（arXiv:2106.01715）— 改訂で追加、要旨・導入を確認。</li>
-      <li>A. Connes, C. Consani, H. Moscovici, <i>Zeta Spectral Triples</i>（2025）— <a href="https://arxiv.org/abs/2511.22755">arXiv:2511.22755</a> — 改訂で追加、要旨・導入を確認。</li>
+      <li>A. Connes, C. Consani, H. Moscovici, <i>Zeta Spectral Triples</i>（2025）— <a href="https://arxiv.org/abs/2511.22755">arXiv:2511.22755</a> — 改訂で追加、本文を自動の読み取りで照合（2026-11-12・2026-12-04）。</li>
       <li>OpenAI, <i>Euclidean geometry in the asymptotic spectrum of tensors</i>（2026-11-24 版）— <a href="https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf">github.com/openai/math</a> — 2026-12-03 追加、実地確認（導入・定理の文・目次）。</li>
       <li>OpenAI, <i>The matrix multiplication exponent is nine fourths</i>／<i>An exponential bound for sunflowers</i>（2026-11-24 版）— <a href="https://github.com/openai/math/tree/main/preprints">github.com/openai/math/preprints</a> — 2026-12-03 追加、実地確認（導入・系 1.3・定理 1.1）。</li>
       <li>openai/math の <span class="mono">README.md</span>・<span class="mono">history.md</span>・<span class="mono">lean/docs/379.md</span>・<span class="mono">lean/ComparatorChallenges/</span>（<span class="mono">MatrixExponent.lean</span>・<span class="mono">Sunflower.lean</span>）・<span class="mono">lean/OAI/LinearAlgebra/SpectralBooks/</span> — <a href="https://github.com/openai/math">https://github.com/openai/math</a>（コミット 3344da5）— 2026-12-03 追加、実地確認。</li>
@@ -737,11 +737,12 @@
 <section id="revision">
   <div class="sec-head">
     <span class="no">REVISION</span>
-    <h2>改訂記録（2026-11-20、2026-12-03）</h2>
+    <h2>改訂記録（2026-11-20、2026-12-03、2026-12-04）</h2>
     <p>精査で見つかった点を反映しました。<strong>どの直しも独立照合を受けていません。</strong>英語版にも同じ直しを入れています。</p>
   </div>
   <div class="caveats">
     <ul>
+      <li><strong>2026-12-04：</strong>Connes 系統の節の「残る問い」の行を、CCM 2025 の本文の照合（<span class="mono">notes/pag2_ccm_boundary_phase_collation.md</span>）に合わせて書き直した。先行研究の見出し、違う点 (a)、留保、出典の「要旨・導入の水準」を、2026-11-12 の本文の照合の記録（<span class="mono">notes/pag2_thm26_A1_collation.md</span> §3）に合わせて直した。照合の記録は <span class="mono">records/ccm_collation/</span>。</li>
       <li><strong>2026-12-03：</strong>OpenAI の原稿（テンソルの漸近スペクトルのユークリッド幾何）との比較の節、留保の項、出典 5 件を追加した。表の絞り込みの対象を四者対照表に限った。追加分は独立照合の前の版で、照合の記録は <span class="mono">records/openai_math_check/</span> に置く。</li>
       <li><strong>数学の誤り：</strong>B.1 の π<sub>1</sub><sup>ét</sup>(Spec O<sub>K</sub>)<sup>ab</sup> は狭義イデアル類群に同型（以前は「イデアル類群」。反例 ℚ(√3)）。（3）の Isom の公式に「k 上、G<sub>k</sub> と整合する」条件を補った。</li>
       <li><strong>比較の論点の直し：</strong>軸 (vi) の「逆極限か帰納極限か」は Gelfand–Pontryagin 双対で同じものを見ているにすぎないので、相違の芯を「有限レベルの代数の非可換性と、単位的な帰納系が素数冪の段で壊れること（Part 258）」に移した。「最も近い古典的親戚は Bost–Connes」を撤回し、Connes 系統（1999・2023・2025）との比較の節を追加した。</li>
