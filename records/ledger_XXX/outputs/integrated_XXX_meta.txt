@@ -1,0 +1,8 @@
+統合照合 XXX（停止規則の「もう 1 回」）
+開始 2026-12-03 18:06:34
+終了 2026-12-03 18:11:01 ごろ（開始と duration_ms からの計算）
+所要 267.1 秒（通知の記録 duration_ms）、ツール 8 回（通知の記録・照合者の申告とも）
+種類 general-purpose、背景実行
+依頼文 records/ledger_XXX/integrated/request_XXX.md（全文）
+入力 records/ledger_XXX/integrated/input_XXX.md（558 行）
+構築側の追計算（18:1x）：加法指標と分母を組で共役にしたとき（τ' = Σχ(x)e(−x/f)、分母 (−i)^a√f）、位相は 𝔀 と一致（導手 ≤ 60 の原始指標で差は丸めの誤差）。照合者の 2 (a) と一致。
