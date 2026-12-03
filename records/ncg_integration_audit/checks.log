@@ -1,0 +1,13 @@
+mod 5, order 4: W=0.850651+0.525731j, W^order=-0.600000+0.800000j (homomorphism would need 1)
+mod 9, order 3: W=0.766044+0.642788j, W^order=-0.500000+0.866025j (homomorphism would need 1)
+(1b) W(chi psi) vs W(chi)W(psi): 727/1447 pairs fail; max |diff| = 2.000
+(2) (Z/5)^x, |G|=4: permutations commuting with all translations = 4, of which translations = 4
+(2) (Z/7)^x, |G|=6: permutations commuting with all translations = 6, of which translations = 6
+(2) (Z/8)^x, |G|=4: permutations commuting with all translations = 4, of which translations = 4
+(2) (Z/9)^x, |G|=6: permutations commuting with all translations = 6, of which translations = 6
+(2) (Z/12)^x, |G|=4: permutations commuting with all translations = 4, of which translations = 4
+(3) trivial character W = (1+0j)
+    mod 3 primitive, values [1.0, -1.0]: W = 1.000000-0.000000j
+    mod 4 primitive, values [1.0, -1.0]: W = 1.000000-0.000000j
+    mod 8 primitive, values [1.0, 1.0, -1.0, -1.0]: W = 1.000000-0.000000j
+    mod 8 primitive, values [1.0, -1.0, -1.0, 1.0]: W = 1.000000-0.000000j
