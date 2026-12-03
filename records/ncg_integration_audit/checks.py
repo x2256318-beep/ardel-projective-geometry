@@ -134,3 +134,11 @@ for N in (3,4,8):
     for chi in characters(N):
         f,p=primitive_version(chi,N)
         if f==N: print(f"    mod {N} primitive, values {[round(chi[u].real,3) for u in sorted(chi)]}: W = {W(f,p):.6f}")
+
+# (4) 2026-12-04, after check 1 (H-1): witness that the orbit of (1, w) is indiscrete in X_Q.
+# q in Z[1/p] close to e^u at infinity and congruent to given units mod l^m.
+import math
+p = 2; q_num, q_den = 2830831, 2**21
+print("(4) q =", q_num, "/ 2^21, |q - e^0.3| = %.2e" % abs(q_num / q_den - math.exp(0.3)),
+      "; q mod 27 =", (q_num * pow(q_den, -1, 27)) % 27, "(target 2)",
+      "; q mod 25 =", (q_num * pow(q_den, -1, 25)) % 25, "(target 3)")

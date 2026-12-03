@@ -11,3 +11,4 @@ mod 9, order 3: W=0.766044+0.642788j, W^order=-0.500000+0.866025j (homomorphism 
     mod 4 primitive, values [1.0, -1.0]: W = 1.000000-0.000000j
     mod 8 primitive, values [1.0, 1.0, -1.0, -1.0]: W = 1.000000-0.000000j
     mod 8 primitive, values [1.0, -1.0, -1.0, 1.0]: W = 1.000000-0.000000j
+(4) q = 2830831 / 2^21, |q - e^0.3| = 1.34e-05 ; q mod 27 = 2 (target 2) ; q mod 25 = 3 (target 3)
