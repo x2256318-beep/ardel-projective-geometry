@@ -142,3 +142,18 @@ p = 2; q_num, q_den = 2830831, 2**21
 print("(4) q =", q_num, "/ 2^21, |q - e^0.3| = %.2e" % abs(q_num / q_den - math.exp(0.3)),
       "; q mod 27 =", (q_num * pow(q_den, -1, 27)) % 27, "(target 2)",
       "; q mod 25 =", (q_num * pow(q_den, -1, 25)) % 25, "(target 3)")
+
+# (5) 2026-12-04, after check 2: U_A1 is not in W*(L^inf(K), L_h) for h = p^{-1}:
+# need a primitive psi with psi(p) = 1 and W(psi) != 1.
+print("(5) witnesses psi(p) = 1, W(psi) != 1:")
+for (p, N) in [(11, 5), (2, 31), (3, 13)]:
+    found = None
+    for chi in characters(N):
+        f, prim = primitive_version(chi, N)
+        if f != N or abs(chi[p % N] - 1) > 1e-9: continue
+        w = W(f, prim)
+        if abs(w - 1) > 1e-6:
+            order = min(k for k in range(1, N) if all(abs(chi[u]**k - 1) < 1e-9 for u in chi))
+            found = (order, w); break
+    if found: print("    p = %d, mod %d: order %d, W = %.4f%+.4fj" % (p, N, found[0], found[1].real, found[1].imag))
+    else: print("    p = %d, mod %d: none" % (p, N))
