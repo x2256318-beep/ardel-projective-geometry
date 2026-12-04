@@ -1,0 +1,8 @@
+# PAG269 草稿の名前の照合（Mathlib のソースとの突き合わせ、2026-12-04 20:1x）
+
+コンパイルの代わりに行った静的な照合。**型の検査ではない**。Lean のツールチェーンは取れなかった（GitHub のリリースとパッケージの取得はプロキシが拒む。2026-12-04 20:0x に再確認）。
+
+- Mathlib：lakefile が固定しているコミット 2f3c7c8a8949b04a32f9303f59163acffb766996 を git で取り寄せた（浅い取得、/home/claude/leanprover-community/mathlib4）。
+- 方法：`drafts/PAG269.lean` からコメントを除いて識別子 245 個を抜き、Mathlib と PAG*.lean と草稿自身の宣言（theorem・lemma・def など）の最後の成分で引いた。引けなかった 25 個は、Lean の核の名前（Fin、NeZero、congrArg、if_pos など）、タクティクの語、名前空間・モジュール名、to_additive で生まれる名前（Finset.sum_sub_distrib、Fin.sum_univ_one、norm_sub_le）で、どれも存在を確かめた。
+- 署名の突き合わせ（使い方と引数の明示・暗黙）：DirichletCharacter.sum_char_inv_mul_char_eq（R が明示、n は `variable {n}` で暗黙。草稿の `sum_char_inv_mul_char_eq ℂ ha (1 : ZMod N)` と合う）、card_eq_totient_of_hasEnoughRootsOfUnity（R・n とも明示で Nat.card。草稿は Nat.card_eq_fintype_card で書き換えてから使う）、Nat.dvd_iff_prime_pow_dvd_dvd（引数 (n d) で d ∣ n。namespace Nat の中なので Prime は Nat.Prime。草稿の `hpp.two_le` と合う）、ZMod.unitsMap_val・coe_unitOfCoprime・inv_eq_of_mul_eq_one（n が明示）・natCast_eq_zero_iff（引数 a b）・neg_one_ne_one（Fact (2 < n) が要る。草稿は直前に置いている）、factorsThrough_iff_ker_unitsMap、LinearMap.ext_on_range、MulChar.pow_apply'、AddChar.map_neg_eq_conj（RCLike の namespace AddChar）、Complex.norm_real・normSq_eq_norm_sq。PAG 側：PAG.Kloosterman.charSum_parity、PAG.Part198.gaussSum_real、PAG.Part256.isPrimitive_of_prime_of_ne_one、PAG.Part258 の UA1・UA1_charU・phaseA1_changeLevel・phaseA1_of_isPrimitive、PAG.Part257 の charU・span_charU_eq_top。
+- 結果：名前と引数の並びで食い違うものは見つからなかった。「見つからなかった」は、コンパイルが通ることを意味しない（暗黙の型の推論、simp の補題集合、norm_num・omega・interval_cases の振る舞い、`N.totient / 2` の型、UA1_ne_id_prime の NeZero p のインスタンスは確かめていない）。
