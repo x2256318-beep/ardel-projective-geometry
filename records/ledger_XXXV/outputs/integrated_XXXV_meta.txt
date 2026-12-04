@@ -1,0 +1,8 @@
+統合照合 XXXV（台帳 L67・L68、停止規則のもう 1 回）
+開始 2026-12-04 19:08:16
+種類 general-purpose、背景実行。照合者は報告を /tmp/indep_ledger_XXXV/report_XXXV.md にも保存する（XXXIV で報告の全文を失ったため）。
+依頼文 records/ledger_XXXV/integrated/request_XXXV.md
+入力 records/ledger_XXXV/integrated/input_XXXV.md（268 行）
+終了 2026-12-04 19:16:21 ごろ（開始と duration_ms からの計算）
+所要 485.1 秒（通知の duration_ms）、ツール 19 回（通知）。照合者の申告は 20 回（Write の失敗を含む）
+報告の保存は照合者の側で環境に拒まれたため、構築側が通知の本文を integrated_XXXV_output.md に写した
