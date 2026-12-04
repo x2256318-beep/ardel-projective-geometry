@@ -1,0 +1,7 @@
+統合照合 XXXIV（台帳 L67 と、草稿 1 の rev 182 の通しの照合）
+開始 2026-12-04 18:56:39
+終了 2026-12-04 19:03:09 ごろ（開始と duration_ms からの計算）
+所要 390.0 秒（通知の記録 duration_ms。照合者は約 20 分と申告）、ツール 20 回（通知の記録・照合者の申告とも）
+種類 general-purpose、背景実行。草稿 1 は照合者が Claude Docs の読み取り（atRev 182）で読んだ（complete: true）。照合者が起こした本文は draft_rev182.txt。
+依頼文 records/ledger_XXXIV/integrated/request_XXXIV.md（全文）
+入力 records/ledger_XXXIV/integrated/input_XXXIV.md（467 行）
