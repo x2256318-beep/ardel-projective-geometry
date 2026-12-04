@@ -7,7 +7,7 @@
 
 ## 開いている項目
 
-### L66：統合照合 XXXI の後の直し（2026-12-04 19:2x）
+### L66：統合照合 XXXI の後の直し（2026-12-04 18:4x）
 
 - 範囲：XXXI（`records/ledger_XXXI/outputs/integrated_XXXI_output.md`）の中 3・低 8・極低を受けた直し。
   - `notes/pag2_ncg_integration_audit.md`（版 4）：C14c を範囲の中の未決に移し、入っても値 𝔀 は公準のままなので IV は変わらないと書いた（中 3 の案 (b)。最終判定の 2 つ目の場合と「範囲と V」の段落、判定表の C14c の行）。C14c′ を一般の h に広げ、XXXI の照合者の 3 次指標の議論を構築側が追って足した（低 1）。§A の「未証明」を ℚ に限り、関数体のリーマン予想は Weil の定理と書いた（低 2）。第 2 の場合の文を A1 以外の準同型でない位相の族にも当てはまる形に（極低）。II の根拠を主に §5.2 に（3-4 の極低の残り）。I の理由に一般の h を足した。「h ≡ p⁻¹（T = log p）」を別々の選択と書いた。反転 J の K の部分。単純零点の帰属に Heath-Brown と Selberg。§4.1 は「a_p = 0 と Fr_p による固定だけ」。§G の 1 の「したがって」を構築側の読みに。冒頭の版の記録。
@@ -18,7 +18,7 @@
 - L63・L64 の記録の補い（XXXI の §4）：L63 には、§B「定義不足の点」の直し（「影響しない」→「最終判定の節で範囲を断る」、範囲が変わる直し）、Q4 に足した直接の証明（照合 2 の 1-1 の補強）、§A に足した証人 V、冒頭の「留保」の段落の版の記録、H(p) の書き方が書かれていなかった。L64 の範囲には、ノートの冒頭（「はい」の記録）、着手前の 4 点、着手前の内部重複も入る（いずれも XXXI の入力 §6 に全文があり、照らされた）。L63 の「著者の文面は鉤括弧の中だけ」は、CLAUDE.md の問いの「…」が言い換えであることを書いていなかった。閉じた記録ではないが、記録の文は書き換えず、ここで補う。
 - 扱い：XXXI に中があり、主張を変える直し（範囲の置き場所、確信度を弱める直し、要求の性格の直し）が入ったので、停止規則によりもう 1 回だけ統合照合（XXXIII）を行い、その後は規則で閉じる（2026-12-02 19:1x の著者の決定「もう 1 回の後は閉じる」）。XXXIII の入力は L63・L64・L65・L66。
 
-### L65：統合照合 XXXII の後の直し（2026-12-04 19:0x）
+### L65：統合照合 XXXII の後の直し（2026-12-04 18:4x）
 
 - 範囲：XXXII（`records/ledger_XXXII/outputs/integrated_XXXII_output.md`）の低・極低を受けた直し。
   - `docs/four-way-comparison.html`・`.en.html`：書誌の Connes 1999 を「本文を自動の読み取りで照合（2026-11-12、thm26 §3）」に、Connes–Consani 2023 を「要旨と講演スライドの抜粋を確認（thm26 §3）」に（低 1。thm26 §3 の表の 110 行で確かめた）。(a) の Connes 1999 の「ルート数・ε 因子は出てこない」を「ルート数は出てこない（thm26 §3 の表の欄）」に（極低 10）。(b) の否定的な結果を「外部からの注入、自明な実現、または循環論法（構築側の言い換え）」に（極低 9）。改訂記録の前置きを「2026-12-03 までの直しは独立照合を受けていない。2026-12-04 の項は 2 回目の照合と XXXII で照らした（その後の直しは L65）」に、冒頭の改訂の注記（日本語版の見出し下、英語版の末尾）の日付に 2026-12-03・2026-12-04 を足した（極低 11）。
@@ -52,7 +52,7 @@
 
 ```diff
 diff --git a/CLAUDE.en.md b/CLAUDE.en.md
-index 3cd59b3..4f87095 100644
+index 3cd59b3..2ef1989 100644
 --- a/CLAUDE.en.md
 +++ b/CLAUDE.en.md
 @@ -56,8 +56,8 @@ The purpose of these steps is not to avoid mapping. What is to be prevented is t
@@ -61,13 +61,13 @@ index 3cd59b3..4f87095 100644
  - **The remaining two items (points and P¹; the overlap and 0 ≠ ∞) were closed (the author's decision, 2026-12-02 21:05, "insert them", translated)**: the two items left unmarked in the list of open questions of draft 1 were closed with the builder side's draft wording. Builder-side record: by the four points of the convergence alarm following the author-side Muse's draft preregistration, and a blind question test (CLAUDE.md was in the checker's context), points and P¹ have empty residue (confidence: high; the set of places is the closed points of Spec ℤ together with ∞ (the closed points of the Arakelov compactification Spec ℤ̄) and does not coincide with the points of P¹(Ẑ); in function fields "places = closed points of ℙ¹" is on the side of the base curve, while the analogue of the stage P¹ is the fiber ℙ¹). The overlap and 0 ≠ ∞ have no computable residue (confidence: medium–high, the blind checker's view; at the point level 0 ≠ ∞; the overlap is U on the operator side, and placing it needs a Λ cutoff (the dilation generator on all of ℝ_{>0} is essentially self-adjoint, the checker's correction; tying the overlap U to the boundary condition of this cutoff is the builder side's reading, and the identification with the finite-level U_N is outside Lean; split as in the draft on 2026-12-02 after integrated check XXIV, very low 2; the old text "(builder-side reading; the identification with the finite-level U_N is outside Lean)" is in CLAUDE.en.md at commit 7285eb4, location added on 2026-12-03 after integrated check XXV, very low 1); with A1 accepted as input it decomposes completely (confidence: medium)). A statement joining them as "the same ∞" reduces, once its premise is corrected, to the known open problem of the diagonal of the product over 𝔽₁ (confidence: medium). `notes/pag2_gate_AB_20261202.md`. The author's "insert them" (translated) answered the builder side's question "please decide whether to close these two items and put the draft wording into the draft" (translated). Postscript 2026-12-02 21:2x: the old text of this builder-side record ("the point set of Spec ℤ̄", B summarized as "decomposes completely, confidence: medium–high", and without the status of the Λ cutoff and "once its premise is corrected") is in CLAUDE.en.md at commit b81f4da; corrected after integrated check XXIII, medium, low and very low findings.
 -- **The either-or for integration with Connes' noncommutative geometry (the author's decision, 2026-12-04 13:43, "keep A1", translated)**: the builder side's question (audit note `notes/pag2_ncg_integration_audit.md`, §F item 2 and §G item 1) was "keep the mapping torus as geometry (the holonomy is then limited to translations and A1 is dropped), or keep A1 (no mapping torus by a point map; the family of boundary phases is treated as a function on K̂)". Builder-side record: as a consequence, the boundary holonomy is not placed as a mapping torus of a point map Φ (U of the form M_ω C_Φ) (Proposition 3: A1's U is not of this form). If it is placed as phases on Connes' character components, the value 𝔀 remains A1 (a postulate) and does not come out of the constructions of Connes or CCM. The audit's final verdict is IV (within PAG's boundary holonomy, not integrable under the present definitions; confidence: medium–high).
 -- **The answer of gate G3 (whether A1's phase is induced by Connes' cutoff) was put into the draft (the author's decision, 2026-12-04 15:26, "please put it in", translated)**: the answer to the builder side's question proposing one sentence for the A1 section of draft 1. Builder-side record: one paragraph was added to section 2.3 of draft 1 at rev 170 (A1's phase is not singled out by Connes' cutoff, the Fourier transform or the reflection symmetry; the only condition imposed is α_{χ̄} = −α_χ; ε arises from the choice of splitting into ε and the ratio of L-factors and evaluating at s = 1/2). Grounds: the blind question test and the control-group test (confidence: high; CLAUDE.md was in the checkers' context). Gate G3 has empty residue and no part was started (`notes/pag2_gate_G3_20261204.md`).
-+- **The either-or for integration with Connes' noncommutative geometry (the author's decision, 2026-12-04 13:43, "keep A1", translated)**: the builder side's question (audit note `notes/pag2_ncg_integration_audit.md`, §F item 2 and §G item 1), paraphrased by the builder side (a paraphrase, not the original wording of the question), was "keep the mapping torus as geometry (the holonomy is then limited to translations and A1 is dropped), or keep A1 (no mapping torus by a point map; the family of boundary phases is treated as a function on K̂)". Builder-side record: as a consequence, the boundary holonomy is not placed as a mapping torus of a point map Φ (U of the form M_ω C_Φ) (Proposition 3: A1's U is not of this form). If it is placed as phases on Connes' character components, the value 𝔀 remains A1 (a postulate) and does not come out of the constructions of Connes or CCM. The audit's final verdict is IV (within PAG's boundary holonomy, not integrable under the present definitions; confidence: medium–high). The verdict rests on version 3 of the audit note, checked by integrated check XXXI (2026-12-04); later corrections (version 4, the placement of C14c etc.; the verdict unchanged) are in ledger L66 (postscript 2026-12-04 19:1x, XXXI low 7).
-+- **The answer of gate G3 (whether A1's phase is induced by Connes' cutoff) was put into the draft (the author's decision, 2026-12-04 15:26, "please put it in", translated)**: the answer to the builder side's question proposing one sentence for the A1 section of draft 1. Builder-side record: one paragraph was added to section 2.3 of draft 1 at rev 170 (A1's phase is not singled out by Connes' cutoff, the Fourier transform or the reflection symmetry; the only condition imposed is α_{χ̄} = −α_χ; ε arises from the choice of splitting into ε and the ratio of L-factors and evaluating at s = 1/2). Grounds: the blind question test and the control-group test (confidence: high; CLAUDE.md was in the checkers' context). Gate G3 has empty residue (blind: confidence medium–high) and no part was started (`notes/pag2_gate_G3_20261204.md`). Postscript 2026-12-04 19:1x (integrated check XXXI, medium 1, medium 2, low 7): the parenthetical of the draft paragraph (confidence, function fields, requirements that would single it out) was added by the builder side outside the proposed text; after XXXI, "a known answer (confidence: high)" became "an answer that follows briefly from known parts (blind, confidence: medium–high); 'not singled out' has confidence high", and "requirements equivalent to the target (Gram points, de Branges type)" became "a requirement inserting the constant of the functional equation as it is (Gram points), or a stronger requirement equivalent to GRH (de Branges type)" (rev 175–179, ledger L66).
++- **The either-or for integration with Connes' noncommutative geometry (the author's decision, 2026-12-04 13:43, "keep A1", translated)**: the builder side's question (audit note `notes/pag2_ncg_integration_audit.md`, §F item 2 and §G item 1), paraphrased by the builder side (a paraphrase, not the original wording of the question), was "keep the mapping torus as geometry (the holonomy is then limited to translations and A1 is dropped), or keep A1 (no mapping torus by a point map; the family of boundary phases is treated as a function on K̂)". Builder-side record: as a consequence, the boundary holonomy is not placed as a mapping torus of a point map Φ (U of the form M_ω C_Φ) (Proposition 3: A1's U is not of this form). If it is placed as phases on Connes' character components, the value 𝔀 remains A1 (a postulate) and does not come out of the constructions of Connes or CCM. The audit's final verdict is IV (within PAG's boundary holonomy, not integrable under the present definitions; confidence: medium–high). The verdict rests on version 3 of the audit note, checked by integrated check XXXI (2026-12-04); later corrections (version 4, the placement of C14c etc.; the verdict unchanged) are in ledger L66 (postscript 2026-12-04 18:4x, XXXI low 7).
++- **The answer of gate G3 (whether A1's phase is induced by Connes' cutoff) was put into the draft (the author's decision, 2026-12-04 15:26, "please put it in", translated)**: the answer to the builder side's question proposing one sentence for the A1 section of draft 1. Builder-side record: one paragraph was added to section 2.3 of draft 1 at rev 170 (A1's phase is not singled out by Connes' cutoff, the Fourier transform or the reflection symmetry; the only condition imposed is α_{χ̄} = −α_χ; ε arises from the choice of splitting into ε and the ratio of L-factors and evaluating at s = 1/2). Grounds: the blind question test and the control-group test (confidence: high; CLAUDE.md was in the checkers' context). Gate G3 has empty residue (blind: confidence medium–high) and no part was started (`notes/pag2_gate_G3_20261204.md`). Postscript 2026-12-04 18:4x (integrated check XXXI, medium 1, medium 2, low 7): the parenthetical of the draft paragraph (confidence, function fields, requirements that would single it out) was added by the builder side outside the proposed text; after XXXI, "a known answer (confidence: high)" became "an answer that follows briefly from known parts (blind, confidence: medium–high); 'not singled out' has confidence high", and "requirements equivalent to the target (Gram points, de Branges type)" became "a requirement inserting the constant of the functional equation as it is (Gram points), or a stronger requirement equivalent to GRH (de Branges type)" (rev 175–179, ledger L66).
  - Literature checks: MathSciNet will not be used (the author's decision). zbMATH has been done, with no item changing the status of the candidates (`notes/pag2_literature_zbmath_20261126.md`).
  - The detailed history (Parts 248–262, directions α, β, γ, audits, results of the internal-duplication audit) is in `CLAUDE-history.md` §2, §5 and §7 and in the notes.
  
 diff --git a/CLAUDE.md b/CLAUDE.md
-index f395845..41f2a6b 100644
+index f395845..fe9a544 100644
 --- a/CLAUDE.md
 +++ b/CLAUDE.md
 @@ -53,8 +53,8 @@
@@ -76,8 +76,8 @@ index f395845..41f2a6b 100644
  - **残り 2 項目（点と P¹、重なりと 0 ≠ ∞）を閉じた（2026-12-02 21:05、著者の決定「入れます」）**：草稿 1 の開いている問いの一覧に印のないまま残っていた 2 項目を、構築側の文案のとおり閉じた。構築側の記録：著者側 Muse の事前登録の下書きに従った収束アラームの 4 点と盲検の問いテスト（照合者の文脈に CLAUDE.md が入っていた）で、点と P¹ は残余は空（確信度：高。素点の集合は Spec ℤ の閉点に ∞ を足した集合（Arakelov のコンパクト化 Spec ℤ̄ の閉点）で P¹(Ẑ) の点とは一致しない。関数体の「素点＝ℙ¹ の閉点」は底の曲線の側で、舞台 P¹ の類比はファイバーの側）。重なりと 0 ≠ ∞ は計算できる残余は空（確信度：中〜高、盲検の見立て。点のレベルでは 0 ≠ ∞、重なりは作用素の側の U で、その置き場には Λ 切断が要る（ℝ_{>0} 全体の伸縮の生成子は本質的に自己共役、照合者の訂正。重なりの U をこの切断の境界条件と結びつけるのは構築側の読みで、有限レベルの U_N との同定は Lean の外。2026-12-02、統合照合 XXIV の極低 2 で草稿と同じに分けた。旧文「（構築側の読み。有限レベルの U_N との同定は Lean の外）」はコミット 7285eb4 の CLAUDE.md、2026-12-03 の統合照合 XXV の極低 1 で所在を足した）。A1 を入力として認めたうえで分解し尽くされる（確信度：中））。両者を結ぶ「同じ ∞」の文は、前提を直すと 𝔽₁ 上の積の対角線という既知の未解決問題に帰着する（確信度：中）。`notes/pag2_gate_AB_20261202.md`。著者の「入れます」は、構築側の問い「この 2 項目を閉じて文案を草稿に入れるかどうか、決めていただけますか」への答え。後注 2026-12-02 21:2x：この構築側の記録の旧文（「Spec ℤ̄ の点集合」、B を「分解し尽くされる、確信度：中〜高」とまとめ、Λ 切断の地位と「前提を直すと」を落としていた）はコミット b81f4da の CLAUDE.md にある。統合照合 XXIII の中 1・低・極低で直した。
 -- **Connes の非可換幾何との統合の二者択一（2026-12-04 13:43、著者の決定「A1 を保ちます」）**：構築側の問い（監査ノート `notes/pag2_ncg_integration_audit.md` の §F の 2・§G の 1）は、「写像トーラスを幾何として保つ（ホロノミーは平行移動に限られ、A1 は捨てる）か、A1 を保つ（点の写像による写像トーラスは使わず、境界の位相の族を K̂ の上の関数として扱う）か」。構築側の記録：帰結として、境界ホロノミーは点の写像 Φ による写像トーラス（U = M_ω C_Φ の形）としては置かない（命題 3：A1 の U はこの形にならない）。Connes の指標の成分ごとに位相として置く場合も、値を 𝔀 にするのは A1（公準）のままで、Connes・CCM の構成からは出ない。監査の最終判定は IV（PAG の境界ホロノミーの範囲で、現在の定義では統合不能。確信度：中〜高）。
 -- **関門 G3（Connes の切断から A1 の位相が誘導されるか）の答えを草稿に入れた（2026-12-04 15:26、著者の決定「入れてください」）**：構築側の問い「草稿 1 の A1 の節に、次の一文を足すことを提案します。…入れるかどうか決めていただけますか」への答え。構築側の記録：草稿 1 の 2.3 に rev 170 で 1 段落を足した（A1 の位相は Connes の切断・フーリエ変換・鏡映の対称からは一つに決まらず、課される条件は α_{χ̄} = −α_χ だけ。ε が出るのは ε と L の比の分け方と s = 1/2 の評価の選択から）。根拠は盲検の問いテストと対照群テスト（確信度：高、照合者の文脈に CLAUDE.md が入っていた）。関門 G3 は残余なしで、パートは始めていない（`notes/pag2_gate_G3_20261204.md`）。
-+- **Connes の非可換幾何との統合の二者択一（2026-12-04 13:43、著者の決定「A1 を保ちます」）**：構築側の問い（監査ノート `notes/pag2_ncg_integration_audit.md` の §F の 2・§G の 1）を構築側が言い換えると（言い換えであって問いの原文ではない）、「写像トーラスを幾何として保つ（ホロノミーは平行移動に限られ、A1 は捨てる）か、A1 を保つ（点の写像による写像トーラスは使わず、境界の位相の族を K̂ の上の関数として扱う）か」。構築側の記録：帰結として、境界ホロノミーは点の写像 Φ による写像トーラス（U = M_ω C_Φ の形）としては置かない（命題 3：A1 の U はこの形にならない）。Connes の指標の成分ごとに位相として置く場合も、値を 𝔀 にするのは A1（公準）のままで、Connes・CCM の構成からは出ない。監査の最終判定は IV（PAG の境界ホロノミーの範囲で、現在の定義では統合不能。確信度：中〜高）。判定は監査ノートの版 3 に基づき、統合照合 XXXI（2026-12-04）で照らした。その後の直し（版 4、C14c の置き場所など。判定は変えていない）は台帳 L66（後注 2026-12-04 19:1x、XXXI の低 7）。
-+- **関門 G3（Connes の切断から A1 の位相が誘導されるか）の答えを草稿に入れた（2026-12-04 15:26、著者の決定「入れてください」）**：構築側の問い「草稿 1 の A1 の節に、次の一文を足すことを提案します。…入れるかどうか決めていただけますか」への答え。構築側の記録：草稿 1 の 2.3 に rev 170 で 1 段落を足した（A1 の位相は Connes の切断・フーリエ変換・鏡映の対称からは一つに決まらず、課される条件は α_{χ̄} = −α_χ だけ。ε が出るのは ε と L の比の分け方と s = 1/2 の評価の選択から）。根拠は盲検の問いテストと対照群テスト（確信度：高、照合者の文脈に CLAUDE.md が入っていた）。関門 G3 は残余なし（盲検：確信度 中〜高）で、パートは始めていない（`notes/pag2_gate_G3_20261204.md`）。後注 2026-12-04 19:1x（統合照合 XXXI の中 1・中 2・低 7）：草稿の段落の括弧書き（確信度、関数体、一つに決める要求）は構築側が提案文の外に足したもので、XXXI の指摘で「既知の答え（確信度：高）」を「既知の部品から短く出る答え（盲検、確信度：中〜高）。『一つに決まらない』は確信度：高」に、「目標と同値な要求（Gram 点、de Branges 型）」を「関数等式の定数をそのまま入れる要求（Gram 点）か、GRH と同値でより強い要求（de Branges 型）」に直した（rev 175〜179、台帳 L66）。
++- **Connes の非可換幾何との統合の二者択一（2026-12-04 13:43、著者の決定「A1 を保ちます」）**：構築側の問い（監査ノート `notes/pag2_ncg_integration_audit.md` の §F の 2・§G の 1）を構築側が言い換えると（言い換えであって問いの原文ではない）、「写像トーラスを幾何として保つ（ホロノミーは平行移動に限られ、A1 は捨てる）か、A1 を保つ（点の写像による写像トーラスは使わず、境界の位相の族を K̂ の上の関数として扱う）か」。構築側の記録：帰結として、境界ホロノミーは点の写像 Φ による写像トーラス（U = M_ω C_Φ の形）としては置かない（命題 3：A1 の U はこの形にならない）。Connes の指標の成分ごとに位相として置く場合も、値を 𝔀 にするのは A1（公準）のままで、Connes・CCM の構成からは出ない。監査の最終判定は IV（PAG の境界ホロノミーの範囲で、現在の定義では統合不能。確信度：中〜高）。判定は監査ノートの版 3 に基づき、統合照合 XXXI（2026-12-04）で照らした。その後の直し（版 4、C14c の置き場所など。判定は変えていない）は台帳 L66（後注 2026-12-04 18:4x、XXXI の低 7）。
++- **関門 G3（Connes の切断から A1 の位相が誘導されるか）の答えを草稿に入れた（2026-12-04 15:26、著者の決定「入れてください」）**：構築側の問い「草稿 1 の A1 の節に、次の一文を足すことを提案します。…入れるかどうか決めていただけますか」への答え。構築側の記録：草稿 1 の 2.3 に rev 170 で 1 段落を足した（A1 の位相は Connes の切断・フーリエ変換・鏡映の対称からは一つに決まらず、課される条件は α_{χ̄} = −α_χ だけ。ε が出るのは ε と L の比の分け方と s = 1/2 の評価の選択から）。根拠は盲検の問いテストと対照群テスト（確信度：高、照合者の文脈に CLAUDE.md が入っていた）。関門 G3 は残余なし（盲検：確信度 中〜高）で、パートは始めていない（`notes/pag2_gate_G3_20261204.md`）。後注 2026-12-04 18:4x（統合照合 XXXI の中 1・中 2・低 7）：草稿の段落の括弧書き（確信度、関数体、一つに決める要求）は構築側が提案文の外に足したもので、XXXI の指摘で「既知の答え（確信度：高）」を「既知の部品から短く出る答え（盲検、確信度：中〜高）。『一つに決まらない』は確信度：高」に、「目標と同値な要求（Gram 点、de Branges 型）」を「関数等式の定数をそのまま入れる要求（Gram 点）か、GRH と同値でより強い要求（de Branges 型）」に直した（rev 175〜179、台帳 L66）。
  - 文献照合：MathSciNet は実施しない（著者の決定）。zbMATH は実施済みで、候補の地位を変える項目はなかった（`notes/pag2_literature_zbmath_20261126.md`）。
  - 詳しい経緯（Part 248〜262、方向 α・β・γ、監査、内部重複の監査結果）は `CLAUDE-history.md` §2・§5・§7 と各ノート。
  
@@ -214,7 +214,7 @@ index 99ccdbb..160dfa9 100644
  
  ## 1. 読んだもの・読み方の留保
 diff --git a/notes/pag2_gate_G3_20261204.md b/notes/pag2_gate_G3_20261204.md
-index e7696ea..87a36b6 100644
+index e7696ea..1ad56e2 100644
 --- a/notes/pag2_gate_G3_20261204.md
 +++ b/notes/pag2_gate_G3_20261204.md
 @@ -24,25 +24,27 @@
@@ -251,7 +251,7 @@ index e7696ea..87a36b6 100644
  
  **草稿に入れた（2026-12-04 15:26、著者の決定「入れてください」）**：草稿 1 の 2.3（公準 A1）の「ルート数が条件を満たすことは整合性の確認にすぎず…」の段落の後に、rev 170 で 1 段落を足した。文面は上の案に、関数体でも同じ結論であることと、一つに決めるには目標と同値な要求（Gram 点、de Branges 型）が要ることを括弧で添えたもの。
 +
-+**統合照合 XXXI の後の直し（2026-12-04 19:1x、台帳 L66）**：XXXI（`records/ledger_XXXI/`）の中 1・中 2 を受けて、草稿 1 の rev 170 の段落の括弧書き（構築側が提案文の外に足したもの：「既知の答え」、確信度、関数体、Gram 点・de Branges 型）を直した（rev 175〜）。提案文（上の「基礎文書に入れる候補」の鉤括弧の中）と著者の決定「入れてください」は書き換えていない。時刻の補い：盲検と対照群の照合者が出力に書いた所要時間（約 30〜35 分）は自己申告で、実際の所要時間は約 7 分と約 6 分（13:46 開始、13:53 ごろ終了）。
++**統合照合 XXXI の後の直し（2026-12-04 18:4x、台帳 L66）**：XXXI（`records/ledger_XXXI/`）の中 1・中 2 を受けて、草稿 1 の rev 170 の段落の括弧書き（構築側が提案文の外に足したもの：「既知の答え」、確信度、関数体、Gram 点・de Branges 型）を直した（rev 175〜）。提案文（上の「基礎文書に入れる候補」の鉤括弧の中）と著者の決定「入れてください」は書き換えていない。時刻の補い：盲検と対照群の照合者が出力に書いた所要時間（約 30〜35 分）は自己申告で、実際の所要時間は約 7 分と約 6 分（13:46 開始、13:53 ごろ終了）。
 diff --git a/notes/pag2_ncg_integration_audit.md b/notes/pag2_ncg_integration_audit.md
 index 67370f2..c2e3683 100644
 --- a/notes/pag2_ncg_integration_audit.md
@@ -347,22 +347,22 @@ index 67370f2..c2e3683 100644
 -- 独立照合：照合 1 の依頼文 `prompt_check1.md`、出力 `output_check1.md`（2026-12-04 08:30 開始、約 40 分）。照合 2（統合照合）の依頼文 `prompt_check2.md`・差分 `input2_fixes.diff`、出力 `output_check2.md`（2026-12-04 08:45 開始、約 45 分）。版 3 の直しは照合を受けていない（台帳 L63）。
 +- 独立照合：照合 1 の依頼文 `prompt_check1.md`、出力 `output_check1.md`（2026-12-04 08:30 開始、約 40 分）。照合 2（統合照合）の依頼文 `prompt_check2.md`・差分 `input2_fixes.diff`、出力 `output_check2.md`（2026-12-04 08:45 開始、約 45 分）。版 3 の直しは統合照合 XXXI（`records/ledger_XXXI/`）で照らし、その後の直しは台帳 L66。
 diff --git a/records/gate_G3_20261204/output_blind.md b/records/gate_G3_20261204/output_blind.md
-index 999183a..2596b0c 100644
+index 999183a..394f14f 100644
 --- a/records/gate_G3_20261204/output_blind.md
 +++ b/records/gate_G3_20261204/output_blind.md
 @@ -1,4 +1,4 @@
 -# 盲検の問いテストの出力（2026-12-04 13:46 開始、約 30〜35 分、文脈なしのエージェント）
-+# 盲検の問いテストの出力（2026-12-04 13:46 開始、文脈なしのエージェント。照合者は出力に所要時間を約 30〜35 分と書いたが、実際は約 6〜7 分（13:53 ごろ終了）。後注 2026-12-04 19:1x、統合照合 XXXI）
++# 盲検の問いテストの出力（2026-12-04 13:46 開始、文脈なしのエージェント。照合者は出力に所要時間を約 30〜35 分と書いたが、実際は約 6〜7 分（13:53 ごろ終了）。後注 2026-12-04 18:4x、統合照合 XXXI）
  
  依頼文は `prompt_blind.md`。照合者は作業ディレクトリのファイルを読んでいないと述べている（CLAUDE.md は文脈に入っていたので完全な盲検ではない）。計算のスクリプトは照合者の /tmp/g3check から `blind_calc/` に写した（chk.py、zchk.py）。以下は出力（体裁だけ整えた）。
  
 diff --git a/records/gate_G3_20261204/output_control.md b/records/gate_G3_20261204/output_control.md
-index fa96627..69f8003 100644
+index fa96627..003c432 100644
 --- a/records/gate_G3_20261204/output_control.md
 +++ b/records/gate_G3_20261204/output_control.md
 @@ -1,4 +1,4 @@
 -# 対照群テストの出力（2026-12-04 13:46 開始、約 30〜35 分、文脈なしのエージェント）
-+# 対照群テストの出力（2026-12-04 13:46 開始、文脈なしのエージェント。照合者は出力に所要時間を約 30〜35 分と書いたが、実際は約 6〜7 分（13:53 ごろ終了）。後注 2026-12-04 19:1x、統合照合 XXXI）
++# 対照群テストの出力（2026-12-04 13:46 開始、文脈なしのエージェント。照合者は出力に所要時間を約 30〜35 分と書いたが、実際は約 6〜7 分（13:53 ごろ終了）。後注 2026-12-04 18:4x、統合照合 XXXI）
  
  依頼文は `prompt_control.md`。照合者は作業ディレクトリのファイルを読んでいないと述べている（CLAUDE.md は文脈に入っていた）。計算のスクリプトは照合者の /tmp/g3calc から `control_calc/` に写した（ff.py、theta.py、det.py）。以下は出力（体裁だけ整えた）。
  
@@ -742,14 +742,14 @@ III を採らない理由：群oid の水準の対応（Q4）は、平行移動�
 
 **草稿に入れた（2026-12-04 15:26、著者の決定「入れてください」）**：草稿 1 の 2.3（公準 A1）の「ルート数が条件を満たすことは整合性の確認にすぎず…」の段落の後に、rev 170 で 1 段落を足した。文面は上の案に、関数体でも同じ結論であることと、一つに決めるには目標と同値な要求（Gram 点、de Branges 型）が要ることを括弧で添えたもの。
 
-**統合照合 XXXI の後の直し（2026-12-04 19:1x、台帳 L66）**：XXXI（`records/ledger_XXXI/`）の中 1・中 2 を受けて、草稿 1 の rev 170 の段落の括弧書き（構築側が提案文の外に足したもの：「既知の答え」、確信度、関数体、Gram 点・de Branges 型）を直した（rev 175〜）。提案文（上の「基礎文書に入れる候補」の鉤括弧の中）と著者の決定「入れてください」は書き換えていない。時刻の補い：盲検と対照群の照合者が出力に書いた所要時間（約 30〜35 分）は自己申告で、実際の所要時間は約 7 分と約 6 分（13:46 開始、13:53 ごろ終了）。
+**統合照合 XXXI の後の直し（2026-12-04 18:4x、台帳 L66）**：XXXI（`records/ledger_XXXI/`）の中 1・中 2 を受けて、草稿 1 の rev 170 の段落の括弧書き（構築側が提案文の外に足したもの：「既知の答え」、確信度、関数体、Gram 点・de Branges 型）を直した（rev 175〜）。提案文（上の「基礎文書に入れる候補」の鉤括弧の中）と著者の決定「入れてください」は書き換えていない。時刻の補い：盲検と対照群の照合者が出力に書いた所要時間（約 30〜35 分）は自己申告で、実際の所要時間は約 7 分と約 6 分（13:46 開始、13:53 ごろ終了）。
 
 
 ## §8 関門 G3 の盲検と対照群の出力（XXXI の入力 §7・§8 と同じもの。見出しの後注だけ足した）
 
 ### 盲検
 
-# 盲検の問いテストの出力（2026-12-04 13:46 開始、文脈なしのエージェント。照合者は出力に所要時間を約 30〜35 分と書いたが、実際は約 6〜7 分（13:53 ごろ終了）。後注 2026-12-04 19:1x、統合照合 XXXI）
+# 盲検の問いテストの出力（2026-12-04 13:46 開始、文脈なしのエージェント。照合者は出力に所要時間を約 30〜35 分と書いたが、実際は約 6〜7 分（13:53 ごろ終了）。後注 2026-12-04 18:4x、統合照合 XXXI）
 
 依頼文は `prompt_blind.md`。照合者は作業ディレクトリのファイルを読んでいないと述べている（CLAUDE.md は文脈に入っていたので完全な盲検ではない）。計算のスクリプトは照合者の /tmp/g3check から `blind_calc/` に写した（chk.py、zchk.py）。以下は出力（体裁だけ整えた）。
 
@@ -779,7 +779,7 @@ III を採らない理由：群oid の水準の対応（Q4）は、平行移動�
 
 ### 対照群
 
-# 対照群テストの出力（2026-12-04 13:46 開始、文脈なしのエージェント。照合者は出力に所要時間を約 30〜35 分と書いたが、実際は約 6〜7 分（13:53 ごろ終了）。後注 2026-12-04 19:1x、統合照合 XXXI）
+# 対照群テストの出力（2026-12-04 13:46 開始、文脈なしのエージェント。照合者は出力に所要時間を約 30〜35 分と書いたが、実際は約 6〜7 分（13:53 ごろ終了）。後注 2026-12-04 18:4x、統合照合 XXXI）
 
 依頼文は `prompt_control.md`。照合者は作業ディレクトリのファイルを読んでいないと述べている（CLAUDE.md は文脈に入っていた）。計算のスクリプトは照合者の /tmp/g3calc から `control_calc/` に写した（ff.py、theta.py、det.py）。以下は出力（体裁だけ整えた）。
 
