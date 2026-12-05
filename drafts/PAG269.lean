@@ -35,8 +35,8 @@ section General
 
 variable {N : ℕ} [NeZero N]
 
-/-- 指標の関数は 0 でない（単位元で値 1）。 -/
 omit [NeZero N] in
+/-- 指標の関数は 0 でない（単位元で値 1）。 -/
 theorem charU_ne_zero (χ : DirichletCharacter ℂ N) : charU χ ≠ 0 := by
   intro h
   have h1 := congrFun h 1
@@ -231,13 +231,13 @@ theorem norm_sub_stdAddChar_le (x y : ZMod N) : ‖(stdAddChar x : ℂ) - stdAdd
         norm_sub_le _ _
     _ = 2 := by rw [norm_stdAddChar, norm_stdAddChar]; norm_num
 
-/-- (1 : ZMod N)⁻¹ = 1。 -/
 omit [NeZero N] in
+/-- (1 : ZMod N)⁻¹ = 1。 -/
 theorem inv_one_zmod : (1 : ZMod N)⁻¹ = 1 := by
   simp
 
-/-- 自明な指標は単数の逆元で 1。 -/
 omit [NeZero N] in
+/-- 自明な指標は単数の逆元で 1。 -/
 theorem one_apply_inv {a : ZMod N} (ha : IsUnit a) : (1 : DirichletCharacter ℂ N) a⁻¹ = 1 := by
   obtain ⟨u, rfl⟩ := ha
   rw [ZMod.inv_coe_unit]
@@ -313,13 +313,13 @@ theorem sqrt_le_of_eq {c₁ c₂ w₁ w₂ : ℂ} (hw₁ : ‖w₁‖ ≤ 2) (hw
   exact le_of_mul_le_mul_right h3 hφ
 
 theorem norm_one_sub_I_sq : ‖(1 - I : ℂ)‖ ^ 2 = 2 := by
-  rw [← Complex.normSq_eq_norm_sq]; simp [Complex.normSq_apply]
+  rw [← Complex.normSq_eq_norm_sq]; simp [Complex.normSq_apply]; norm_num
 
 theorem norm_one_add_I_sq : ‖(1 + I : ℂ)‖ ^ 2 = 2 := by
-  rw [← Complex.normSq_eq_norm_sq]; simp [Complex.normSq_apply]
+  rw [← Complex.normSq_eq_norm_sq]; simp [Complex.normSq_apply]; norm_num
 
 theorem norm_neg_two_I_sq : ‖(-2 * I : ℂ)‖ ^ 2 = 4 := by
-  rw [← Complex.normSq_eq_norm_sq]; simp [Complex.normSq_apply]
+  rw [← Complex.normSq_eq_norm_sq]; simp [Complex.normSq_apply]; norm_num
 
 /-- **4c.** 原始的でない指標は、導手のすべての真の約数 c について c ∣ n − 1 となる単数 n で値 1。 -/
 theorem apply_eq_one_of_not_isPrimitive (χ : DirichletCharacter ℂ N) (hχ : ¬ χ.IsPrimitive)
