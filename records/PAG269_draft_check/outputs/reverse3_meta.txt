@@ -1,0 +1,6 @@
+逆翻訳 3 回目（第 11 の型、コンパイル後の版）
+開始：2026-12-05 22:13:36 JST（reverse3_start.txt）
+所要：約 185 秒（照合者のツール 6 回）
+照合者：文脈を共有しない新しいエージェント（general-purpose）。入力は definitions.lean と formal_statements_v3.lean だけ（依頼文 prompt_reverse_v3.md）。照合者は CLAUDE.md と記憶を根拠に使っていないと書いた。
+formal_statements_v3.lean：ルートの PAG269.lean から /home/claude/tools/extract_stmts.py（コメントを外し、括弧の深さ 0 の := で切る）で切り出した。33 件。v2 との違いは omit [NeZero N] in の 3 行だけ。
+構築側の照らし：33 件の逆翻訳はすべて意図と食い違わない。指摘の格付け（構築側）は低・極低だけ（ノート §2c）。直しはしない。
