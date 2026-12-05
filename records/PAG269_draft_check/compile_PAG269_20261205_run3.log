@@ -1,0 +1,8 @@
+== lean Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)
+'PAG.Part265.UA1_eq_id_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part265.units_sq_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part265.UA1_eq_id_of_dvd_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part265.key_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part265.dvd_24_of_UA1_eq_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part265.UA1_eq_id_iff_dvd_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+== exit 0

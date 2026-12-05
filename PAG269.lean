@@ -1,10 +1,13 @@
 /-
-  アーデル射影幾何 — Part 265（PAG269）【草稿・未コンパイル】（2026-12-03）
+  アーデル射影幾何 — Part 265（PAG269）（2026-12-03 起草、2026-12-05 コンパイル）
 
-  状態：この環境には Lean のツールチェーンがなく（以前の作業場所 /home/claude/leanwork は新しいコンテナで消え、
-  ネットワークの遮断で elan と Mathlib のキャッシュを取得できない）、このファイルは一度もコンパイルしていない。
-  sorry は書いていないが、sorry 0・警告 0・`#print axioms` はどれも確かめていない。件数（定理・補題 3,695 件）にも
-  xlsx にも数えない。コンパイルできる環境で通してから、ルートの PAG269.lean に移す。
+  状態：2026-12-05 22:0x に著者の手元でコンパイルした（Lean 4.36.0-rc1、lakefile 固定のコミットの Mathlib、
+  `lake env lean PAG269.lean`）。エラー 0・警告 0・sorry 0。`#print axioms` は下の 6 つの宣言とも
+  propext・Classical.choice・Quot.sound だけ。ログは `records/PAG269_draft_check/compile_PAG269_20261205_run3.log`
+  （1・2 回目のエラーと直しは run1・run2 と台帳 L57）。コンパイルは構築側の環境ではなく著者の手元で行った。
+  lakefile の roots には足していない（PAG264〜268 と同じ扱い）。2026-12-03 の逆翻訳の後に、3 つの補題
+  （charU_ne_zero・inv_one_zmod・one_apply_inv）の形式文から使われない [NeZero N] を外した（仮定を弱める向き）。
+  形式文の照合（台帳 L57）はまだ。件数（定理・補題 3,695 件）と xlsx には、照合の後に数える。
 
   内容：短期層の小さいノート `notes/pag2_UN_identity_24.md` の §2 を Lean の文にする。
   1. U_N = I ⇔ すべての指標で phaseA1 = 1（UA1_eq_id_iff）
