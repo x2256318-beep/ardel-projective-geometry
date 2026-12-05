@@ -5,9 +5,11 @@
   `lake env lean PAG269.lean`）。エラー 0・警告 0・sorry 0。`#print axioms` は下の 6 つの宣言とも
   propext・Classical.choice・Quot.sound だけ。ログは `records/PAG269_draft_check/compile_PAG269_20261205_run3.log`
   （1・2 回目のエラーと直しは run1・run2 と台帳 L57）。コンパイルは構築側の環境ではなく著者の手元で行った。
-  lakefile の roots には足していない（PAG264〜268 と同じ扱い）。2026-12-03 の逆翻訳の後に、3 つの補題
+  lakefile の roots には足していない（lakefile の roots は PAG263 まで）。2026-12-03 の逆翻訳の後に、3 つの補題
   （charU_ne_zero・inv_one_zmod・one_apply_inv）の形式文から使われない [NeZero N] を外した（仮定を弱める向き）。
-  形式文の照合（台帳 L57）はまだ。件数（定理・補題 3,695 件）と xlsx には、照合の後に数える。
+  形式文の照合（逆翻訳 3 回目、2026-12-05 22:13〜22:16）で 33 件が意図どおりに読め、台帳 L57 を閉じた。
+  短期層の小さいノートなので、PAG267・PAG268 と同じく件数（定理・補題 3,695 件）と xlsx の外に置く（構築側の判断）。
+  （2026-12-06、統合照合 XXXVI の中 5 で直した。旧文「形式文の照合（台帳 L57）はまだ。件数…と xlsx には、照合の後に数える。」）
 
   内容：短期層の小さいノート `notes/pag2_UN_identity_24.md` の §2 を Lean の文にする。
   1. U_N = I ⇔ すべての指標で phaseA1 = 1（UA1_eq_id_iff）
