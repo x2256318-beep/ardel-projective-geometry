@@ -36,6 +36,7 @@ section General
 variable {N : ℕ} [NeZero N]
 
 /-- 指標の関数は 0 でない（単位元で値 1）。 -/
+omit [NeZero N] in
 theorem charU_ne_zero (χ : DirichletCharacter ℂ N) : charU χ ≠ 0 := by
   intro h
   have h1 := congrFun h 1
@@ -92,7 +93,7 @@ theorem units_sq_eq_one_of_dvd_24 {N : ℕ} (hN : N ∣ 24) (u : (ZMod N)ˣ) : u
 theorem prime_le_three_of_units_sq {p : ℕ} (hp : p.Prime) (h : ∀ v : (ZMod p)ˣ, v ^ 2 = 1) :
     p ≤ 3 := by
   by_contra hlt
-  push_neg at hlt
+  push Not at hlt
   have hcop : Nat.Coprime 2 p := (Nat.coprime_primes Nat.prime_two hp).mpr (by omega)
   have h4 := congrArg Units.val (h (ZMod.unitOfCoprime 2 hcop))
   rw [Units.val_pow_eq_pow_val, ZMod.coe_unitOfCoprime, Units.val_one] at h4
@@ -166,11 +167,11 @@ theorem rootNum_eq_one_of_sq {M : ℕ} [NeZero M] (ψ : DirichletCharacter ℂ M
   obtain ⟨he, ho⟩ := PAG.Part198.gaussSum_real M ψ hψ h2
   unfold rootNum
   rcases ψ.even_or_odd with h | h
-  · rw [if_pos h, he h, one_mul, div_self hs]
+  · rw [ite_eq_left h, he h, one_mul, div_self hs]
   · have hne : ¬ ψ.Even := fun he' => by
       have h' : (1 : ℂ) = -1 := he'.symm.trans h
       norm_num at h'
-    rw [if_neg hne, ho h, div_self (mul_ne_zero I_ne_zero hs)]
+    rw [ite_eq_right hne, ho h, div_self (mul_ne_zero I_ne_zero hs)]
 
 /-- N ∣ 24 なら、法 N のすべての指標で phaseA1 = 1。 -/
 theorem phaseA1_eq_one_of_dvd_24 {N : ℕ} [NeZero N] (hN : N ∣ 24)
@@ -198,7 +199,7 @@ theorem Kl_one (ψ : AddChar (ZMod N) ℂ) (c : ZMod N) : PAG.Kloosterman.Kl ψ 
         (Fintype.sum_equiv (Equiv.funUnique (Fin 1) (ZMod N)).symm
           (fun y => if y = c then ψ y else 0)
           (fun x : Fin 1 → ZMod N => if ∏ i, x i = c then ψ (∑ i, x i) else 0)
-          (fun y => by simp [Fin.prod_univ_one, Fin.sum_univ_one])).symm
+          (fun y => by simp)).symm
     _ = ψ c := by simp
 
 /-- 偶奇の重み ε(χ) を付けた直交関係：Σ_χ χ(a⁻¹)·ε(χ)·τ(χ) = (φ(N)/2)·((1 − i)ψ(a) + (1 + i)ψ(−a))。 -/
@@ -231,11 +232,12 @@ theorem norm_sub_stdAddChar_le (x y : ZMod N) : ‖(stdAddChar x : ℂ) - stdAdd
     _ = 2 := by rw [norm_stdAddChar, norm_stdAddChar]; norm_num
 
 /-- (1 : ZMod N)⁻¹ = 1。 -/
+omit [NeZero N] in
 theorem inv_one_zmod : (1 : ZMod N)⁻¹ = 1 := by
-  have := ZMod.inv_coe_unit (1 : (ZMod N)ˣ)
-  simpa using this
+  simp
 
 /-- 自明な指標は単数の逆元で 1。 -/
+omit [NeZero N] in
 theorem one_apply_inv {a : ZMod N} (ha : IsUnit a) : (1 : DirichletCharacter ℂ N) a⁻¹ = 1 := by
   obtain ⟨u, rfl⟩ := ha
   rw [ZMod.inv_coe_unit]
@@ -267,7 +269,7 @@ theorem key_eq {a : ZMod N} (ha : IsUnit a) (ha1 : a ≠ 1)
   have horth : ∑ χ : DirichletCharacter ℂ N, χ a⁻¹ = 0 := by
     have := DirichletCharacter.sum_char_inv_mul_char_eq ℂ ha (1 : ZMod N)
     simp only [map_one, mul_one] at this
-    rw [if_neg ha1] at this
+    rw [ite_eq_right ha1] at this
     exact this
   have hcard : Fintype.card (DirichletCharacter ℂ N) = N.totient := by
     rw [← Nat.card_eq_fintype_card]
@@ -311,13 +313,13 @@ theorem sqrt_le_of_eq {c₁ c₂ w₁ w₂ : ℂ} (hw₁ : ‖w₁‖ ≤ 2) (hw
   exact le_of_mul_le_mul_right h3 hφ
 
 theorem norm_one_sub_I_sq : ‖(1 - I : ℂ)‖ ^ 2 = 2 := by
-  rw [← Complex.normSq_eq_norm_sq]; simp [Complex.normSq_apply] <;> norm_num
+  rw [← Complex.normSq_eq_norm_sq]; simp [Complex.normSq_apply]
 
 theorem norm_one_add_I_sq : ‖(1 + I : ℂ)‖ ^ 2 = 2 := by
-  rw [← Complex.normSq_eq_norm_sq]; simp [Complex.normSq_apply] <;> norm_num
+  rw [← Complex.normSq_eq_norm_sq]; simp [Complex.normSq_apply]
 
 theorem norm_neg_two_I_sq : ‖(-2 * I : ℂ)‖ ^ 2 = 4 := by
-  rw [← Complex.normSq_eq_norm_sq]; simp [Complex.normSq_apply] <;> norm_num
+  rw [← Complex.normSq_eq_norm_sq]; simp [Complex.normSq_apply]
 
 /-- **4c.** 原始的でない指標は、導手のすべての真の約数 c について c ∣ n − 1 となる単数 n で値 1。 -/
 theorem apply_eq_one_of_not_isPrimitive (χ : DirichletCharacter ℂ N) (hχ : ¬ χ.IsPrimitive)
@@ -400,9 +402,16 @@ theorem UA1_ne_id_nine {N : ℕ} [NeZero N] (hN : N = 9) : UA1 (N := N) ≠ Line
     (key_eq ha ha1 hW)
   have hA := norm_one_sub_I_sq
   have hB := norm_one_add_I_sq
-  nlinarith [Real.sq_sqrt (Nat.cast_nonneg 9 : (0 : ℝ) ≤ ((9 : ℕ) : ℝ)),
-    Real.sqrt_nonneg ((9 : ℕ) : ℝ), norm_nonneg (1 - I : ℂ), norm_nonneg (1 + I : ℂ),
-    sq_nonneg (‖(1 - I : ℂ)‖ - ‖(1 + I : ℂ)‖)]
+  -- √9 = 3、‖1 ∓ I‖ = √2 < 71/50 なので 3 ≤ ‖1 − I‖ + ‖1 + I‖ < 142/50 は矛盾。
+  have hs : Real.sqrt ((9 : ℕ) : ℝ) = 3 := by
+    rw [show ((9 : ℕ) : ℝ) = (3 : ℝ) ^ 2 by norm_num]
+    exact Real.sqrt_sq (by norm_num)
+  have hs' : Real.sqrt (9 : ℝ) = 3 := by
+    rw [show (9 : ℝ) = (3 : ℝ) ^ 2 by norm_num]
+    exact Real.sqrt_sq (by norm_num)
+  have hA' : ‖(1 - I : ℂ)‖ < 71 / 50 := by nlinarith [norm_nonneg (1 - I : ℂ)]
+  have hB' : ‖(1 + I : ℂ)‖ < 71 / 50 := by nlinarith [norm_nonneg (1 + I : ℂ)]
+  linarith
 
 /-- **4f.** 法 16 では U_16 ≠ I（a = 9、a⁻¹ = 9 ≡ 1 mod 8）。 -/
 theorem UA1_ne_id_sixteen {N : ℕ} [NeZero N] (hN : N = 16) : UA1 (N := N) ≠ LinearMap.id := by
@@ -430,25 +439,33 @@ theorem UA1_ne_id_sixteen {N : ℕ} [NeZero N] (hN : N = 16) : UA1 (N := N) ≠ 
     (key_eq ha ha1 hW)
   have hA := norm_one_sub_I_sq
   have hB := norm_one_add_I_sq
-  nlinarith [Real.sq_sqrt (Nat.cast_nonneg 16 : (0 : ℝ) ≤ ((16 : ℕ) : ℝ)),
-    Real.sqrt_nonneg ((16 : ℕ) : ℝ), norm_nonneg (1 - I : ℂ), norm_nonneg (1 + I : ℂ),
-    sq_nonneg (‖(1 - I : ℂ)‖ - ‖(1 + I : ℂ)‖)]
+  -- √16 = 4、‖1 ∓ I‖ = √2 < 3/2 なので 4 ≤ ‖1 − I‖ + ‖1 + I‖ < 3 は矛盾。
+  have hs : Real.sqrt ((16 : ℕ) : ℝ) = 4 := by
+    rw [show ((16 : ℕ) : ℝ) = (4 : ℝ) ^ 2 by norm_num]
+    exact Real.sqrt_sq (by norm_num)
+  have hs' : Real.sqrt (16 : ℝ) = 4 := by
+    rw [show (16 : ℝ) = (4 : ℝ) ^ 2 by norm_num]
+    exact Real.sqrt_sq (by norm_num)
+  have hA' : ‖(1 - I : ℂ)‖ < 3 / 2 := by nlinarith [norm_nonneg (1 - I : ℂ)]
+  have hB' : ‖(1 + I : ℂ)‖ < 3 / 2 := by nlinarith [norm_nonneg (1 + I : ℂ)]
+  linarith
 
 /-- **4.** U_N = I ⇒ N ∣ 24。 -/
 theorem dvd_24_of_UA1_eq_id {N : ℕ} [NeZero N] (hU : UA1 (N := N) = LinearMap.id) : N ∣ 24 := by
   refine dvd_24_of_forall (fun p hp hpN => ?_) (fun h16 => ?_) (fun h9 => ?_)
   · by_contra h3
-    push_neg at h3
+    push Not at h3
     have h5 : 5 ≤ p := by
       rcases (show p = 4 ∨ 5 ≤ p by omega) with h4 | h5
-      · exact absurd (h4 ▸ hp) (by norm_num)
+      · exfalso
+        rcases hp.eq_one_or_self_of_dvd 2 (by rw [h4]; exact ⟨2, rfl⟩) with h | h <;> omega
       · exact h5
-    haveI : Fact p.Prime := ⟨hp⟩
-    haveI : NeZero p := ⟨hp.ne_zero⟩
+    have : Fact p.Prime := ⟨hp⟩
+    have : NeZero p := ⟨hp.ne_zero⟩
     exact UA1_ne_id_prime h5 (UA1_eq_id_of_dvd hpN hU)
-  · haveI : NeZero 16 := ⟨by norm_num⟩
+  · have : NeZero 16 := ⟨by norm_num⟩
     exact UA1_ne_id_sixteen (N := 16) rfl (UA1_eq_id_of_dvd h16 hU)
-  · haveI : NeZero 9 := ⟨by norm_num⟩
+  · have : NeZero 9 := ⟨by norm_num⟩
     exact UA1_ne_id_nine (N := 9) rfl (UA1_eq_id_of_dvd h9 hU)
 
 /-! ### 5. 主定理 -/

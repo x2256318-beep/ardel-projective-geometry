@@ -28,6 +28,7 @@
 - 扱い：コンパイルできる環境で通し、ルートの PAG269.lean に移したあと、形式文の全文と定義を入力にして照合する。それまで閉じない。
 - 追記（2026-12-03 17:5x）：形式文の逆翻訳（第 11 の型）を 2 回行った（`records/PAG269_draft_check/`。1 回目は構築側の切り出しの誤りで 8 件が切れていた。2 回目で 33 件すべてが意図どおりに読めた）。コンパイルのときの確認点：`N.totient / 2` の型、`UA1_ne_id_prime` の NeZero p のインスタンス。逆翻訳は形式文の意味の照合で、コンパイルの代わりにはならない。
 - 追記（2026-12-04 20:1x、著者の指示「Lean進めてください」）：ツールチェーンはまだ取れない（GitHub のリリースとパッケージの取得はプロキシが拒む）。代わりに、lakefile 固定のコミットの Mathlib を git で取り寄せ、草稿の識別子 245 個と主な補題の署名をソースと突き合わせた。食い違いは見つからなかったが、型の検査ではない（`records/PAG269_draft_check/mathlib_name_check.md`）。お手元でのコンパイルの手順は `records/PAG269_draft_check/compile_locally.sh`。扱いは変わらず、コンパイルまで閉じない。
+- 追記（2026-12-05 19:4x、著者がお手元でコンパイルした結果 `records/PAG269_draft_check/compile_PAG269_20261205_run1.log`、Lean 4.36.0-rc1）：エラー 3、警告 21 前後。エラーは (1) `UA1_ne_id_nine` と (2) `UA1_ne_id_sixteen` の最後の nlinarith（√9 ≤ ‖1−I‖+‖1+I‖、‖1∓I‖² = 2 から矛盾が見つからない。数学は正しく 3 > 2√2・4 > 2√2、探索が届かなかった）、(3) `dvd_24_of_UA1_eq_id` の `by norm_num` が ¬Nat.Prime 4 を閉じない。結果、`dvd_24_of_UA1_eq_id` と主定理 `UA1_eq_id_iff_dvd_24` の公理に sorryAx が出た（⇐ の側 `UA1_eq_id_of_dvd_24` と `key_eq` は propext・Classical.choice・Quot.sound だけ）。構築側の直し：(1)(2) は √9 = 3（√16 = 4）と ‖1∓I‖ < 71/50（3/2）を別に示して linarith に、(3) は 2 ∣ 4 と `Nat.Prime.eq_one_or_self_of_dvd` に替えた。警告は linter の指示どおり（`omit [NeZero N] in` 3 か所、`push_neg`→`push Not`、`if_pos`/`if_neg`→`ite_eq_left`/`ite_eq_right`、不要な simp 引数・`simpa`・`<;> norm_num`、`haveI`→`have`）。構築側の環境ではコンパイルしていないので、2 回目のコンパイルで確かめる。それまで閉じない。
 
 ## 閉じた項目
 

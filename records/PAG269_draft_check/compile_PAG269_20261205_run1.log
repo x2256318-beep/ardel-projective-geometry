@@ -1,0 +1,156 @@
+== lean Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)
+PAG269.lean:39:0: warning: automatically included section variable(s) unused in theorem `PAG.Part265.charU_ne_zero`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PAG269.lean:95:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+PAG269.lean:169:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+PAG269.lean:173:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+PAG269.lean:201:29: warning: This simp argument is unused:
+  Fin.prod_univ_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.sum_univ_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PAG269.lean:201:48: warning: This simp argument is unused:
+  Fin.sum_univ_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.prod_univ_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PAG269.lean:236:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+PAG269.lean:234:0: warning: automatically included section variable(s) unused in theorem `PAG.Part265.inv_one_zmod`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PAG269.lean:239:0: warning: automatically included section variable(s) unused in theorem `PAG.Part265.one_apply_inv`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PAG269.lean:270:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+PAG269.lean:314:64: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PAG269.lean:314:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PAG269.lean:317:64: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PAG269.lean:317:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PAG269.lean:320:64: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PAG269.lean:320:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PAG269.lean:403:2: error: linarith failed to find a contradiction
+inst✝ : NeZero 9
+hU : ∀ (χ : DirichletCharacter ℂ 9), phaseA1 χ = 1
+ha : IsUnit ↑4
+ha1 : ↑4 ≠ 1
+hinv : (↑4)⁻¹ = ↑7
+hW : ∀ (χ : DirichletCharacter ℂ 9), χ (↑4)⁻¹ ≠ 1 → rootNum χ = 1
+hb : √↑9 ≤ ‖1 - I‖ + ‖1 + I‖
+hA : ‖1 - I‖ ^ 2 = 2
+hB : ‖1 + I‖ ^ 2 = 2
+⊢ False
+failed
+PAG269.lean:433:2: error: linarith failed to find a contradiction
+inst✝ : NeZero 16
+hU : ∀ (χ : DirichletCharacter ℂ 16), phaseA1 χ = 1
+ha : IsUnit ↑9
+ha1 : ↑9 ≠ 1
+hinv : (↑9)⁻¹ = ↑9
+hW : ∀ (χ : DirichletCharacter ℂ 16), χ (↑9)⁻¹ ≠ 1 → rootNum χ = 1
+hb : √↑16 ≤ ‖1 - I‖ + ‖1 + I‖
+hA : ‖1 - I‖ ^ 2 = 2
+hB : ‖1 + I‖ ^ 2 = 2
+⊢ False
+failed
+PAG269.lean:441:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+PAG269.lean:444:32: error: unsolved goals
+N : ℕ
+inst✝ : NeZero N
+hU : UA1 = LinearMap.id
+p : ℕ
+hp : Nat.Prime p
+hpN : p ∣ N
+h3 : 3 < p
+h4 : p = 4
+⊢ ¬Nat.Prime 4
+PAG269.lean:446:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+PAG269.lean:447:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+PAG269.lean:449:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+PAG269.lean:451:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'PAG.Part265.UA1_eq_id_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part265.units_sq_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part265.UA1_eq_id_of_dvd_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part265.key_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part265.dvd_24_of_UA1_eq_id' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PAG.Part265.UA1_eq_id_iff_dvd_24' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+== exit 1
