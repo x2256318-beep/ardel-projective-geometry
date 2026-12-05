@@ -1,0 +1,8 @@
+統合照合 XXXVII（台帳 L69〜L72、停止規則のもう 1 回）
+開始 2026-12-06 07:15:08
+種類 general-purpose、背景実行
+依頼文 records/ledger_XXXVII/integrated/request_XXXVII.md
+入力 records/ledger_XXXVII/integrated/input_XXXVII.md（1016 行）と草稿 1 rev 223（sinceRev 214）
+所要 236.4 秒（通知の duration_ms）、ツール 24 回（通知）
+結果 高・中なし、低 3・極低 5
+構築側が通知の本文を integrated_XXXVII_output.md に写した
