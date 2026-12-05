@@ -1,0 +1,8 @@
+統合照合 XXXVI（台帳 L69・L70・L71）
+開始 2026-12-06 07:01:46（integrated_XXXVI_start.txt）
+種類 general-purpose、背景実行
+依頼文 records/ledger_XXXVI/integrated/request_XXXVI.md
+入力 records/ledger_XXXVI/integrated/input_XXXVI.md（790 行）と草稿 1 rev 214（sinceRev 203、atRev 214）
+所要 466.3 秒（通知の duration_ms）、ツール 21 回（通知）
+結果 高なし、中 7、低 9、極低 6
+報告の保存は照合者の側で環境に拒まれたため、構築側が通知の本文を integrated_XXXVI_output.md に写した（体裁を含め全文）
