@@ -1,0 +1,8 @@
+統合照合 XL（台帳 L77）
+開始 2026-12-06 16:06:48
+種類 general-purpose、背景実行
+依頼文 records/ledger_XL/integrated/request_XL.md
+入力 records/ledger_XL/integrated/input_XL.md（1679 行）と草稿 1 の本文タブ（sinceRev 229、rev 232）・読む版タブ（rev 24）
+所要 255.2 秒（通知の duration_ms）、ツール 25 回（通知）
+結果 高・中なし、低 1、極低 7（ほかに XXXIX の未対応の極低 5 件が残る）
+構築側が通知の本文を integrated_XL_output.md に写した
