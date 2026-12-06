@@ -1,0 +1,8 @@
+統合照合 XXXIX（台帳 L75・L76、停止規則の「もう 1 回」）
+開始 2026-12-06 13:15:08
+種類 general-purpose、背景実行
+依頼文 records/ledger_XXXIX/integrated/request_XXXIX.md
+入力 records/ledger_XXXIX/integrated/input_XXXIX.md（1579 行）と草稿 1 の本文タブ（sinceRev 229）・読む版タブ（rev 9）
+所要 312.3 秒（通知の duration_ms）、ツール 17 回（通知）
+結果 高なし、中 1、低 5、極低 16（番号 12〜27）
+構築側が通知の本文を integrated_XXXIX_output.md に写した（表と箇条を含め、照合者の文をそのまま）
