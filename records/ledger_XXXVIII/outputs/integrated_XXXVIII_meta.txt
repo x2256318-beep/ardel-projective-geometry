@@ -1,0 +1,8 @@
+統合照合 XXXVIII（台帳 L73・L74）
+開始 2026-12-06 12:59:09
+種類 general-purpose、背景実行
+依頼文 records/ledger_XXXVIII/integrated/request_XXXVIII.md
+入力 records/ledger_XXXVIII/integrated/input_XXXVIII.md（1304 行）と草稿 1 の本文タブ（sinceRev 223）・読む版タブ（rev 5）
+所要 417.3 秒（通知の duration_ms）、ツール 26 回（通知）
+結果 高なし、中 3、低 12、極低 10（L73 への指摘は低・極低だけ。中 3 件はすべて L74 の読む版）
+構築側が通知の本文を integrated_XXXVIII_output.md に写した
