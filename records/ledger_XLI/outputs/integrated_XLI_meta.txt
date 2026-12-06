@@ -1,0 +1,8 @@
+統合照合 XLI（台帳 L78）
+開始 2026-12-06 17:09:56
+種類 general-purpose、背景実行
+依頼文 records/ledger_XLI/integrated/request_XLI.md
+入力 records/ledger_XLI/integrated/input_XLI.md（1279 行）と草稿 1 の本文タブ（rev 236）・読む版タブ（rev 37）
+所要 253.5 秒（通知の duration_ms）、ツール 15 回（通知）
+結果 高・中なし、低 1、極低 8
+構築側が通知の本文を integrated_XLI_output.md に写した
