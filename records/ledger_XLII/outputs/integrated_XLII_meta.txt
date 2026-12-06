@@ -1,0 +1,8 @@
+統合照合 XLII（台帳 L79・L80：基礎文書 第 2 版）
+開始 2026-12-06 19:53:56
+種類 general-purpose、背景実行
+依頼文 records/ledger_XLII/integrated/request_XLII.md
+入力 records/ledger_XLII/integrated/input_XLII.md（1263 行）と草稿 1 の第 2 版タブ（rev 3）・本文タブ（rev 239）・読む版タブ（rev 48）
+所要 285.9 秒（通知の duration_ms）、ツール 19 回（通知）
+結果 高・中なし、低 4、極低 13
+構築側が通知の本文を integrated_XLII_output.md に写した
