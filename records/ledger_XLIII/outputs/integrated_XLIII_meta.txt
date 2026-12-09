@@ -1,0 +1,8 @@
+統合照合 XLIII（台帳 L81：XLII の後の第 2 版の直し）
+開始 2026-12-09 21:12:48
+種類 general-purpose、背景実行
+依頼文 records/ledger_XLIII/integrated/request_XLIII.md
+入力 records/ledger_XLIII/integrated/input_XLIII.md（1456 行）と第 2 版タブ（rev 25）・草稿 1 本文タブ（sinceRev 229、rev 239）
+所要 330.0 秒（通知の duration_ms）、ツール 22 回（通知）
+結果 高・中なし、低 3、極低 9
+構築側が通知の本文を integrated_XLIII_output.md に写した（通知の中で &lt;br&gt; と escape されていた表のセルの改行は <br> に戻した）
