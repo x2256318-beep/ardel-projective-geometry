@@ -15,3 +15,7 @@
 ## 準備の段で見つかったこと（第 9 の型、工程のドリフト）
 - `lakefile.lean` の `lean_lib PAG` の roots は `PAG`〜`PAG263` と `PAG_axioms_supplement` で、リポジトリの根にある `PAG264.lean`〜`PAG269.lean` の 6 つは roots に入っていない。`lake build PAG` ではこれらは作られず、このスクリプトでも検査されない（スクリプトは一覧を報告する）。
 - PAG264〜PAG266 は Part 260〜262 で、件数 3,695 件に入るパート（CLAUDE.md §2）。PAG267〜PAG269 は短期層。これらのコンパイルが lakefile 以外の方法（ファイルを直接）で行われたのかは確かめていない。roots に足すかどうかは著者の判断。
+
+## roots に足した（2026-12-09 18:0x、著者の決定「足してください」）
+
+構築側の問い「この6ファイルを lakefile の roots に足してよいですか」への答え。`PAG264`〜`PAG269` を `lean_lib PAG` の roots（`PAG263` の後、`PAG_axioms_supplement` の前）に足し、冒頭のコメントを直した。各ファイルの import 先はすべて roots にある（PAG264 → PAG263、PAG265 → PAG264、PAG266 → PAG265・PAG25・PAG15・PAG29、PAG267 → PAG258・PAG262・PAG27・PAG28、PAG268 → PAG267・PAG29、PAG269 → PAG258・PAG198・PAG2）。この環境ではコンパイルしていない。手元で `lake build PAG` が通るかは、スクリプトの実行で確かめる（通らなければスクリプトは止まり、ログに残る）。
