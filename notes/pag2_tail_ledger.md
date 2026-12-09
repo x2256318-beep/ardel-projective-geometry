@@ -9,7 +9,8 @@
 - 範囲：`tools/kernel_recheck.sh`（著者の手元で実行する leanchecker の再検査のスクリプト）と `records/kernel_recheck/README.md`。この環境では Mathlib のキャッシュが取れず実行していない。準備の段で、`PAG264.lean`〜`PAG269.lean` が `lakefile.lean` の roots に入っていないことを見つけた（Part 260〜262 は件数に入るパート）。
 - 自己申告（根拠にしない）：スクリプトは構文の確認（`bash -n`）と roots の読み取りの確認だけをした。実行の結果はない。
 - 追記（2026-12-09 18:0x）：著者の決定「足してください」で、`lakefile.lean` の roots に `PAG264`〜`PAG269` を足した（この環境ではコンパイルしていない）。
-- 扱い：著者の手元での実行のログが出たらここに記録する。次の統合照合の入力に README を含める。
+- 追記（2026-12-09 20:5x）：著者の手元で実行した（19:47 開始、約 56 分）。`lake build PAG` 通過、leanchecker 270 モジュールで失敗 0、roots の外の PAG*.lean なし。ログを `records/kernel_recheck/leanchecker_20261209_1947.log` に入れ、構築側がログで確かめた内容（axioms は標準の 3 つの部分集合、sorry 0、警告 92 件は module system の種類、`--fresh` は未実行）を README に書いた。
+- 扱い：著者の手元での実行のログは記録した（上の追記）。次の統合照合の入力に README を含める。
 
 ### L82：リーマン球面・リーマン幾何学との相違のノート（2026-12-07 09:0x）
 

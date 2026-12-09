@@ -19,3 +19,14 @@
 ## roots に足した（2026-12-09 18:0x、著者の決定「足してください」）
 
 構築側の問い「この6ファイルを lakefile の roots に足してよいですか」への答え。`PAG264`〜`PAG269` を `lean_lib PAG` の roots（`PAG263` の後、`PAG_axioms_supplement` の前）に足し、冒頭のコメントを直した。各ファイルの import 先はすべて roots にある（PAG264 → PAG263、PAG265 → PAG264、PAG266 → PAG265・PAG25・PAG15・PAG29、PAG267 → PAG258・PAG262・PAG27・PAG28、PAG268 → PAG267・PAG29、PAG269 → PAG258・PAG198・PAG2）。この環境ではコンパイルしていない。手元で `lake build PAG` が通るかは、スクリプトの実行で確かめる（通らなければスクリプトは止まり、ログに残る）。
+
+## 結果（2026-12-09 19:47 開始、約 56 分、著者の手元）
+
+ログは `leanchecker_20261209_1947.log`（著者が貼ったもの、4,731 行）。著者の報告：`lake build PAG` は通過（PAG264〜269 を含む全 roots）、leanchecker は 270 モジュールで失敗 0、roots の外に残る PAG*.lean はなし。構築側がログで確かめたこと：
+- 冒頭に toolchain `leanprover/lean4:v4.36.0-rc1`、commit `c0dcdfb`、Lake 5.0.0（Lean 4.36.0-rc1）。
+- `ok` の行が 270、最終行は `== modules: 270, failed: 0`。`not in lakefile roots` の行はない。
+- ビルドの段の `#print axioms` の出力 4,052 件（数え方は `depends on axioms` の行と、改行で 3 行に分かれた 1 件）は、すべて標準の 3 つ（propext、Classical.choice、Quot.sound）の部分集合（3 つすべてが 3,902 件、propext と Quot.sound が 105 件、propext だけが 44 件、1 件は改行で分かれた 3 つ）。ほかに「does not depend on any axioms」が 11 件。sorryAx と `declaration uses 'sorry'` は 0 件。
+- 警告は 92 件で、すべて「Mathlib のモジュールを module system 用でないファイルから import している」という種類（ファイルの冒頭に `module` を足すよう勧めるもの）。証明の健全性に関わる警告ではない（構築側の読み）。
+- `--fresh`（空の環境への replay）は実行していない。
+
+地位：同じ Lean のカーネルでの再検査で、elaboration で飛ばされた検査やメタプログラミングによる環境の改変がないことを示す。カーネル自体の不具合は対象外。独立な実装（Lean4Lean など）での検査と `--fresh` は行っていない。CLAUDE.md §2 の件数（定理・補題 3,695 件）はこの検査の数え方（モジュール 270）とは別のもの。
