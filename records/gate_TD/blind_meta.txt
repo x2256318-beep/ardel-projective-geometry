@@ -1,0 +1,6 @@
+関門 TD の盲検の問いテスト
+開始 2026-12-11 06:12:00
+種類 general-purpose、背景実行。依頼文 records/gate_TD/prompt_blind.md（ファイルは読まない指示）
+所要 139.9 秒（通知の duration_ms）、ツール 4 回（通知）
+照合者の文脈（CLAUDE.md・記憶が入っていたか）について、照合者は申告していない
+構築側が通知の本文を output_blind.md に写した
