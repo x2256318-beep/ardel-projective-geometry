@@ -1,0 +1,6 @@
+統合照合 LIII
+依頼文：records/ledger_LIII/integrated/request_LIII.md
+起動：2026-12-11 07:57:51（start.txt）
+照合者の記録：開始 07:58:05、終了 08:00:47
+所要（通知の値）：226.6 秒、ツール 16 回
+出力：integrated_LIII_output.md（通知の本文から構築側が写した全文）
