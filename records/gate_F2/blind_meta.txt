@@ -1,0 +1,6 @@
+関門 F2 の盲検の問いテスト
+開始 2026-12-10 19:01:55
+種類 general-purpose、背景実行。依頼文 records/gate_F2/prompt_blind.md（ファイルは読まない指示）
+所要 128.7 秒（通知の duration_ms）、ツール 4 回（通知）
+照合者の申告：文脈に CLAUDE.md の全文が入っていた（完全な盲検ではない）
+構築側が通知の本文を output_blind.md に写した
