@@ -1,0 +1,6 @@
+統合照合 XLIX（台帳 L90・L91）
+開始 2026-12-11 07:04:40（照合者の date：07:04:54〜07:07:09）
+種類 general-purpose、背景実行。依頼文 records/ledger_XLIX/integrated/request_XLIX.md
+所要 199.6 秒（通知の duration_ms）、ツール 17 回（通知）
+結果 高・中なし、低 7（照合者の数え方。列挙は 6 項）、極低 8
+構築側が通知の本文を integrated_XLIX_output.md に写した
