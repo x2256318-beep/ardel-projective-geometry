@@ -1,0 +1,6 @@
+統合照合 LIV
+依頼文：records/ledger_LIV/integrated/request_LIV.md
+起動：2026-12-11 08:04:15（start.txt）
+照合者の記録：開始 08:04:30、終了 08:06:24
+所要（通知の値）：174.6 秒、ツール 14 回
+出力：integrated_LIV_output.md（通知の本文から構築側が写した全文）
