@@ -1,0 +1,6 @@
+統合照合 LI
+依頼文：records/ledger_LI/integrated/request_LI.md
+起動：2026-12-11 07:17:26（start.txt）
+照合者の記録：開始 07:17:40、終了 07:20:34
+所要（通知の値）：261.8 秒、ツール 14 回
+出力：integrated_LI_output.md（通知の本文から構築側が写した全文）
