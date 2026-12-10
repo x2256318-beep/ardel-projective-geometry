@@ -39,3 +39,7 @@ Anthropic の発表（2026-08-10、https://www.anthropic.com/research/riemann-ze
 
 - `request_XLV_roles_draft.md`：役割 A・B・C（と任意の D）の依頼文。共通部分と役割の部分に分けてある。
 - `request_cleanroom_draft.md`：クリーンルームの再導出の依頼文。
+
+## 実行（2026-12-10 20:23 の著者の「実行」）
+
+- 入力と依頼文はコミット efb275d。6 人を 20:24 に並行で走らせ、20:30 までに終わった。結果は `results.md`。
