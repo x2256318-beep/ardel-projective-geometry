@@ -1,0 +1,6 @@
+統合照合 XLVII（台帳 L89）
+開始 2026-12-11 06:04:16（照合者の date：06:04:32〜06:06:16）
+種類 general-purpose、背景実行。依頼文 records/ledger_XLVII/integrated/request_XLVII.md
+所要 171.1 秒（通知の duration_ms）、ツール 12 回（通知）
+結果 高・中なし、低 4、極低 6
+構築側が通知の本文を integrated_XLVII_output.md に写した
