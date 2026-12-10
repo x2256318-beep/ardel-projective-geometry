@@ -1,0 +1,7 @@
+統合照合 XLVIII（台帳 L90・L89、もう 1 回の照合 L83・L84・L85）
+開始 2026-12-11 06:16:36（照合者の date：06:16:49〜06:21:25）
+種類 general-purpose、背景実行。依頼文 records/ledger_XLVIII/integrated/request_XLVIII.md
+所要 364.9 秒（通知の duration_ms）、ツール 29 回（通知）
+結果 高なし、中 1、低 7、極低 7
+照合者の申告：Bash の 1 回で、依頼文が禁じた CLAUDE.md を diff の引数に書いた（出力は捨て、使っていない）
+構築側が通知の本文を integrated_XLVIII_output.md に写した（照合者の報告のうち表の中の <code> 等の書式は写していない箇所がある）
