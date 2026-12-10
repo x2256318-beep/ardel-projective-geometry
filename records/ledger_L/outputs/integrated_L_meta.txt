@@ -1,0 +1,6 @@
+統合照合 L
+依頼文：records/ledger_L/integrated/request_L.md
+起動：2026-12-11 07:10:56（start.txt）
+照合者の記録：開始 07:11:09、終了 07:13:00
+所要（通知の値）：184.1 秒、ツール 15 回
+出力：integrated_L_output.md（通知の本文から構築側が写した全文）
