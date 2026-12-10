@@ -1,0 +1,6 @@
+統合照合 LII
+依頼文：records/ledger_LII/integrated/request_LII.md
+起動：2026-12-11 07:53:08（start.txt）
+照合者の記録：開始 07:53:22、終了 07:54:56
+所要（通知の値）：147.8 秒、ツール 10 回
+出力：integrated_LII_output.md（通知の本文から構築側が写した全文）
