@@ -1,0 +1,7 @@
+統合照合 LVI
+依頼文：records/ledger_LVI/integrated/request_LVI.md
+起動：2026-12-11 19:30:59（start.txt）
+照合者の記録：開始 19:31:07、終了 19:32:38
+所要（通知の値）：135.3 秒、ツール 5 回
+出力：integrated_LVI_output.md（通知の本文から構築側が写した全文）
+注：入力の §2 には、除外の指定のため records/history_rewrite_20261211.md の差分が入っていなかった（構築側の誤り）。
