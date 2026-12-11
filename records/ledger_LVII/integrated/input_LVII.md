@@ -1,6 +1,13 @@
 # 統合照合 LVII の入力
 
-## §1 台帳の開いている項目 L100・L99（写し）と、L98 を閉じた行
+## §1 台帳の開いている項目 L101・L100・L99（写し）と、L98 を閉じた行
+
+### L101：役割を分けた照合を定例にする（2026-12-11 20:3x）
+
+- 範囲：CLAUDE.md・CLAUDE.en.md §6「照合の手続き」に、著者の決定（20:33「役割を分けた照合を定例にする」）と構築側の記録・読みの項を足した。`records/trial_20261210_roles_cleanroom/README.md` に採用の記録を足した。引き継ぎメモ part259 に 1 行。
+- 構築側の読み（著者の確認待ち）：役割 A・B・C を常に、D は範囲に関門・盲検の答え・A1 にかかわる主張があるとき。定型の照合者 1 人は置かない。停止規則の「最後の照合の指摘」は全役割の指摘の和。パートを閉じるときの定例の照合・関門・クリーンルームは範囲の外。
+- 扱い：照合を受けていない。次の統合照合（役割を分けた形で行う最初の回）の入力に含める。
+
 
 ### L100：関門 TQ（2026-12-11 20:1x〜20:3x）
 
@@ -20,11 +27,11 @@
 - L98（2026-12-11 に閉じた）：統合照合 LVI（2026-12-11 19:31〜19:33、`records/ledger_LVI/`）が最初の照合で、指摘は低・極低だけ、強める文・著者の記録の書き換え・前からあった落としはなかったので、停止規則で閉じた。直しは L99。
 
 
-## §2.1 差分（コミット 0e3fcfb → 現在。records/ を除く。CLAUDE.md・CLAUDE.en.md・ノート・引き継ぎメモ・台帳）
+## §2.1 差分（コミット 0e3fcfb → d44f83c 以降の現在。records/ を除く。CLAUDE.md・CLAUDE.en.md・ノート・引き継ぎメモ・台帳）
 
 ```diff
 diff --git a/CLAUDE.en.md b/CLAUDE.en.md
-index 93edf04..0d66cc7 100644
+index 93edf04..89b3962 100644
 --- a/CLAUDE.en.md
 +++ b/CLAUDE.en.md
 @@ -21,7 +21,7 @@ The purpose of these steps is not to avoid mapping. What is to be prevented is t
@@ -36,8 +43,16 @@ index 93edf04..0d66cc7 100644
    - **Placement of the definition of the overlap (the author's decision, 2026-11-28 20:59)**: "Define the 'overlap' not as an independent object placed at the infinite place, but as what remains of the global twist after subtracting the contributions of the places" (translated). In the A1 factorization 𝔀(χ) = ε_∞(χ)·∏_p ε_p(χ_p), the ε_p are computable from local Fourier transforms, so "the overlap at the infinite place is the part of the global rotation 𝔀(χ) not attributable to the gluing of any place, i.e. the phase data left on the side of ε_∞" (the author's wording, translated). The author's caveat: this is a placement of the definition, not a derivation of A1; do not cite this way of writing as independent evidence for Theorem 2.6 or A1. (Builder-side postnote (2026-12-06; the label was added after integrated check XXXVIII, very low 17; the old text is in CLAUDE.en.md at commit 99f0aea): the canonical record of the author's wording in this item is the quotation here in CLAUDE.md §1 (the author's decision, 2026-12-06 07:53, "CLAUDE.md is canonical", translated). The summary in `notes/pag2_overlap_residual.md` §1 differs in a comma, the word "all", and the extent of the quotation marks. The quotation in section 2.1 of draft 1 was aligned with this record at rev 228–229.) Builder-side supplement (numerics, `records/overlap_residual/`): under convention T and ω_q(q) = χ(q), the remainder 𝔀(χ)/∏_p ε_p equals (−i)^a for all 2,657 primitive characters of modulus up to 120 (difference ≤ 5.6e-14; the same as Tate's local constant at the infinite place. Under A1 (setting the boundary phase to 𝔀), the overlap (the remainder of the boundary phase) is determined by the parity a alone. Parenthesis corrected 2026-11-29 after integrated check XX, low 4; the old text "the same as Tate's local constant, so if A1 holds the remainder is determined by the parity a alone" is in CLAUDE.en.md at commit 3005e94; postscript 2026-12-02: the first half was added to the quotation of the old text, integrated check XXI, very low 3). This agreement is, however, **a match trivial by construction**: the product of the places ∏_p ε_p (form (II)) is identically τ(χ)/√N by the CRT decomposition of τ (PAG260 `gaussSum_prodChar`; for characters of listChar form (products of characters of coprime moduli) it follows directly from the multiplicative Lean theorem `PAG.Part261.rootNum_listChar_formII` (Part 257): 𝔀 = `parFac`·(the product of form (II)); the decomposition of an arbitrary primitive character into listChar form (with primitive components), τ(χ_i) ≠ 0 needed for the division form (from primitivity), parFac = (−i)^a, and the identification of the form (II) factors with local constants are outside this theorem (whether the chain has a decomposition lemma was not searched across the whole chain; aligned with the draft after integrated check XXIII, very low 2); added after the internal check of 2026-12-02, scope stated after integrated check XXI, low 2; postscript 2026-12-02 19:5x: the old text of this parenthesis ("in multiplicative form this is the Lean theorem …; added after the internal check of 2026-12-02") is in CLAUDE.en.md at commit cf96e90; τ(χ_i) ≠ 0 and the location of the old text added after integrated check XXII, very low 1 and 7), so by the definition 𝔀 = τ/(i^a√N) the remainder is identically (−i)^a; the numerics only confirm this, and the difference is rounding error (2026-11-29, integrated check XIX, medium 2). Endpoints (by the author's decision of 2026-11-28 21:27, "please rewrite them", the builder side's proposal (note §3) was adopted; in (2), "U_N = I, 𝔀 = 1 for all characters of the level" and "N ∣ 24 is that case" are the author's wording, translated; the wording of the body of (2) below is the builder side's. Postscript 2026-11-29: the old text of this parenthesis, "rewritten by the author's decision, 2026-11-28 21:27", is in CLAUDE.en.md at commit c3552b2; split after integrated check XIX, low 6): (1) ∏_p ε_p(1/2) = 1 (a condition on values; then ε_∞ = 𝔀). (2) The case where the global twist is trivial: U_N = I, i.e. 𝔀 = 1 for all characters of level N; N ∣ 24 is this case. **The zero point of ruling (a) is placed on this global scale, not on the scale of the remainder (the author's decision, 2026-11-28 21:27).** In case (2) the remainder is still (−i)^a (builder side's computation). Builder-side supplement (2026-11-29, integrated check XIX, medium 1): in (2), "𝔀 of a character of level N" is read as PAG258's phaseA1(χ) = 𝔀(χ*) (χ* the inducing primitive character; U_N = Σ_χ phaseA1(χ)·P_χ). For a non-primitive character, τ(χ)/(i^a√N) taken literally is not 1 (e.g. −1/√3 for the trivial character mod 3). N ∣ 24 ⇒ U_N = I follows from the numerics on the 7 primitive characters and the classical fact that 𝔀 = 1 for real primitive characters (the sign of the Gauss sum); U_N = I ⇒ N ∣ 24 is numerical for 1 ≤ N ≤ 120 (item (e) of `residual_check.log`). Note `notes/pag2_overlap_residual.md`. Postscript 2026-12-03: both directions have elementary proofs. ⇐ comes from "the exponent of (ℤ/N)^× divides 2 ⇔ N ∣ 24" and the sign of the Gauss sum, the same classical proof as the grounds above. ⇒ holds because conductors 9, 16 and every prime ≥ 5 carry a primitive character with 𝔀 ≠ 1; the builder side and a blind checker showed it by different proofs (the checker had CLAUDE.md in context; confidence: high; the checker of integrated check XXVIII also followed the proofs and found no error). The Lean version is an uncompiled draft, `drafts/PAG269.lean` (ledger L57). (Postscript 2026-12-05 22:0x: it compiled on the author's machine with 0 errors, 0 warnings, 0 sorry, and `#print axioms` shows only the three standard axioms. Moved to the root as `PAG269.lean`. The check of the formal statements is not yet done; ledger L57 stays open. Postscript 2026-12-05 22:2x: in the formal-statement check (third back-translation) the builder side compared the 33 back-translations with the intended meaning and found no discrepancy, and graded the checker's points so that no formal statement needed a fix; L57 was therefore closed. As a short-term-layer note it stays outside the count of 3,695 (builder-side judgement). 2026-12-06: the agents of the comparison and the grading were made explicit after medium 7 of integrated check XXXVI; the old text is in CLAUDE.en.md at commit a7da588.) Over the function field F_q(t), building the same U from the global root number, ⇒ fails (q = 5, m = t, etc., because there are primitive characters whose functional equation is empty; [observation], confidence: medium–high; whether a different root-number convention (the local factor at ∞, where χ(−1) is placed) changes this is unchecked). Note `notes/pag2_UN_identity_24.md`. The "numerical" sentence above is kept as the record of 2026-11-29 (this postscript was revised under low 1 and 3 of integrated check XXVIII and moved after the reference to the overlap-residual note; the old text is in CLAUDE.en.md at commit 2deac2a).
    - In the toy (`notes/pag2_toy_origin_buildup.md`), "twisted connection" is read as the rotation of complex character pairs (the rotation, by the A1 phase 𝔀(χ), of the plane obtained by realifying the pair χ, χ̄), not the Möbius-type −1 (the author's choice, 2026-11-27 08:21).
    - In the toy, the coupling between places (the cross terms) is put on the additive side (the global ψ(·/N), trivial on ℚ) (the author's choice, 2026-11-27 17:37; the author's answer was "on the additive side", and the wording of the option (by the builder side) was "put it on the additive side with ψ(·/N)"; note §16. Postscript 2026-11-28: the old text of this line (the whole sentence marked as the author's choice, with the words "local gluing" and "the same allocation as PAG260") is in the 17:37 line of the handoff memo and in CLAUDE.md at commit 83441a9; at 09:4x the builder side split it into the choice and a supplement, replaced "local gluing" with "local constant" and "the same allocation" with "the allocation of τ follows directly from …", and added the status of the identification; at 20:4x, after integrated check XVIII, ψ(·/N) was moved back to the choice side). Builder-side supplement: the local constant at the point p_i is χ_i(N/N_i)·τ(χ_i)/√N_i (form (I) of PAG261; the allocation of τ follows directly from PAG260 `gaussSum_prodChar` and `stdAddChar_crtMap`; the identification with local constants is outside Lean; note §15, §17).
+@@ -151,6 +151,7 @@ Convergence is detected by signs, not by results.
+   - **Reading (the author's decision, 2026-12-09 22:13)**: dropping only a basis, without widening the scope, also counts as "an added sentence that strengthens a claim". The author's answer was "照合を増やす" (increase the checks), in reply to the builder side's question "Do you also count dropping only a 'basis' that does not widen the scope as strengthening? Until you decide, I treat it as counting (the side that adds checks)" (the reading of the answer is the builder side's). This closes "the author has not decided it" in the postnote of the item above.
+   - **Reading (the author's choice, 2026-12-11 06:0x)**: when a check finds a drop that was already in its object (not a fix of the ledger item under check), the ledger item put to that check also gets one more check (the author chose "もう 1 回照合する" (check once more); the option's wording and explanation are the builder side's: "if a pre-existing drop is found, put that ledger item to one more check too"). The builder side's reading (decide closure by whether that ledger item's fixes added a strengthening sentence; used for L84 and L85) is not adopted. Builder-side record: under this reading L84, closed after XLIV (which found drops from L80), and L83 and L85, closed after XLV (which found drops from L80), need one more check. The next integrated check (XLVIII) checks the contents of their fixes (ledger L90). (Postnote 2026-12-11 06:3x, lows 2 and 3 of integrated check XLVIII: "the ledger item put to that check" in the main sentence is the builder side's paraphrase of "that ledger item" in the option's explanation, wider on the side that adds checks. Leaving L81 out was a builder-side judgment based on XLIV being L81's "one more" check under the 2026-12-02 reading. Whether XLVI and XLVII found pre-existing drops had not been examined in the record (low 2 of XLVII found the (iii) sentence present since rev 52). When a check that is itself the "one more" (such as XLVIII) finds pre-existing drops, which of this reading and the 2026-12-02 reading (close after one more) takes precedence has been returned to the author. Ledger L91.)
+   - **Reading (the author's choice, 2026-12-11 07:0x)**: when a check that is itself the "one more" finds a drop that was already in its object, that ledger item is closed and the fix of the found drop goes to the next ledger item and is checked in the next check without fail (the 2026-12-02 reading takes precedence). The author chose "閉じ、直しは次へ（推薦）" (close, fixes to the next; option wording and explanation by the builder side: "12-02 takes precedence; close that ledger item, move the fix of the found drop to the next ledger item, and always check it in the next check; this keeps the checks from never ending"). Builder-side record: XLVIII was the "one more" for L83, L84 and L85 and found a pre-existing drop (the caveat on statement 4 in 6.7 of the second edition); under this reading L83, L84 and L85 stay closed, and the fix is in ledger L91 (the ℚ column of statement 5 in 6.7 was replaced by a record in L91 and restored in L93 in the fourth column; added for very-low 3 of integrated check L, with "in the fourth column" added for very-low 3 of LI; the old text is in the CLAUDE.en.md of commit 4d9ee2c, and the text before the LI fix is in the CLAUDE.en.md of commit 5ada3ad). (Postnote 2026-12-11 07:1x, very-low 4 of integrated check XLIX: the pre-existing drops XLVIII found were, besides the caveat on statement 4 in 6.7, the mismatch in "awaiting the author's decision" in the second edition (low 5 of XLVIII) and the ℚ column of statement 5 in 6.7 (very-low 7).)
++- **Role-split checks become routine (2026-12-11 20:33, the author's decision 「役割を分けた照合を定例にする」)**: the answer to the builder's question (2026-12-10 21:1x, "whether to make role-split checks routine can be decided from the result of the single trial"). Builder-side record and reading (awaiting the author's confirmation; the author can overturn it at any time): an integrated check runs three checkers in parallel, role A (strengthened claims and dropped reservations), B (attribution and the author's records), C (facts, locations, numbers), and adds D (circularity: injection → recovery) when the range contains gate or blind answers or claims involving A1. They do not see one another's output and get the same input. The request templates are the role parts of `records/ledger_XLV/integrated/request_XLV_{A,B,C,D}.md`. No single standard checker is run. "The findings of the last check" in the stop rule means the union of all roles' findings in that round. The routine checks at closing a Part (back-translation of formal statements, etc.), the blind and control-group tests of gates, and clean-room re-derivation are outside this decision. The trial is recorded in `records/trial_20261210_roles_cleanroom/` (one comparison; checker variance and the effect of roles are not separated). Ledger L101.
+ - If you find signs of agreement with a known object, injection of target information, or trivialization of a formal statement, do not change the definitions or A1; report them to the author as "findings."
+ 
+ ## 7. References
 diff --git a/CLAUDE.md b/CLAUDE.md
-index 44349cb..9414f41 100644
+index 44349cb..e5a3919 100644
 --- a/CLAUDE.md
 +++ b/CLAUDE.md
 @@ -18,7 +18,7 @@
@@ -49,11 +64,19 @@ index 44349cb..9414f41 100644
    - **重なりの定義の配置（2026-11-28 20:59、著者の決定）**：「「重なり」を無限素点に置かれた独立の対象としてではなく、大域のねじれから素点の寄与を差し引いた残りとして定義する」。A1 の因数分解 𝔀(χ) = ε_∞(χ)·∏_p ε_p(χ_p) で、素点側の ε_p は局所フーリエ変換から計算できる量なので、「無限素点の重なりとは、大域の回転 𝔀(χ) のうち、どの素点の貼り合わせにも帰属しない部分、すなわち ε_∞ の側に残る位相データである」と置く（著者の文面）。著者の注意：これは定義の配置であって A1 の導出ではない。この書き方を定理 2.6 や A1 の独立の証拠として引用しない。（構築側の後注（2026-12-06、統合照合 XXXVIII の極低 17 で「構築側の後注：」を足した。旧文はコミット 99f0aea の CLAUDE.md）：この項の著者の文面の正の記録は、ここ CLAUDE.md §1 の引用とする（2026-12-06 07:53、著者の決定「CLAUDE.md を正」）。ノート `notes/pag2_overlap_residual.md` §1 の要点の記録とは読点・「すべて」・鉤括弧の範囲が違う。草稿 1 の 2.1「因数分解と残り」の引用を rev 228〜229 でこちらに揃えた。）構築側の補足（数値、`records/overlap_residual/`）：規約 T と ω_q(q) = χ(q) のもとで、残り 𝔀(χ)/∏_p ε_p は法 120 までの原始指標 2,657 個すべてで (−i)^a に等しい（差 5.6e-14 以下。Tate の無限素点の局所定数の値と同じ。A1（境界の位相を 𝔀 と置く）のもとで、重なり（境界の位相の残り）は偶奇 a だけで決まる。2026-11-29、統合照合 XX の低 4 で括弧を直した。旧文「Tate の局所定数の値と同じで、A1 が成り立てば残りは偶奇 a だけで決まる」はコミット 3005e94 の CLAUDE.md。後注 2026-12-02：旧文の引用に前半を足した、統合照合 XXI の極低 3）。ただしこの一致は**構成から自明な形の一致**：素点の積 ∏_p ε_p（形 (II)）は τ の CRT 分解（PAG260 `gaussSum_prodChar`）により τ(χ)/√N に恒等的に等しく（listChar の形（互いに素な法の指標の積）の指標については、掛け算の形の Lean の定理 `PAG.Part261.rootNum_listChar_formII`（Part 257）：𝔀 = `parFac`·形 (II) の積、から直ちに出る。任意の原始指標の listChar（原始的な成分）への分解、割り算の形にするための τ(χ_i) ≠ 0（原始性から）、parFac = (−i)^a、形 (II) の因子と局所定数の同定は、この定理の外（分解の補題の有無は鎖全体で検索していない。2026-12-02、統合照合 XXIII の極低 2 で草稿と揃えた）。2026-12-02 の内部照合で足し、統合照合 XXI の低 2 で範囲を断った。後注 2026-12-02 19:5x：この括弧の旧文（「掛け算の形では Lean の定理…。2026-12-02 の内部照合で足した」）はコミット cf96e90 の CLAUDE.md にある。統合照合 XXII の極低 1・7 で τ(χ_i) ≠ 0 と旧文の所在を足した）、𝔀 = τ/(i^a√N) の定義から残りは恒等的に (−i)^a。数値はその確認で、差は丸めの誤差（2026-11-29、統合照合 XIX の中 2）。端点（2026-11-28 21:27、著者の決定「書き直してください」により構築側の案（ノート §3）を採った。(2) の「U_N = I、水準の全指標で 𝔀 = 1」と「N ∣ 24 がその場合」は著者の文面。下の (2) の本文の書き方は構築側。後注 2026-11-29：この括弧の旧文「2026-11-28 21:27、著者の決定で書き直した」はコミット c3552b2 の CLAUDE.md にある。統合照合 XIX の低 6 で分けた）：(1) ∏_p ε_p(1/2) = 1（値の条件。このとき ε_∞ = 𝔀）。(2) 大域のねじれが自明になる場合：U_N = I、つまり水準 N のすべての指標で 𝔀 = 1。N ∣ 24 がこの場合。**裁定 (a) の零点はこの大域の目盛りに置き、残りの目盛りには置かない（2026-11-28 21:27、著者の決定）**。(2) でも残りは (−i)^a（構築側の計算）。構築側の補足（2026-11-29、統合照合 XIX の中 1）：(2) の「水準 N の指標の 𝔀」は PAG258 の phaseA1(χ) = 𝔀(χ*)（χ* は誘導元の原始指標。U_N = Σ_χ phaseA1(χ)·P_χ）の読み。原始的でない指標で τ(χ)/(i^a√N) を文字どおり取ると 1 ではない（例：法 3 の自明な指標で −1/√3）。N ∣ 24 ⇒ U_N = I は原始指標 7 個の数値と、実の原始指標で 𝔀 = 1 になる古典的な事実（ガウス和の符号）から。U_N = I ⇒ N ∣ 24 は 1 ≤ N ≤ 120 の数値（`residual_check.log` の (e)）。ノート `notes/pag2_overlap_residual.md`。後注 2026-12-03：両方の向きに初等的な証明がある。⇐ は (ℤ/N)^× の指数が 2 以下 ⇔ N ∣ 24 とガウスの符号で、上の根拠と同じ古典の証明。⇒ は 5 以上の素数・9・16 の導手に 𝔀 ≠ 1 の原始指標があることで、構築側と盲検の照合者が別の証明で示した（照合者の文脈に CLAUDE.md が入っていた。確信度：高。統合照合 XXVIII の照合者も証明を追って誤りを見つけなかった）。Lean は未コンパイルの草稿 `drafts/PAG269.lean`（台帳 L57）。（後注 2026-12-05 22:0x：著者の手元でコンパイルが通った。エラー・警告・sorry は 0、`#print axioms` は標準の 3 つだけ。ルートの `PAG269.lean` に移した。形式文の照合は未了で、台帳 L57 は開いたまま。後注 2026-12-05 22:2x：形式文の照合（逆翻訳 3 回目）で、33 件の逆翻訳を構築側が意図と照らして食い違いがなく、照合者の指摘を構築側が格付けして形式文に直すべき点がなかったので、L57 を閉じた。短期層なので件数 3,695 件の外（構築側の判断）。2026-12-06、統合照合 XXXVI の中 7 で照らしと格付けの主体を明記した。旧文「33 件すべて意図どおりに読め、指摘は低・極低だけだったので L57 を閉じた。短期層なので件数 3,695 件の外。」はコミット a7da588 の CLAUDE.md。）関数体 F_q(t) では、大域の根数で同じ U を作ると ⇒ が成り立たない（q = 5、m = t など。関数等式が空になる原始指標があるため。［観察］、確信度：中〜高。根数の規約（∞ の局所因子・χ(−1) の置き場）による違いは未確認）。ノート `notes/pag2_UN_identity_24.md`。上の「数値」の文は 2026-11-29 の記録として残す（この後注は統合照合 XXVIII の低 1・3 で直した。旧文はコミット 2deac2a の CLAUDE.md）。
    - 玩具（`notes/pag2_toy_origin_buildup.md`）の「ねじれて繋がる」は、複素指標の組の回転（A1 の位相 𝔀(χ) による、χ と χ̄ の組を実化した面の回転）と読む。メビウス型の −1 ではない（2026-11-27 08:21、著者の選択）。
    - 玩具で素点どうしの結びつき（交差項）は、加法の側（大域の ψ(·/N)。ℚ の上で自明）に置く（2026-11-27 17:37、著者の選択。著者の回答は「加法側で」で、選択肢の文面（構築側）は「ψ(·/N) で加法の側に置く」。ノート §16。後注 2026-11-28：この行の旧文（一文全体に「著者の選択」、語は「局所の貼り合わせ」と「PAG260 と同じ割り振り」）は引き継ぎメモの 17:37 の行とコミット 83441a9 の CLAUDE.md にある。09:4x に構築側が選択と補足に分け、「局所の貼り合わせ」を「局所定数」に、「同じ割り振り」を「τ の割り振りは…から直ちに出る」に替え、同定の地位を足した。20:4x、統合照合 XVIII の中で ψ(·/N) を選択の側に戻した）。構築側の補足：素数 p_i の点の局所定数は χ_i(N/N_i)·τ(χ_i)/√N_i（PAG261 の形 (I)。τ の割り振りは PAG260 `gaussSum_prodChar`・`stdAddChar_crtMap` から直ちに出る。局所定数との同定は Lean の外。ノート §15・§17）。
+@@ -148,6 +148,7 @@
+   - **読み（2026-12-09 22:13、著者の決定）**：範囲を広げない根拠だけの落としも、「主張を強める文の追加」に数える。著者の回答は「照合を増やす」で、構築側の問い「範囲を広げない「根拠」だけの落としも、強める方向に数えますか。お決めになるまでは、数える側（照合が増える側）で扱います」への答え（回答の読みは構築側）。上の項の後注の「著者は決めていない」はこれで閉じた。
+   - **読み（2026-12-11 06:0x、著者の選択）**：照合が、対象の中に前からあった落とし（その台帳の直しではないもの）を見つけたときは、その照合にかけた台帳ももう 1 回照合する（著者は「もう 1 回照合する」を選んだ。選択肢の文面と説明は構築側：「前からあった落としが見つかったら、その台帳ももう 1 回照合にかける」）。構築側の読み（その台帳の直しが強める文を足したかで閉じ方を決める。L84・L85 で使った）は採らない。構築側の記録：この読みでは、XLIV（L80 由来の落としを見つけた）の後に閉じた L84 と、XLV（L80 由来の落としを見つけた）の後に閉じた L83・L85 に、もう 1 回の照合が要る。次の統合照合（XLVIII）でこれらの直しの中身を照らす（台帳 L90）。（後注 2026-12-11 06:3x、統合照合 XLVIII の低 2・低 3：この項の主文の「その照合にかけた台帳」は、選択肢の説明の「その台帳」の構築側の言い換えで、照合が増える側に広い。L81 を対象から外したのは、XLIV が L81 にとって 2026-12-02 の読みの「もう 1 回」だったことによる構築側の判断。XLVI・XLVII が前からあった落としを見つけたかの検討は記録になかった（XLVII の低 2 は rev 52 からあった (iii) の文を見つけている）。「もう 1 回」に当たる照合（XLVIII など）が前からあった落としを見つけたとき、この読みと 2026-12-02 の読み（もう 1 回の後は閉じる）のどちらを優先するかは著者に返した。台帳 L91。）
+   - **読み（2026-12-11 07:0x、著者の選択）**：「もう 1 回」に当たる照合が、対象の中に前からあった落としを見つけたときは、その台帳は閉じ、見つかった落としの直しは次の台帳に回して次の照合で必ず照らす（2026-12-02 の読みを優先する）。著者は「閉じ、直しは次へ（推薦）」を選んだ（選択肢の文面と説明は構築側：「12-02 を優先。その台帳は閉じ、見つかった落としの直しは次の台帳に回して次の照合で必ず照らす。照合が終わらなくなるのを防ぐ」）。構築側の記録：XLVIII は L83・L84・L85 にとっての「もう 1 回」で、前からあった落とし（第 2 版 6.7 の文 4 の断り）を見つけたが、この読みで L83・L84・L85 は閉じたままとし、直しは台帳 L91 にある（6.7 の文 5 の ℚ の列は L91 では記録で代え、L93 で 4 列目に戻した。統合照合 L の極低 3 で足し、LI の極低 3 で「4 列目に」を足した。旧文はコミット 4d9ee2c の CLAUDE.md、LI の直しの前の文はコミット 5ada3ad の CLAUDE.md）。（後注 2026-12-11 07:1x、統合照合 XLIX の極低 4：XLVIII が見つけた前からあった落としは、6.7 の文 4 の断りのほか、第 2 版の「著者の判断待ち」の食い違い（XLVIII の低 5）と 6.7 の文 5 の ℚ の列（極低 7）。）
++- **役割を分けた照合を定例にする（2026-12-11 20:33、著者の決定「役割を分けた照合を定例にする」）**：構築側の問い（2026-12-10 21:1x「役割を分けた照合を定例にするかどうかも、試行 1 回の結果から決めていただけます」）への答え。構築側の記録と読み（著者の確認待ち。著者はいつでも覆せる）：統合照合は、役割 A（主張の強めと留保の落とし）・B（帰属と著者の記録）・C（事実・所在・数値）の照合者 3 人を並行で走らせ、範囲に関門・盲検の答えや A1 にかかわる主張があるときは D（円環：注入→回収）を足す。互いの出力は見せず、入力は同じ。依頼文の型は `records/ledger_XLV/integrated/request_XLV_{A,B,C,D}.md` の役割の部分。定型の照合者 1 人は置かない。停止規則の「最後の照合の指摘」は、その回の全役割の指摘の和とする。パートを閉じるときの定例の照合（形式文の逆翻訳など）、関門の盲検・対照群、クリーンルームの再導出は、この決定の範囲の外。試行の記録は `records/trial_20261210_roles_cleanroom/`（1 回の比較で、照合者の当たり外れと役割の効果は分けられていない）。台帳 L101。
+ - 既知の対象との一致・目標の情報の注入・形式文の自明化の兆候を見つけたら、定義と A1 は変えず「指摘」として著者に報告する。
+ 
+ ## 7. 参照
 diff --git a/handoff/PAG2_handoff_part259.md b/handoff/PAG2_handoff_part259.md
-index 6966f64..20da660 100644
+index 6966f64..75e16f5 100644
 --- a/handoff/PAG2_handoff_part259.md
 +++ b/handoff/PAG2_handoff_part259.md
-@@ -1900,5 +1900,8 @@
+@@ -1900,5 +1900,9 @@
  - **統合照合 LII（2026-12-11 07:53〜07:55、台帳 L94）**：高・中なし、低 3・極低 6。台帳と引き継ぎメモで LI の照らした範囲の断りを落とした文（低 1）が強める文に当たるので、L94 は閉じず、直し（第 2 版 rev 104〜105、draft2_v17、CLAUDE.md 日英 §6、台帳、この引き継ぎメモ）を L95 とした。LI は L93 の対象に前からあった省略を挙げていたので、照合を増やす側を採り、06:0x の読みで L93 ももう 1 回照らす（構築側の判断）。次の統合照合 LIII で L94・L95・L93 を照らす。
  - **統合照合 LIII（2026-12-11 07:58〜08:01、台帳 L93・L94・L95）**：高・中なし、低 3・極低 5。L94 は「もう 1 回」に当たり閉じた。L93 も「もう 1 回」で、前からあった落とし（第 2 版の開いている問いの指数の範囲、6.7 の見出しの帰属）が見つかったが、07:0x の読みで閉じたまま。L95 は強める文はなかったが、LIII が前からあった落としを見つけたので 06:0x の読みでもう 1 回照らす。直し（第 2 版 rev 106〜108、draft2_v18、リーマンのノートの ⇒ の断り、ノート §8、台帳、この引き継ぎメモ）は L96。リーマンのノートの断りの抜けは、git で L88 の直し（e0f5768）で入ったものと判定した。
  - **統合照合 LIV（2026-12-11 08:04〜08:06、台帳 L95・L96）**：高・中なし、低 2・極低 4。前からあった落としは見つからなかった。L95 は「もう 1 回」に当たり閉じた。L96 は最初の照合で指摘は低・極低だけ、強める文・落としがないので停止規則で閉じた。直し（第 2 版 rev 109〜110、draft2_v19、リーマンのノート、台帳、この引き継ぎメモ）は L97 として、次の統合照合で照らす。第 2 版「先行との関係」の末尾は、照合の状態を台帳で記録する書き方に替えた（照合のたびに古くならないように）。
@@ -63,6 +86,7 @@ index 6966f64..20da660 100644
 +- **統合照合 LVI（2026-12-11 19:31〜19:33、台帳 L98）**：高・中なし、低 3・極低 5。強める文・前からあった落としはなく、L98 は停止規則で閉じた。書き換えの時刻の根拠（ca57183 のコミット時刻 08:32:38 JST）を記録に足した。直しは L99 として、次の統合照合で必ず照らす。
 +- **関門 TQ（2026-12-11 20:1x〜20:3x、著者の指示「複数(6体？)での仮説検証」）**：同変トポスの商の読みについて、6 役（盲検・反例・対照群・数値・文献・円環）で仮説 H（R1 は R0 に内容を足さない）を照らした。注入なしに A1 の値・実の 1 ビットを決める構成は 6 役の範囲で見つからなかった。H1・H3 の構築側の文面は崩れた（強すぎる実現は A1 と両立しない、平坦な同変束の類は ±α を覚える）。F2 を引いた「同型類は位相を忘れる」の文は言い過ぎになる（指摘、著者に返す）。推薦案は「採らない（R0 のまま）」で閉じること。6 役とも文脈に CLAUDE.md が入っていた。ノート notes/pag2_gate_TQ_20261211.md、台帳 L100。
 +- **著者の選択（2026-12-11 20:4x。選択肢の文面と説明は構築側）**：同変トポスの商の読みは「採る（R0 と併用）」（構築側の推薦案「採らないで閉じる」は採られなかった）。F2 を引いた「同型類は位相を忘れる」の文は「限定を足して直す（推薦）」。第 2 版 rev 111〜114、CLAUDE.md 日英 §1、ノートに反映（台帳 L100）。併用の範囲は構築側の読み。§1 の著者の記録「W による商は採らない（D が商に降りない）」との関係は著者に返した。
++- **著者の決定（2026-12-11 20:33）「役割を分けた照合を定例にする」**：統合照合は役割 A・B・C（範囲によって D）の照合者を並行で走らせる（形は構築側の読みで、著者の確認待ち）。CLAUDE.md 日英 §6、台帳 L101。
 diff --git a/notes/pag2_cc2609_and_gate_S_20261210.md b/notes/pag2_cc2609_and_gate_S_20261210.md
 index cd94732..128164b 100644
 --- a/notes/pag2_cc2609_and_gate_S_20261210.md
@@ -146,10 +170,10 @@ index 3703f12..71929ac 100644
  ## 1. リーマン球面との相違（1/0 の扱いを含む）
  
 diff --git a/notes/pag2_tail_ledger.md b/notes/pag2_tail_ledger.md
-index c7c2fb4..5c0c3fe 100644
+index c7c2fb4..a89353e 100644
 --- a/notes/pag2_tail_ledger.md
 +++ b/notes/pag2_tail_ledger.md
-@@ -4,21 +4,38 @@
+@@ -4,21 +4,45 @@
  
  ## 開いている項目
  
@@ -165,6 +189,13 @@ index c7c2fb4..5c0c3fe 100644
 -- 記録で代える：極低 4（第 2 版の末尾の「L93 は…LIII で受けて閉じた」。状態の書き方で、L93 は LI の後に閉じ、LIII の後も閉じたまま。任意）。
 -- 運用（構築側）：照合の入力は、台帳などの直しをすべてコミットした後に作る（LV の低 2）。
 -- 扱い：照合は受けていない。停止規則により、次の統合照合で必ず照らす。
++### L101：役割を分けた照合を定例にする（2026-12-11 20:3x）
++
++- 範囲：CLAUDE.md・CLAUDE.en.md §6「照合の手続き」に、著者の決定（20:33「役割を分けた照合を定例にする」）と構築側の記録・読みの項を足した。`records/trial_20261210_roles_cleanroom/README.md` に採用の記録を足した。引き継ぎメモ part259 に 1 行。
++- 構築側の読み（著者の確認待ち）：役割 A・B・C を常に、D は範囲に関門・盲検の答え・A1 にかかわる主張があるとき。定型の照合者 1 人は置かない。停止規則の「最後の照合の指摘」は全役割の指摘の和。パートを閉じるときの定例の照合・関門・クリーンルームは範囲の外。
++- 扱い：照合を受けていない。次の統合照合（役割を分けた形で行う最初の回）の入力に含める。
++
++
 +### L100：関門 TQ（2026-12-11 20:1x〜20:3x）
 +
 +- 範囲：`records/gate_TQ/`（事前登録・設定・依頼文 6・出力 6・所要）と、ノート `notes/pag2_gate_TQ_20261211.md`（構築側のまとめと推薦案）。引き継ぎメモ part259 の関門 TQ の行。台帳自身：この項目。
@@ -200,7 +231,7 @@ index c7c2fb4..5c0c3fe 100644
  - L97（2026-12-11 に閉じた）：統合照合 LV（2026-12-11 17:41〜17:43、`records/ledger_LV/`）が最初の照合で、指摘は低・極低だけ、強める文・著者の記録の書き換え・前からあった落としはなかったので、停止規則で閉じた。17:4x の追記は LV の入力の差分に入っていなかったので、L98 で照らす。
      ### L97：統合照合 LIV の後の直し（2026-12-11 08:1x）
      
-@@ -27,7 +44,7 @@
+@@ -27,7 +51,7 @@
        - ノート `notes/pag2_riemann_sphere_geometry_comparison.md`：§4 の 2 の ⇒ の括弧に「統合照合 XXVIII の照合者も証明を追って誤りを見つけなかった」（極低 1）。冒頭の「地位」の段落に後注（極低 2、前からあった古い文）。
        - 台帳：L88 の追記に後注（極低 4）。L96 に後注（低 1）と扱いの書き換え。L95 の扱いに LIV の結果を足した。L95・L96 を閉じた項目へ移し、閉じた行を足した。この L97 を足した。
        - 引き継ぎメモ part259：統合照合 LIV の行を足した。
@@ -212,7 +243,7 @@ index c7c2fb4..5c0c3fe 100644
 
 ```
 
-## §2.2 差分（コミット 0e3fcfb → 現在。records/history_rewrite_20261211.md だけ）
+## §2.2 差分（コミット 0e3fcfb → 現在。records/history_rewrite_20261211.md と records/trial_20261210_roles_cleanroom/README.md だけ）
 
 ```diff
 diff --git a/records/history_rewrite_20261211.md b/records/history_rewrite_20261211.md
@@ -225,6 +256,18 @@ index 5513b5f..1611b50 100644
  追記（2026-12-11 17:5x、統合照合 LV の低 1）：旧と新の木のハッシュを `git rev-parse <commit>^{tree}` で照らし、7 件すべて一致した（上の表）。書き換えの直後にも `git diff 4eaabd4 0582642` が空であることを確かめていた。新の de12068（5120a30）の作成者とコミッタはどちらも Hirota Hidekazu。後続 6 件は作成者・コミッタとも書き換え前から Hirota Hidekazu で、変わったのはハッシュだけ。旧コミットの対象は、この作業木の git に残っているもので照らした（GitHub 側からは参照されない）。
 +
 +追記（2026-12-11 19:3x、統合照合 LVI の低 1・極低 4）：書き換えの時刻の根拠。この記録を足したコミット ca57183 のコミット時刻は 2026-12-11 08:32:38（JST、`git log --date=format-local`）。書き換えはその直前で、08:31 の著者の指示の後。書き換えた後の 0582642 のコミット時刻（08:08:41）は、もとの 4eaabd4 の時刻がそのまま残ったもので、書き換えの時刻ではない。表の文字化けは 33864b5（08:32:49）で直した。旧コミットの木・作成者は、構築側が作業木の git に残る旧コミットで照らした（GitHub 側には残っていない）。
+diff --git a/records/trial_20261210_roles_cleanroom/README.md b/records/trial_20261210_roles_cleanroom/README.md
+index cc6542c..7bbf3a5 100644
+--- a/records/trial_20261210_roles_cleanroom/README.md
++++ b/records/trial_20261210_roles_cleanroom/README.md
+@@ -43,3 +43,7 @@ Anthropic の発表（2026-08-10、https://www.anthropic.com/research/riemann-ze
+ ## 実行（2026-12-10 20:23 の著者の「実行」）
+ 
+ - 入力と依頼文はコミット efb275d。6 人を 20:24 に並行で走らせ、20:30 までに終わった。結果は `results.md`。
++
++## 採用（2026-12-11 20:33、著者の決定「役割を分けた照合を定例にする」）
++
++- 試行 1（役割を分けた統合照合）を定例にした。形（A・B・C を常に、D は該当時、定型の 1 人は置かない、停止規則は全役割の指摘の和）は構築側の読みで、著者の確認待ち。CLAUDE.md §6、台帳 L101。試行 2（クリーンルームの再導出）は採否を決めていない。
 
 ```
 
@@ -1427,6 +1470,7 @@ c_χ = e^{iα_χ} と置くと、これは α_{χ̄} = −α_χ (mod 2π) と同
   - **読み（2026-12-09 22:13、著者の決定）**：範囲を広げない根拠だけの落としも、「主張を強める文の追加」に数える。著者の回答は「照合を増やす」で、構築側の問い「範囲を広げない「根拠」だけの落としも、強める方向に数えますか。お決めになるまでは、数える側（照合が増える側）で扱います」への答え（回答の読みは構築側）。上の項の後注の「著者は決めていない」はこれで閉じた。
   - **読み（2026-12-11 06:0x、著者の選択）**：照合が、対象の中に前からあった落とし（その台帳の直しではないもの）を見つけたときは、その照合にかけた台帳ももう 1 回照合する（著者は「もう 1 回照合する」を選んだ。選択肢の文面と説明は構築側：「前からあった落としが見つかったら、その台帳ももう 1 回照合にかける」）。構築側の読み（その台帳の直しが強める文を足したかで閉じ方を決める。L84・L85 で使った）は採らない。構築側の記録：この読みでは、XLIV（L80 由来の落としを見つけた）の後に閉じた L84 と、XLV（L80 由来の落としを見つけた）の後に閉じた L83・L85 に、もう 1 回の照合が要る。次の統合照合（XLVIII）でこれらの直しの中身を照らす（台帳 L90）。（後注 2026-12-11 06:3x、統合照合 XLVIII の低 2・低 3：この項の主文の「その照合にかけた台帳」は、選択肢の説明の「その台帳」の構築側の言い換えで、照合が増える側に広い。L81 を対象から外したのは、XLIV が L81 にとって 2026-12-02 の読みの「もう 1 回」だったことによる構築側の判断。XLVI・XLVII が前からあった落としを見つけたかの検討は記録になかった（XLVII の低 2 は rev 52 からあった (iii) の文を見つけている）。「もう 1 回」に当たる照合（XLVIII など）が前からあった落としを見つけたとき、この読みと 2026-12-02 の読み（もう 1 回の後は閉じる）のどちらを優先するかは著者に返した。台帳 L91。）
   - **読み（2026-12-11 07:0x、著者の選択）**：「もう 1 回」に当たる照合が、対象の中に前からあった落としを見つけたときは、その台帳は閉じ、見つかった落としの直しは次の台帳に回して次の照合で必ず照らす（2026-12-02 の読みを優先する）。著者は「閉じ、直しは次へ（推薦）」を選んだ（選択肢の文面と説明は構築側：「12-02 を優先。その台帳は閉じ、見つかった落としの直しは次の台帳に回して次の照合で必ず照らす。照合が終わらなくなるのを防ぐ」）。構築側の記録：XLVIII は L83・L84・L85 にとっての「もう 1 回」で、前からあった落とし（第 2 版 6.7 の文 4 の断り）を見つけたが、この読みで L83・L84・L85 は閉じたままとし、直しは台帳 L91 にある（6.7 の文 5 の ℚ の列は L91 では記録で代え、L93 で 4 列目に戻した。統合照合 L の極低 3 で足し、LI の極低 3 で「4 列目に」を足した。旧文はコミット 4d9ee2c の CLAUDE.md、LI の直しの前の文はコミット 5ada3ad の CLAUDE.md）。（後注 2026-12-11 07:1x、統合照合 XLIX の極低 4：XLVIII が見つけた前からあった落としは、6.7 の文 4 の断りのほか、第 2 版の「著者の判断待ち」の食い違い（XLVIII の低 5）と 6.7 の文 5 の ℚ の列（極低 7）。）
+- **役割を分けた照合を定例にする（2026-12-11 20:33、著者の決定「役割を分けた照合を定例にする」）**：構築側の問い（2026-12-10 21:1x「役割を分けた照合を定例にするかどうかも、試行 1 回の結果から決めていただけます」）への答え。構築側の記録と読み（著者の確認待ち。著者はいつでも覆せる）：統合照合は、役割 A（主張の強めと留保の落とし）・B（帰属と著者の記録）・C（事実・所在・数値）の照合者 3 人を並行で走らせ、範囲に関門・盲検の答えや A1 にかかわる主張があるときは D（円環：注入→回収）を足す。互いの出力は見せず、入力は同じ。依頼文の型は `records/ledger_XLV/integrated/request_XLV_{A,B,C,D}.md` の役割の部分。定型の照合者 1 人は置かない。停止規則の「最後の照合の指摘」は、その回の全役割の指摘の和とする。パートを閉じるときの定例の照合（形式文の逆翻訳など）、関門の盲検・対照群、クリーンルームの再導出は、この決定の範囲の外。試行の記録は `records/trial_20261210_roles_cleanroom/`（1 回の比較で、照合者の当たり外れと役割の効果は分けられていない）。台帳 L101。
 - 既知の対象との一致・目標の情報の注入・形式文の自明化の兆候を見つけたら、定義と A1 は変えず「指摘」として著者に報告する。
 
 ## 7. 参照
