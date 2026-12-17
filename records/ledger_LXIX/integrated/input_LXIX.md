@@ -1,0 +1,2467 @@
+# 統合照合 LXIX の入力
+
+## §1 台帳の開いている項目 L113・L112（写し）
+
+### L113：統合照合 LXVIII の後の直し（2026-12-17 07:3x）
+
+- 範囲：統合照合 LXVIII（`records/ledger_LXVIII/outputs/integrated_LXVIII_{A,B,C,D}_output.md`。全文、構築側が通知の本文から写した）の指摘への直し。
+  - D の低 1 の文の地位（A の低 1、B の低 2、D の極低 1・極低 2）：CLAUDE.md 日英、第 2 版（rev 173〜177）、ノート §3 で、「LXVII の役割 D の低 1」の後に「照合者 1 人の推論で、一般の R1 では計算していない。LXVI の役割 D は、R1 も σ に関手的なら一般にも立つ見込みとした（推論）」を足した。「模型の R1」を「模型（LXVI・LXVII の役割 D の組合せの模型）の R1」にした（A の極低 2）。
+  - −W の r の補いを「そのときも LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えた」に（A の極低 1。C の極低 1・B の役割の外 2 の読点の違いもこれで消えた）。同じ 4 か所。
+  - ノート §3：「下の、ε を注入と見る読みの条件」を「§4 の、ε を注入と見る読みの条件。§3 の H2 の項目の役 1 と役 6 の ε の食い違い」に（C の低 3、D の低 1）。「人工物」の括弧に「−W でそろえた場合の α = 0 は、模型の範囲と、一般の R1 では ε の読みに依る帰着による（推論）」（A の低 2）。冒頭を LVII〜LXVIII、L100・L102〜L112、直しは L113 に。
+  - 台帳：時刻「18:1x」を「18:0x」に（C の低 1、A・B の役割の外。L112 の見出し、L111 の扱い、閉じた L110 の扱い。旧文はコミット 21a7ea4 の台帳）。L112 の出所「LXVI の B の役割の外 1」を「LXVII の B の役割の外 1」に（B の低 1、C の低 2）。L111 の扱いに D 自身の判定（B の低 3）。L110 を閉じた記録に「当てはめは構築側」（B の極低 2）。L112 の記録で代える欄（B の極低 1・3、C の極低 2）。L111 を閉じ、L112 に扱い。CLAUDE.md 日英の旧文の所在（e95ccb6）と台帳の範囲（L102〜L113）。
+  - 引き継ぎメモ：LXVII の行の「(c, r) が 11 組」の特定に帰属（A の極低 1、C の役割の外 2。B の極低 4）、D の低 1 に D 自身の判定と推論の地位（B の低 3、A の低 1）。LXVIII の行。
+  - 第 2 版は `records/draft2/draft2_v34_source.md`（rev 177）。
+- 記録で代える：
+  - D の極低 2 の後半（σ を −W に固定する読みでも ε は R0 から決まり、帰着は立つ見込み。D の推論）：「役 6 の h = −1 と −W の関係」の照らしていない問いと同じ論点として記録に残す。
+  - B の役割の外 3（引き継ぎメモ 80 行の「原文と照らしたのは構築側で、チャットの記録による」と「構築側がチャットの記録で照らした」の重なり）：重複だが食い違いはないので動かさない。
+  - C の役割の外 2（英語版の挿入の形は読める）、A・D の役割の外（第 2 版の r の補いの主語に「LXI の」がない）：記録として残す。
+- 扱い：照合は受けていない。L112 とあわせて次の統合照合（LXIX）にかける。
+
+### L112：統合照合 LXVII の後の直し（2026-12-16 18:0x。統合照合 LXVIII の役割 C の低 1 で旧文「18:1x」を直した。旧文はコミット 21a7ea4 の台帳）
+
+- 範囲：統合照合 LXVII（`records/ledger_LXVII/outputs/integrated_LXVII_{A,B,C,D}_output.md`。全文、構築側が通知の本文から写した）の指摘への直し。
+  - 全体の符号の取り替えによる帰着の括弧に「模型の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る」（D の低 1）。CLAUDE.md 日英、第 2 版（rev 171〜172）、ノート TQ §3。
+  - −W のもとでの r の補いを「LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えたことによる」に（A の極低 1、C の役割の外 2：LXIV の A の模型と区別）。同じ 4 か所。ノート §3 の「人工物」の括弧も同じ形にし、出所に「LXVI の役割 A の低 1 の指摘を受けて足した」と書き分けた（B の極低 1）。
+  - ノート TQ の冒頭：LVII〜LXVII、台帳 L100・L102〜L111、直しは L112。
+  - 台帳：時刻「18:0x」を「17:5x」に（C の低 1。L111 の見出し、L110 の扱い、閉じた L109 の扱い。旧文はコミット 469ff0b の台帳）。閉じた L109 の扱いの当てはめの主語を分けた（B の低 2）。L111 の「もう一度試す」の帰属（B の低 1）。L110 を閉じ、L111 に扱い。CLAUDE.md 日英の旧文の所在（2a32e4e）と台帳の範囲（L102〜L112）。
+  - 引き継ぎメモ：「もう一度試す」の後注の帰属（B の低 1）。LXIV の行の後注に「範囲は L111 で模型の (n+, n−) の入れ替えに限った」（A の極低 2、D の極低 1、LXVII の B の役割の外 1。LXVIII の B の低 1・C の低 2 で旧文「LXVI の B の役割の外 1」を直した）。LXVI の行に「（当てはめは構築側）」（B の極低 2）と「模型では補えた」（A の極低 1）。LXVII の行。
+  - 第 2 版は `records/draft2/draft2_v33_source.md`（rev 172）。
+- 記録で代える：
+  - C の極低 1。前半は B の極低 3 も同じ（L111 の記録に LXVI の B の役割の外 3（英語版の "fixed uniformly over all real χ" の主語の語）が挙がっていなかった。また直し済みの出所に LXVI の B の役割の外 2 を挙げていなかった）：ここに記す。英語版は意味が保たれているので変えない。
+  - C の極低 2（「LXIV の行に後注」と書いたが、後注は LXV の行の下にある）：本文で対象を名指ししているので動かさない。
+  - D の範囲の注記（setting の A1 では実の χ の α は 0 で、α = π の実の χ の議論は U の選び方の比較についてのもの）：文面と矛盾しないので記録に残す。
+  - A・D の役割の外（第 2 版の r の補いの主語に「LXI の」がない、役 6 の「h = −1」と −W の関係（D の低 1 と同じ論点））：照らしていない問いと書き方の記録として残す。
+- 記録で代える（LXVIII の B の極低 1・3、C の極低 2 で足した）：LXVII の B の極低 1 の後半（L111 に「A の低 1 の直し案（+ の場合だけと断る）に代えて、D の模型の結果で答えた」）はここに記す。LXVII の A の役割の外 2（「setting では」と「設定では」）、LXVII の B の役割の外 2（L111 の「模型の範囲でこれで答えた」の根拠は LXVI の D の模型だけ）は書き方の記録として残す。「直し済みの出所に LXVI の B の役割の外 2 を挙げていなかった」は C の極低 1 だけの指摘（B の極低 3 は扱われているとした）。
+- 扱い：照合は受けていない。L111 とあわせて次の統合照合（LXVIII）にかける。
+- 扱い（2026-12-17 07:3x）：統合照合 LXVIII（役割 A・B・C・D、2026-12-16 18:06 起動、利用上限で中断、2026-12-17 07:26〜07:29 に再開して完了、`records/ledger_LXVIII/`）で照らした。全役割の指摘の和は高 0、中 0、低 9、極低 10。LXVIII はこの項目の最初の照合。A の低 1・B の低 2・D の極低 1（足した D の低 1 の文に、照合者 1 人の推論で計算していないという根拠の種類がない）は、照合者はいずれも範囲を広げる強めではないとしたが、2026-12-09 の読み（範囲を広げない根拠だけの落としも数える）に照らして強める文に数え（当てはめは構築側。照合が増える側）、この項目は開いたまま。直しは L113。次の統合照合（LXIX）でもう 1 回照らす。
+
+## §2.1 差分（コミット e95ccb6 → 現在。records/ を除く）
+
+```diff
+diff --git a/CLAUDE.en.md b/CLAUDE.en.md
+index 4e17b5a..2761898 100644
+--- a/CLAUDE.en.md
++++ b/CLAUDE.en.md
+@@ -21,7 +21,7 @@ The purpose of these steps is not to avoid mapping. What is to be prevented is t
+ 
+ - The aim is to build "Ardel projective geometry" (**the original path**). Ardel is short for idele-adele, the author's coinage for a geometry containing the multiplicative ideles and the additive adeles. PAG stands for Projective Adelic Geometry. The name means "fusing adelic geometry and idelic geometry by projection."
+ - The points are the primes plus the infinite place. At the infinite place, the infinitely large and the infinitely small overlap.
+-  - Reading of the "overlap": a **twisted gluing (boundary unitary U)**. The reading of the identification of the two ends as a group quotient is not adopted because it is incompatible with A1 (a cubic character mod 9 is a counterexample). A quotient by W is compatible with A1 but is not adopted either (D does not descend to the quotient). (Builder-side postnote 2026-12-10 19:1x, finding F2 of the collation with Connes–Consani arXiv:2609.00299: the ground of the first sentence (the phase becomes multiplicative in χ) covers only quotients by point maps, not the equivariant-topos quotient [X/⟨α⟩] (blind test of gate F2, confidence: high; CLAUDE.md was in the checker's context). In the equivariant-topos reading, if α acts only on the space the twist is restricted to ±1 (Möbius type); if α is combined with χ ↦ χ̄ it is the quotient by W (D is anti-equivariant and does not descend), and its isomorphism classes forget the phases of complex characters. So "not adopted" stands. `notes/pag2_cc2609_and_gate_S_20261210.md` §6, `records/gate_F2/`, ledger L87.) (Builder-side postscript 2026-12-10 20:5x, integrated check XLV, medium/low findings: the blind answers that carry "confidence: high" in the preceding parenthesis are "does not reach the equivariant-topos quotient" and "with χ ↦ χ̄, the isomorphism classes forget the complex phases"; "this amounts to the quotient by W" is the builder's organization, and still "not adopting" it is the builder's judgment (awaiting the author's confirmation). D is anti-equivariant and does not descend as an untwisted endomorphism (it does descend as acting on sections of the bundle twisted by the sign character; blind, no confidence attached; whether another reason is needed to reject the reading that allows the twisted D has been returned to the author, ledger L88). The generalization "covers only quotients by point maps" (in the original postnote wording above) is also the builder's organization (the earlier quotation "limited to quotients by point maps" is in CLAUDE.en.md at commit 0f8046a; fixed 2026-12-11, very-low 4 of XLVII). The reading that pairs α with χ ↦ χ̄ was put into the blind prompt by the builder, so the blind answer is not independent of it. The ground for rejecting the case where α acts on the space only (±1) depends on A1 (role D's removal test). "The preceding sentence" in that parenthesis means the second sentence of this item (the group-quotient reading). The preceding parenthesis is kept as in the CLAUDE.en.md of commit fff6f08. Ledger L88.) (Postnote 2026-12-11 06:1x: whether to adopt the equivariant-topos reading was put on hold (an open question) by the author's choice (06:0x) "保留にする" (put it on hold; the option's wording is the builder side's: "write whether to adopt it as an open question in the second edition"). The first parenthesis's "So 'not adopted' stands" is the builder side's sentence and is replaced by "on hold" under this choice (the original sentence is kept). The reading that allows the twisted D was put to gate TD by the author's choice "関門にかける（推薦）" (run the gate (recommended); option wording by the builder side) (`records/gate_TD/`). The second and third sentences of this item (the author's record: the group-quotient reading and the quotient by W are not adopted) are unchanged. Ledger L90.) (Postnote 2026-12-11 (written by 20:28 (commit 50dfa4a) and rewritten after integrated checks LVII, LVIII and LIX; the old wording "written at 20:4x" was corrected for medium 1 of role C of LIX): the author's choice (20:1x–20:2x; the choice came after the 20:17:50 commit and before the 20:28:13 commit, and was not pinned down more narrowly; the time was corrected for medium 1 of role C of integrated check LVII and low 1 of role C of LVIII) "採る（R0 と併用）" (adopt it, jointly with R0; the option's wording and explanation are the builder side's: "take the advantage of writing compatibility with W geometrically as descent data, and use it jointly as a description"; that this advantage corresponds to the "reason to adopt" in Q5 of role 1 of gate TQ is the builder side's matching, and "confidence: medium" is what role 1 attached to Q5 as a whole) closed the hold. Before the choice the builder side ran gate TQ (six roles, `records/gate_TQ/`, `notes/pag2_gate_TQ_20261211.md`; all six had CLAUDE.md in context; roles 2–6 were given the builder side's wording of hypothesis H; setting.md defined W as the only operator of order 2 (role D of integrated check LIX); the (c) in role 1's Q5 comes from the same realization as the reading that was in the CLAUDE.md in context (role 1's own statement; low 3 of role D of integrated check LVIII)), and the builder side's recommendation was "do not adopt (keep R0)" (it was not taken; there is no record of the author stating a reason for the choice). In gate TQ, within realizations compatible with A1 and under equivalences that keep the χ labels (under which H2 is tautological (role 2); applying the preregistered decision rule literally, H2 broke under equivalences that forget the labels (role 2's C3, the preregistered negation (c); that it is not an injection and meets negation (c) is the reading of role D of integrated checks LVII and LVIII; role 2 itself said it is "not a substantive counterexample", and role D of integrated check LIX said the break comes from a comparison that keeps orbit labels only on the R1 side, and does not occur when the labels are dropped on both sides (one computed example by role D of LIX; consistent with role 4's §7 (within its model, medium)); role D of integrated check LX said, by an argument using the sign of W on the kernel, that it holds in general (a single checker's argument with no confidence label; both this argument and "does not occur when the labels are dropped on both sides" hold when the sign of W on the kernel is fixed uniformly over all real χ (in the setting, the unsigned W, +1; the reading of role D of integrated check LXII; the convention of role D of LIX's computation was not checked; low 1 of role B of LXIII; fixing it uniformly by −W gave no break in a count in a small model with two real χ and one complex orbit (low 1 of role A of LXIV; the model assumes W has eigenvalues ±1 on the kernel of the complex orbit); it reduces to the case of W by flipping all signs (very-low 1 of role D of LXV, an argument only, by swapping (n+, n−) in the model; very-low 1 of role D of LXVI; the model's R1 does not contain the sign, and whether it holds for a general R1 depends on the reading of ε (the condition below of treating ε as an injection); low 1 of role D of LXVII); the argument of role D of LX was not traced with −W; low 1 of role A and medium 1 of role D of LXV); if the signs are mixed across real χ (including leaving ε free), the break can occur even for α = 0 (low 1 of role D of integrated check LXII; numerics in a truncated model); orbits with α = π (no kernel) are outside that argument; role A of LXI pointed to a possible gap (reasoning, medium), and role D of LXI said it can be filled using the number r of real χ (argument only; r is the number of fixed points of χ ↦ χ̄, information on the label side, and the count is made at a truncated finite level; low 2 of role D of integrated check LXII; this filling also depends, through the count for α = 0, on fixing the sign of W on the kernel uniformly (medium 1 of role D of LXV; the formula is written for all +, for uniform − its direction is reversed, and that it still fills in then rests on the fact that it did in a count in a small combinatorial model of role D of LXVI (11 pairs (c, r)); very-low 2 of role D of LXVI, very-low 1 of role A of LXVII), and since it uses r, the labels are not fully dropped for α = π (low 2 of role D of LXII, low 1 of role A and low 1 of role D of LXIII))); separated for medium 1 of role A, low 1 of role B and very-low 1 of role D of integrated check LXI, and low 1 and low 2 of role D of LXII); keeping the labels is a reading adopted after the break, and under this reading the part about α is fixed independently of the construction (role D of integrated check LVIII)), no construction was found in which R1 adds content to R0. This holds only under the reading that treats the sign ε at fixed points as an injection (role 2's C2 judged the 1 bit of α an injection; extending that to ε is a matching the builder side copied from the wording of low 2 of role D of integrated check LX (low 2 of role D of LXI, low 1 of role B of LXII)) or the reading that fixes W (role 6); role 1, which was not given H, listed ε as something R1 adds (low 2 of role D of integrated check LX). Within the range checked, not finding one does not prove there is none; untried realizations remain. Neither the A1 values nor the 1 bit of the real characters were determined without injection (within the range checked; the only role that judged a statement of the form H1′ was role 6, supporting a rewording it had written itself, and the answers of roles 1, 2 and 5 were assigned to H1′ by the builder side; corrected in integrated check LIX, old text "this statement H1′ was judged by roles 1, 2, 5 and 6"), but R1's setting has no arithmetic input and every construction that fixed a value was judged an injection, so this statement is what the setting leads one to expect (role D of integrated check LVII). Role 1 said that gluing the two ends is a quotient by ℤ (or a groupoid), not by a group of order 2 (confidence: medium). The scope of the joint use is the builder side's reading: the phase values are carried by R0's boundary unitary U (A1), and the equivariant-topos quotient is used as a description that writes compatibility with W as the existence of descent data (in the realization with σ = W (realization (ii), given by the builder side in role 6's request), the existence of descent data is just a restatement of R0's compatibility condition; role 6 of gate TQ). The third sentence of this item (the quotient by W is not adopted (D does not descend), the author's record) is kept. Its relation to this choice (D does not descend as an untwisted endomorphism but does descend as an operator on sections of the bundle twisted by the sign character) was returned to the author. In the first parenthesis, "its isomorphism classes forget the phases of complex characters" (a builder-side sentence) is restricted to isomorphism classes of topological bundles, by the author's choice "限定を足して直す（推薦）" (option wording by the builder side) (reading it as a statement at the level of trivializing by gauge is the builder side's reading). Isomorphism classes of flat (with connection) equivariant bundles remember the phase (gate TQ: roles 1 (cos α_χ; it said that keeping the action on the values of χ as a twisted equivariant structure remembers all of α_χ, and that the answer depends on which category isomorphisms are taken in) and 6 high, role 4 medium (up to ±α_χ); role 3 said flat bundles (local systems) in general remember e^{iα_χ} (high; it did not say equivariant); the disagreement between roles 3 and 6 (keep α_χ) and roles 1 and 4 (up to ±α_χ) depends on whether the labels are kept (builder side's reading); role 5 speaks from memory about flat bundles in general, not equivariant ones; role 3 was separated for low 3 of role A and low 2 of role B of integrated check LIX; the "±α_χ" of the old text was the builder side's uniform wording; that flat classes remember the phase is fixed once R0's boundary condition is reread as the holonomy of a flat connection, and is not content R1 adds to R0 (low 2 of role D of LIX, low 1 of role D of LX)). The old text of this postnote (which said "20:4x", gave gate TQ as the basis, and gave a uniform high confidence) is in the CLAUDE.en.md of commit 50dfa4a, and the text before the fixes of integrated check LVIII is in the CLAUDE.en.md of commit 2930058, and before those of LIX in commit dad33ca, and before those of LX in commit cafa266, and before those of LXI in commit ff10bef, and before those of LXII in commit 72df771, and before those of LXIII in commit dca9cb6, and before those of LXIV in commit b6af5d3, and before those of LXV in commit e97b2dc, and before those of LXVI in commit af24bf3, and before those of LXVII in commit 2a32e4e. Ledgers L100 and L102–L112.) (Postnote 2026-12-12 10:1x (the old "10:2x" corrected for low 1 of role C of integrated check LIX): two choices by the author (10:19; option wording and explanations by the builder side). (1) Asked about the fact that, applying the preregistered decision rule literally, H had broken (medium 1 of role D of integrated check LVIII), the author chose "選択は維持、経緯を記録（推薦）" (keep the choice and record what happened; explanation: "keep 'adopt (jointly)', and record that H had broken under the rule and that the label-preserving reading was adopted afterwards"). (2) To the question returned to the author in the postnote above (how "採る（R0 と併用）" relates to the author's record in §1 "the quotient by W is compatible with A1 but is not adopted (D does not descend to the quotient)"), the author chose "記述として併用、記録は残す（推薦）" (use it jointly as a description and keep the record; explanation: "R1 is used only to write the compatibility condition with W as descent data; D stays non-descending in untwisted form, and the record in §1 is not changed"). The third sentence of this item is therefore unchanged. Ledger L103.) (Postnote 2026-12-12 10:2x (commit 795a85b, 10:28:20; the old "10:3x" corrected for low 1 of role C of integrated check LX), medium 2 of role A, medium 1 of role B and medium 1 of role D of integrated check LIX: the premise of question (1), "H had broken under the rule", was a strong wording that left out role 2's own verdict ("not a substantive counterexample") and that the break comes from a comparison keeping labels only on the R1 side (role D of LIX). The builder side returned this to the author. The record of the author's choice is not changed. Ledger L104.) (Postnote 2026-12-12 10:3x (the choice came between the 10:28:20 and 10:39:17 commits): to the question returned (builder side's summary: how to treat choice (1) given the correction), the author chose "維持し、訂正も記録（推薦）" (keep it and record the correction too; option wording and explanation by the builder side: "keep the choice as is; add as a postnote that the premise was strong and what the correction is (already added)"). Ledger L104.)
++  - Reading of the "overlap": a **twisted gluing (boundary unitary U)**. The reading of the identification of the two ends as a group quotient is not adopted because it is incompatible with A1 (a cubic character mod 9 is a counterexample). A quotient by W is compatible with A1 but is not adopted either (D does not descend to the quotient). (Builder-side postnote 2026-12-10 19:1x, finding F2 of the collation with Connes–Consani arXiv:2609.00299: the ground of the first sentence (the phase becomes multiplicative in χ) covers only quotients by point maps, not the equivariant-topos quotient [X/⟨α⟩] (blind test of gate F2, confidence: high; CLAUDE.md was in the checker's context). In the equivariant-topos reading, if α acts only on the space the twist is restricted to ±1 (Möbius type); if α is combined with χ ↦ χ̄ it is the quotient by W (D is anti-equivariant and does not descend), and its isomorphism classes forget the phases of complex characters. So "not adopted" stands. `notes/pag2_cc2609_and_gate_S_20261210.md` §6, `records/gate_F2/`, ledger L87.) (Builder-side postscript 2026-12-10 20:5x, integrated check XLV, medium/low findings: the blind answers that carry "confidence: high" in the preceding parenthesis are "does not reach the equivariant-topos quotient" and "with χ ↦ χ̄, the isomorphism classes forget the complex phases"; "this amounts to the quotient by W" is the builder's organization, and still "not adopting" it is the builder's judgment (awaiting the author's confirmation). D is anti-equivariant and does not descend as an untwisted endomorphism (it does descend as acting on sections of the bundle twisted by the sign character; blind, no confidence attached; whether another reason is needed to reject the reading that allows the twisted D has been returned to the author, ledger L88). The generalization "covers only quotients by point maps" (in the original postnote wording above) is also the builder's organization (the earlier quotation "limited to quotients by point maps" is in CLAUDE.en.md at commit 0f8046a; fixed 2026-12-11, very-low 4 of XLVII). The reading that pairs α with χ ↦ χ̄ was put into the blind prompt by the builder, so the blind answer is not independent of it. The ground for rejecting the case where α acts on the space only (±1) depends on A1 (role D's removal test). "The preceding sentence" in that parenthesis means the second sentence of this item (the group-quotient reading). The preceding parenthesis is kept as in the CLAUDE.en.md of commit fff6f08. Ledger L88.) (Postnote 2026-12-11 06:1x: whether to adopt the equivariant-topos reading was put on hold (an open question) by the author's choice (06:0x) "保留にする" (put it on hold; the option's wording is the builder side's: "write whether to adopt it as an open question in the second edition"). The first parenthesis's "So 'not adopted' stands" is the builder side's sentence and is replaced by "on hold" under this choice (the original sentence is kept). The reading that allows the twisted D was put to gate TD by the author's choice "関門にかける（推薦）" (run the gate (recommended); option wording by the builder side) (`records/gate_TD/`). The second and third sentences of this item (the author's record: the group-quotient reading and the quotient by W are not adopted) are unchanged. Ledger L90.) (Postnote 2026-12-11 (written by 20:28 (commit 50dfa4a) and rewritten after integrated checks LVII, LVIII and LIX; the old wording "written at 20:4x" was corrected for medium 1 of role C of LIX): the author's choice (20:1x–20:2x; the choice came after the 20:17:50 commit and before the 20:28:13 commit, and was not pinned down more narrowly; the time was corrected for medium 1 of role C of integrated check LVII and low 1 of role C of LVIII) "採る（R0 と併用）" (adopt it, jointly with R0; the option's wording and explanation are the builder side's: "take the advantage of writing compatibility with W geometrically as descent data, and use it jointly as a description"; that this advantage corresponds to the "reason to adopt" in Q5 of role 1 of gate TQ is the builder side's matching, and "confidence: medium" is what role 1 attached to Q5 as a whole) closed the hold. Before the choice the builder side ran gate TQ (six roles, `records/gate_TQ/`, `notes/pag2_gate_TQ_20261211.md`; all six had CLAUDE.md in context; roles 2–6 were given the builder side's wording of hypothesis H; setting.md defined W as the only operator of order 2 (role D of integrated check LIX); the (c) in role 1's Q5 comes from the same realization as the reading that was in the CLAUDE.md in context (role 1's own statement; low 3 of role D of integrated check LVIII)), and the builder side's recommendation was "do not adopt (keep R0)" (it was not taken; there is no record of the author stating a reason for the choice). In gate TQ, within realizations compatible with A1 and under equivalences that keep the χ labels (under which H2 is tautological (role 2); applying the preregistered decision rule literally, H2 broke under equivalences that forget the labels (role 2's C3, the preregistered negation (c); that it is not an injection and meets negation (c) is the reading of role D of integrated checks LVII and LVIII; role 2 itself said it is "not a substantive counterexample", and role D of integrated check LIX said the break comes from a comparison that keeps orbit labels only on the R1 side, and does not occur when the labels are dropped on both sides (one computed example by role D of LIX; consistent with role 4's §7 (within its model, medium)); role D of integrated check LX said, by an argument using the sign of W on the kernel, that it holds in general (a single checker's argument with no confidence label; both this argument and "does not occur when the labels are dropped on both sides" hold when the sign of W on the kernel is fixed uniformly over all real χ (in the setting, the unsigned W, +1; the reading of role D of integrated check LXII; the convention of role D of LIX's computation was not checked; low 1 of role B of LXIII; fixing it uniformly by −W gave no break in a count in a small model with two real χ and one complex orbit (low 1 of role A of LXIV; the model assumes W has eigenvalues ±1 on the kernel of the complex orbit); it reduces to the case of W by flipping all signs (very-low 1 of role D of LXV, an argument only, by swapping (n+, n−) in the model; very-low 1 of role D of LXVI; the R1 of the model (the combinatorial model of role D of LXVI and LXVII) does not contain the sign, and whether it holds for a general R1 depends on the reading of ε (the condition below of treating ε as an injection); low 1 of role D of LXVII; this is one checker's inference, not computed for a general R1; role D of LXVI expected it to hold in general if R1 is also functorial in σ (inference); low 1 of role A, low 2 of role B, very-low 1 and 2 of role D of LXVIII); the argument of role D of LX was not traced with −W; low 1 of role A and medium 1 of role D of LXV); if the signs are mixed across real χ (including leaving ε free), the break can occur even for α = 0 (low 1 of role D of integrated check LXII; numerics in a truncated model); orbits with α = π (no kernel) are outside that argument; role A of LXI pointed to a possible gap (reasoning, medium), and role D of LXI said it can be filled using the number r of real χ (argument only; r is the number of fixed points of χ ↦ χ̄, information on the label side, and the count is made at a truncated finite level; low 2 of role D of integrated check LXII; this filling also depends, through the count for α = 0, on fixing the sign of W on the kernel uniformly (medium 1 of role D of LXV; the formula is written for all +, for uniform − its direction is reversed, and then it still filled in, in a count in a small combinatorial model of role D of LXVI (11 pairs (c, r)); very-low 2 of role D of LXVI, very-low 1 of role A of LXVII, very-low 1 of role A of LXVIII), and since it uses r, the labels are not fully dropped for α = π (low 2 of role D of LXII, low 1 of role A and low 1 of role D of LXIII))); separated for medium 1 of role A, low 1 of role B and very-low 1 of role D of integrated check LXI, and low 1 and low 2 of role D of LXII); keeping the labels is a reading adopted after the break, and under this reading the part about α is fixed independently of the construction (role D of integrated check LVIII)), no construction was found in which R1 adds content to R0. This holds only under the reading that treats the sign ε at fixed points as an injection (role 2's C2 judged the 1 bit of α an injection; extending that to ε is a matching the builder side copied from the wording of low 2 of role D of integrated check LX (low 2 of role D of LXI, low 1 of role B of LXII)) or the reading that fixes W (role 6); role 1, which was not given H, listed ε as something R1 adds (low 2 of role D of integrated check LX). Within the range checked, not finding one does not prove there is none; untried realizations remain. Neither the A1 values nor the 1 bit of the real characters were determined without injection (within the range checked; the only role that judged a statement of the form H1′ was role 6, supporting a rewording it had written itself, and the answers of roles 1, 2 and 5 were assigned to H1′ by the builder side; corrected in integrated check LIX, old text "this statement H1′ was judged by roles 1, 2, 5 and 6"), but R1's setting has no arithmetic input and every construction that fixed a value was judged an injection, so this statement is what the setting leads one to expect (role D of integrated check LVII). Role 1 said that gluing the two ends is a quotient by ℤ (or a groupoid), not by a group of order 2 (confidence: medium). The scope of the joint use is the builder side's reading: the phase values are carried by R0's boundary unitary U (A1), and the equivariant-topos quotient is used as a description that writes compatibility with W as the existence of descent data (in the realization with σ = W (realization (ii), given by the builder side in role 6's request), the existence of descent data is just a restatement of R0's compatibility condition; role 6 of gate TQ). The third sentence of this item (the quotient by W is not adopted (D does not descend), the author's record) is kept. Its relation to this choice (D does not descend as an untwisted endomorphism but does descend as an operator on sections of the bundle twisted by the sign character) was returned to the author. In the first parenthesis, "its isomorphism classes forget the phases of complex characters" (a builder-side sentence) is restricted to isomorphism classes of topological bundles, by the author's choice "限定を足して直す（推薦）" (option wording by the builder side) (reading it as a statement at the level of trivializing by gauge is the builder side's reading). Isomorphism classes of flat (with connection) equivariant bundles remember the phase (gate TQ: roles 1 (cos α_χ; it said that keeping the action on the values of χ as a twisted equivariant structure remembers all of α_χ, and that the answer depends on which category isomorphisms are taken in) and 6 high, role 4 medium (up to ±α_χ); role 3 said flat bundles (local systems) in general remember e^{iα_χ} (high; it did not say equivariant); the disagreement between roles 3 and 6 (keep α_χ) and roles 1 and 4 (up to ±α_χ) depends on whether the labels are kept (builder side's reading); role 5 speaks from memory about flat bundles in general, not equivariant ones; role 3 was separated for low 3 of role A and low 2 of role B of integrated check LIX; the "±α_χ" of the old text was the builder side's uniform wording; that flat classes remember the phase is fixed once R0's boundary condition is reread as the holonomy of a flat connection, and is not content R1 adds to R0 (low 2 of role D of LIX, low 1 of role D of LX)). The old text of this postnote (which said "20:4x", gave gate TQ as the basis, and gave a uniform high confidence) is in the CLAUDE.en.md of commit 50dfa4a, and the text before the fixes of integrated check LVIII is in the CLAUDE.en.md of commit 2930058, and before those of LIX in commit dad33ca, and before those of LX in commit cafa266, and before those of LXI in commit ff10bef, and before those of LXII in commit 72df771, and before those of LXIII in commit dca9cb6, and before those of LXIV in commit b6af5d3, and before those of LXV in commit e97b2dc, and before those of LXVI in commit af24bf3, and before those of LXVII in commit 2a32e4e, and before those of LXVIII in commit e95ccb6. Ledgers L100 and L102–L113.) (Postnote 2026-12-12 10:1x (the old "10:2x" corrected for low 1 of role C of integrated check LIX): two choices by the author (10:19; option wording and explanations by the builder side). (1) Asked about the fact that, applying the preregistered decision rule literally, H had broken (medium 1 of role D of integrated check LVIII), the author chose "選択は維持、経緯を記録（推薦）" (keep the choice and record what happened; explanation: "keep 'adopt (jointly)', and record that H had broken under the rule and that the label-preserving reading was adopted afterwards"). (2) To the question returned to the author in the postnote above (how "採る（R0 と併用）" relates to the author's record in §1 "the quotient by W is compatible with A1 but is not adopted (D does not descend to the quotient)"), the author chose "記述として併用、記録は残す（推薦）" (use it jointly as a description and keep the record; explanation: "R1 is used only to write the compatibility condition with W as descent data; D stays non-descending in untwisted form, and the record in §1 is not changed"). The third sentence of this item is therefore unchanged. Ledger L103.) (Postnote 2026-12-12 10:2x (commit 795a85b, 10:28:20; the old "10:3x" corrected for low 1 of role C of integrated check LX), medium 2 of role A, medium 1 of role B and medium 1 of role D of integrated check LIX: the premise of question (1), "H had broken under the rule", was a strong wording that left out role 2's own verdict ("not a substantive counterexample") and that the break comes from a comparison keeping labels only on the R1 side (role D of LIX). The builder side returned this to the author. The record of the author's choice is not changed. Ledger L104.) (Postnote 2026-12-12 10:3x (the choice came between the 10:28:20 and 10:39:17 commits): to the question returned (builder side's summary: how to treat choice (1) given the correction), the author chose "維持し、訂正も記録（推薦）" (keep it and record the correction too; option wording and explanation by the builder side: "keep the choice as is; add as a postnote that the premise was strong and what the correction is (already added)"). Ledger L104.)
+   - **Placement of the definition of the overlap (the author's decision, 2026-11-28 20:59)**: "Define the 'overlap' not as an independent object placed at the infinite place, but as what remains of the global twist after subtracting the contributions of the places" (translated). In the A1 factorization 𝔀(χ) = ε_∞(χ)·∏_p ε_p(χ_p), the ε_p are computable from local Fourier transforms, so "the overlap at the infinite place is the part of the global rotation 𝔀(χ) not attributable to the gluing of any place, i.e. the phase data left on the side of ε_∞" (the author's wording, translated). The author's caveat: this is a placement of the definition, not a derivation of A1; do not cite this way of writing as independent evidence for Theorem 2.6 or A1. (Builder-side postnote (2026-12-06; the label was added after integrated check XXXVIII, very low 17; the old text is in CLAUDE.en.md at commit 99f0aea): the canonical record of the author's wording in this item is the quotation here in CLAUDE.md §1 (the author's decision, 2026-12-06 07:53, "CLAUDE.md is canonical", translated). The summary in `notes/pag2_overlap_residual.md` §1 differs in a comma, the word "all", and the extent of the quotation marks. The quotation in section 2.1 of draft 1 was aligned with this record at rev 228–229.) Builder-side supplement (numerics, `records/overlap_residual/`): under convention T and ω_q(q) = χ(q), the remainder 𝔀(χ)/∏_p ε_p equals (−i)^a for all 2,657 primitive characters of modulus up to 120 (difference ≤ 5.6e-14; the same as Tate's local constant at the infinite place. Under A1 (setting the boundary phase to 𝔀), the overlap (the remainder of the boundary phase) is determined by the parity a alone. Parenthesis corrected 2026-11-29 after integrated check XX, low 4; the old text "the same as Tate's local constant, so if A1 holds the remainder is determined by the parity a alone" is in CLAUDE.en.md at commit 3005e94; postscript 2026-12-02: the first half was added to the quotation of the old text, integrated check XXI, very low 3). This agreement is, however, **a match trivial by construction**: the product of the places ∏_p ε_p (form (II)) is identically τ(χ)/√N by the CRT decomposition of τ (PAG260 `gaussSum_prodChar`; for characters of listChar form (products of characters of coprime moduli) it follows directly from the multiplicative Lean theorem `PAG.Part261.rootNum_listChar_formII` (Part 257): 𝔀 = `parFac`·(the product of form (II)); the decomposition of an arbitrary primitive character into listChar form (with primitive components), τ(χ_i) ≠ 0 needed for the division form (from primitivity), parFac = (−i)^a, and the identification of the form (II) factors with local constants are outside this theorem (whether the chain has a decomposition lemma was not searched across the whole chain; aligned with the draft after integrated check XXIII, very low 2); added after the internal check of 2026-12-02, scope stated after integrated check XXI, low 2; postscript 2026-12-02 19:5x: the old text of this parenthesis ("in multiplicative form this is the Lean theorem …; added after the internal check of 2026-12-02") is in CLAUDE.en.md at commit cf96e90; τ(χ_i) ≠ 0 and the location of the old text added after integrated check XXII, very low 1 and 7), so by the definition 𝔀 = τ/(i^a√N) the remainder is identically (−i)^a; the numerics only confirm this, and the difference is rounding error (2026-11-29, integrated check XIX, medium 2). Endpoints (by the author's decision of 2026-11-28 21:27, "please rewrite them", the builder side's proposal (note §3) was adopted; in (2), "U_N = I, 𝔀 = 1 for all characters of the level" and "N ∣ 24 is that case" are the author's wording, translated; the wording of the body of (2) below is the builder side's. Postscript 2026-11-29: the old text of this parenthesis, "rewritten by the author's decision, 2026-11-28 21:27", is in CLAUDE.en.md at commit c3552b2; split after integrated check XIX, low 6): (1) ∏_p ε_p(1/2) = 1 (a condition on values; then ε_∞ = 𝔀). (2) The case where the global twist is trivial: U_N = I, i.e. 𝔀 = 1 for all characters of level N; N ∣ 24 is this case. **The zero point of ruling (a) is placed on this global scale, not on the scale of the remainder (the author's decision, 2026-11-28 21:27).** In case (2) the remainder is still (−i)^a (builder side's computation). Builder-side supplement (2026-11-29, integrated check XIX, medium 1): in (2), "𝔀 of a character of level N" is read as PAG258's phaseA1(χ) = 𝔀(χ*) (χ* the inducing primitive character; U_N = Σ_χ phaseA1(χ)·P_χ). For a non-primitive character, τ(χ)/(i^a√N) taken literally is not 1 (e.g. −1/√3 for the trivial character mod 3). N ∣ 24 ⇒ U_N = I follows from the numerics on the 7 primitive characters and the classical fact that 𝔀 = 1 for real primitive characters (the sign of the Gauss sum); U_N = I ⇒ N ∣ 24 is numerical for 1 ≤ N ≤ 120 (item (e) of `residual_check.log`). Note `notes/pag2_overlap_residual.md`. Postscript 2026-12-03: both directions have elementary proofs. ⇐ comes from "the exponent of (ℤ/N)^× divides 2 ⇔ N ∣ 24" and the sign of the Gauss sum, the same classical proof as the grounds above. ⇒ holds because conductors 9, 16 and every prime ≥ 5 carry a primitive character with 𝔀 ≠ 1; the builder side and a blind checker showed it by different proofs (the checker had CLAUDE.md in context; confidence: high; the checker of integrated check XXVIII also followed the proofs and found no error). The Lean version is an uncompiled draft, `drafts/PAG269.lean` (ledger L57). (Postscript 2026-12-05 22:0x: it compiled on the author's machine with 0 errors, 0 warnings, 0 sorry, and `#print axioms` shows only the three standard axioms. Moved to the root as `PAG269.lean`. The check of the formal statements is not yet done; ledger L57 stays open. Postscript 2026-12-05 22:2x: in the formal-statement check (third back-translation) the builder side compared the 33 back-translations with the intended meaning and found no discrepancy, and graded the checker's points so that no formal statement needed a fix; L57 was therefore closed. As a short-term-layer note it stays outside the count of 3,695 (builder-side judgement). 2026-12-06: the agents of the comparison and the grading were made explicit after medium 7 of integrated check XXXVI; the old text is in CLAUDE.en.md at commit a7da588.) Over the function field F_q(t), building the same U from the global root number, ⇒ fails (q = 5, m = t, etc., because there are primitive characters whose functional equation is empty; [observation], confidence: medium–high; whether a different root-number convention (the local factor at ∞, where χ(−1) is placed) changes this is unchecked). Note `notes/pag2_UN_identity_24.md`. The "numerical" sentence above is kept as the record of 2026-11-29 (this postscript was revised under low 1 and 3 of integrated check XXVIII and moved after the reference to the overlap-residual note; the old text is in CLAUDE.en.md at commit 2deac2a).
+   - In the toy (`notes/pag2_toy_origin_buildup.md`), "twisted connection" is read as the rotation of complex character pairs (the rotation, by the A1 phase 𝔀(χ), of the plane obtained by realifying the pair χ, χ̄), not the Möbius-type −1 (the author's choice, 2026-11-27 08:21).
+   - In the toy, the coupling between places (the cross terms) is put on the additive side (the global ψ(·/N), trivial on ℚ) (the author's choice, 2026-11-27 17:37; the author's answer was "on the additive side", and the wording of the option (by the builder side) was "put it on the additive side with ψ(·/N)"; note §16. Postscript 2026-11-28: the old text of this line (the whole sentence marked as the author's choice, with the words "local gluing" and "the same allocation as PAG260") is in the 17:37 line of the handoff memo and in CLAUDE.md at commit 83441a9; at 09:4x the builder side split it into the choice and a supplement, replaced "local gluing" with "local constant" and "the same allocation" with "the allocation of τ follows directly from …", and added the status of the identification; at 20:4x, after integrated check XVIII, ψ(·/N) was moved back to the choice side). Builder-side supplement: the local constant at the point p_i is χ_i(N/N_i)·τ(χ_i)/√N_i (form (I) of PAG261; the allocation of τ follows directly from PAG260 `gaussSum_prodChar` and `stdAddChar_crtMap`; the identification with local constants is outside Lean; note §15, §17).
+diff --git a/CLAUDE.md b/CLAUDE.md
+index c630b65..a3991cd 100644
+--- a/CLAUDE.md
++++ b/CLAUDE.md
+@@ -18,7 +18,7 @@
+ 
+ - 目的は「アーデル射影幾何学」の構築（**本来の道**）。アーデル＝イーデルアデールの略で、乗法のイーデルと加法のアデールを含む幾何を指す著者の造語。PAG は Projective Adelic Geometry の略。命名の意味は「アデール幾何とイーデル幾何を射影によって融合する」。
+ - 点は素数たち＋無限素点。無限素点では無限大と無限小が重なり合う。
+-  - 「重なり」の読み：**ねじれた貼り合わせ（境界ユニタリ U）**。両端の同一視を群の商として読む読みは A1 と両立しないため採らない（法 9 の 3 次指標が反例）。W による商は A1 とは両立するが採らない（D が商に降りない）。（構築側の後注 2026-12-10 19:1x、Connes–Consani arXiv:2609.00299 との照合の指摘 F2：前の文の根拠（位相が χ について乗法的になる）は点の写像による商に限られ、同変トポスの商 [X/⟨α⟩] には届かない（関門 F2 の盲検、確信度：高。照合者の文脈に CLAUDE.md が入っていた）。同変トポスの商の読みは、α が空間だけに働けばねじれが ±1（メビウス型）に限られ、α を χ ↦ χ̄ と組めば W による商に当たり（D は反同変で降りない）、その同型類は複素の指標の位相を忘れる。したがって「採らない」は変わらない。`notes/pag2_cc2609_and_gate_S_20261210.md` §6、`records/gate_F2/`、台帳 L87。）（構築側の後注 2026-12-10 20:5x、統合照合 XLV の中・低：前の括弧の確信度「高」が付く盲検の答えは「同変トポスの商には届かない」と「χ ↦ χ̄ と組んだときの同型類が複素の位相を忘れる」で、「W による商に当たる」は構築側の整理、それでも「採らない」とするのは構築側の判断（著者の確認待ち）。D は反同変で、ねじらない自己準同型としては降りない（符号の指標でねじった束の切断としては降りる。盲検、確信度の付記なし。ねじった束の D を許す読みを退ける理由がほかに要るかは著者に返した。台帳 L88）。「点の写像による商に限られ」という一般化も構築側の整理。χ ↦ χ̄ と組む読みは盲検の依頼文に構築側が入れたもので、盲検はこれから独立ではない。α が空間だけに働く場合（±1）を退ける根拠は A1 による（役割 D の除去テスト）。前の括弧の「前の文」は、この項の第 2 文（群の商の読み）を指す。前の括弧はコミット fff6f08 の CLAUDE.md の文のまま残す。台帳 L88。）（後注 2026-12-11 06:1x：同変トポスの商の読みを採るかどうかは、著者の選択（06:0x）「保留にする」で保留（開いた問い）になった（選択肢の文面は構築側：「採るかどうかを開いた問いとして第 2 版に書く」）。最初の括弧の「したがって「採らない」は変わらない」は構築側の文で、この選択で保留に置き換わる（もとの文は残す）。ねじった束の D を許す読みは、著者の選択「関門にかける（推薦）」（選択肢の文面は構築側）で関門 TD にかけた（`records/gate_TD/`）。この項の第 2・3 文（群の商の読みと W による商の読みを採らない、著者の記録）は変えていない。台帳 L90。）（後注 2026-12-11（20:28 までに書き（コミット 50dfa4a）、統合照合 LVII・LVIII・LIX の後に書き直した。LIX の役割 C の中 1 で旧文「20:4x に書き」を直した）：著者の選択（20:1x〜20:2x。選択は 20:17:50 のコミットの後、20:28:13 のコミットの前で、それより狭くは確かめていない。統合照合 LVII の役割 C の中 1、LVIII の役割 C の低 1 で時刻を直した）「採る（R0 と併用）」（選択肢の文面と説明は構築側：「W との両立を降下データとして幾何の形で書ける利点を取り、記述として併用する」。この利点が関門 TQ の役 1 の Q5 の「採る理由」に当たるとするのは構築側の対応づけで、「確信度：中」は役 1 が Q5 全体に付けたもの）で保留を閉じた。選択の前に構築側は関門 TQ（6 役、`records/gate_TQ/`、`notes/pag2_gate_TQ_20261211.md`。6 役とも文脈に CLAUDE.md が入っていた。役 2〜6 には構築側の文面の仮説 H を渡した。setting.md は位数 2 の作用素として W だけを定義していた（統合照合 LIX の役割 D）。役 1 の Q5 の (c) は、文脈の CLAUDE.md にあった読みと同じ実現から出ている（役 1 の申告、統合照合 LVIII の役割 D の低 3））を行い、推薦案は「採らない（R0 のまま）」だった（採られなかった。著者が選択の根拠を述べた記録はない）。関門 TQ では、A1 と両立する実現の範囲で、χ の添字を保つ同値のもとで（このとき H2 は恒真（役 2）。事前登録の判定規則を文字どおり当てると、添字を保たない同値で H2 は崩れていた（役 2 の C3、事前登録の否定 (c)。注入によらず否定 (c) に当たるとしたのは統合照合 LVII・LVIII の役割 D の読み。役 2 自身は「実質的な反例ではない」とし、統合照合 LIX の役割 D は、この崩れは R1 の側にだけ軌道の添字を残した比較から出るもので、両側とも添字を外すと崩れない（LIX の役割 D の 1 例の計算。役 4 の §7（模型の範囲、中）と合う）とした。統合照合 LX の役割 D は、核の上の W の符号を使う論証で一般に成り立つとした（照合者 1 人の論証で確信度の付記なし。この論証も「両側とも添字を外すと崩れない」も、成り立つのは実の χ の核の上の W の符号をすべての実の χ でそろえて固定した場合（setting では符号のない W で +1。統合照合 LXII の役割 D の読み。LIX の役割 D の計算の規約は確かめていない。LXIII の役割 B の低 1。−W でそろえて固定した場合も、実の χ 2 つと複素の軌道 1 つの小さい模型の数え上げでは崩れなかった（LXIV の役割 A の低 1。模型は複素の軌道の核で W の固有値が ±1 という前提）。全体の符号の取り替えで W の場合に帰着する（LXV の役割 D の極低 1、模型の (n+, n−) の入れ替えによる論証のみ。LXVI の役割 D の極低 1。模型の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る。LXVII の役割 D の低 1）。LX の役割 D の論証を −W で追ったものではない。LXV の役割 A の低 1・D の中 1）で、実の χ ごとに符号を混ぜると（ε を自由にした場合を含む）α = 0 でも崩れうる（統合照合 LXII の役割 D の低 1。打ち切った模型の数値）。α = π の軌道（核がない場合）はこの論証の外で、LXI の役割 A は穴の可能性を挙げ（推論、中）、LXI の役割 D は実の χ の個数 r で補えるとした（論証のみ。r は χ ↦ χ̄ の固定点の数で添字の側の情報、有限の水準で切った数え上げ。統合照合 LXII の役割 D の低 2。この補いも α = 0 の数え上げを通して核の上の W の符号をそろえた固定に依り（LXV の役割 D の中 1。式はすべて + の場合の形で、一様な − では向きが逆になり、そのときも補えることは、LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えたことによる。LXVI の役割 D の極低 2、LXVII の役割 A の極低 1）、r を使うので α = π では添字を完全には外していない（LXII の役割 D の低 2、LXIII の役割 A の低 1・D の低 1）））。統合照合 LXI の役割 A の中 1・B の低 1・D の極低 1、LXII の役割 D の低 1・低 2 で書き分けた）。添字を保つ同値は崩れの後に採った読みで、この読みのもとで α についての部分は構成によらず決まる（統合照合 LVIII の役割 D））、R1 が R0 に内容を足す構成は見つからなかった。ただしこれは、固定点の符号 ε を注入と見る読み（役 2 の C2 の注入の判定は α の 1 ビットについてで、それを ε に及ぼすのは、統合照合 LX の役割 D の低 2 の文面を構築側が写した対応づけ（LXI の役割 D の低 2、LXII の役割 B の低 1））か W を固定する読み（役 6）を採った場合で、H を渡されなかった役 1 は ε を R1 が足すものに挙げた（統合照合 LX の役割 D の低 2）。照合した範囲で、見つからなかったことは、ないことの証明ではなく、試していない実現が残る。A1 の値も実の指標の 1 ビットも注入なしには決まらなかった（照合した範囲で。H1′ にあたる文を判定したのは、自分が書いた直し案を支持した役 6 だけで、役 1・2・5 の答えは構築側が H1′ に割り付けた。統合照合 LIX で直した。旧文「この文 H1′ を判定したのは役 1・2・5・6」）が、R1 の設定は算術の入力を持たず、値を決める構成はどれも注入と判定したので、この文は設定から予期されるもの（統合照合 LVII の役割 D）。役 1 は、両端を貼る操作は ℤ による商（または亜群）で位数 2 の商ではないとした（確信度：中）。併用の範囲は構築側の読みで、位相の値は R0 の境界ユニタリ U（A1）が運び、同変トポスの商は W との両立を降下データの存在として書く記述に使う（σ を W と置いた実現（役 6 の依頼文で構築側が与えた実現 (ii)）では、降下データの存在は R0 の両立の条件の言い換えそのもの。関門 TQ の役 6）。この項の第 3 文（W による商は採らない（D が商に降りない）、著者の記録）は残す。この選択との関係（D はねじらない自己準同型としては降りず、符号の指標でねじった束の切断としては降りる）は著者に返した。最初の括弧の「その同型類は複素の指標の位相を忘れる」（構築側の文）は、著者の選択「限定を足して直す（推薦）」（選択肢の文面は構築側）により、位相的な束の同型類に限る（ゲージで自明にする水準の文と読むのは構築側の読み）。平坦な（接続つきの）同変束の同型類は位相を覚える（関門 TQ：役 1（cos α_χ。χ の値の作用をねじった同変構造として残すと α_χ をすべて覚えるとし、どの圏で同型を取るかによるとした）・6 は高、役 4 は中（±α_χ まで）。役 3 は平坦束（局所系）一般について e^{iα_χ} を覚えるとした（高。同変かどうかは書いていない）。役 3・6 は α_χ を保つとし、役 1・4 は ±α_χ までとした食い違いは、添字を保つかによる（構築側の読み）。役 5 は同変でない平坦束一般について記憶による。統合照合 LIX の役割 A の低 3・B の低 2 で役 3 を分けた。旧文の「±α_χ」は構築側が揃えた書き方。ただし平坦な類が位相を覚えることは、R0 の境界条件を平坦な接続のホロノミーとして読み替えた時点で決まり、R1 が R0 に足す内容ではない（統合照合 LIX の役割 D の低 2、LX の役割 D の低 1））。この後注の旧文（「20:4x」と書き、根拠を関門 TQ とし、確信度を一律に高としていた）はコミット 50dfa4a の CLAUDE.md、統合照合 LVIII の直しの前の文はコミット 2930058 の CLAUDE.md、LIX の直しの前の文はコミット dad33ca の CLAUDE.md、LX の直しの前の文はコミット cafa266 の CLAUDE.md、LXI の直しの前の文はコミット ff10bef の CLAUDE.md、LXII の直しの前の文はコミット 72df771 の CLAUDE.md、LXIII の直しの前の文はコミット dca9cb6 の CLAUDE.md、LXIV の直しの前の文はコミット b6af5d3 の CLAUDE.md、LXV の直しの前の文はコミット e97b2dc の CLAUDE.md、LXVI の直しの前の文はコミット af24bf3 の CLAUDE.md、LXVII の直しの前の文はコミット 2a32e4e の CLAUDE.md。台帳 L100・L102〜L112。）（後注 2026-12-12 10:1x（統合照合 LIX の役割 C の低 1 で旧文「10:2x」を直した）：著者の選択（10:19）2 件（選択肢の文面と説明は構築側）。(1) 事前登録の判定規則を文字どおり当てると H は崩れていたこと（統合照合 LVIII の役割 D の中 1）を構築側が問うと、著者は「選択は維持、経緯を記録（推薦）」を選んだ（説明：「「採る（併用）」はそのままにし、H が規則上崩れていたことと、添字を保つ読みを後から採ったことを記録に残す」）。(2) 上の後注で著者に返した問い（§1 の著者の記録「W による商は A1 とは両立するが採らない（D が商に降りない）」と「採る（R0 と併用）」の関係）に、著者は「記述として併用、記録は残す（推薦）」を選んだ（説明：「R1 は W との両立条件を降下データとして書くためだけに使う。D はねじらない形では商に降りないままとし、§1 の記録は変えない」）。この項の第 3 文はこれで変わらない。台帳 L103。）（後注 2026-12-12 10:2x（コミット 795a85b、10:28:20。統合照合 LX の役割 C の低 1 で旧文「10:3x」を直した）、統合照合 LIX の役割 A の中 2・B の中 1・D の中 1：(1) の問いの前提「H は規則上崩れていた」は、役 2 自身の判定（「実質的な反例ではない」）と、崩れが R1 の側にだけ添字を残した比較から出ること（LIX の役割 D）を落とした強い書き方だった。構築側はこのことを著者に返した。著者の選択の記録は変えない。台帳 L104。）（後注 2026-12-12 10:3x（選択は 10:28:20 と 10:39:17 のコミットの間）：返した問い（構築側の要約：訂正を受けて (1) の選択をどう扱うか）に、著者は「維持し、訂正も記録（推薦）」を選んだ（選択肢の文面と説明は構築側：「選択はそのまま。前提が強かったことと訂正の内容を、記録に後注として足す（すでに足してある）」）。台帳 L104。）
++  - 「重なり」の読み：**ねじれた貼り合わせ（境界ユニタリ U）**。両端の同一視を群の商として読む読みは A1 と両立しないため採らない（法 9 の 3 次指標が反例）。W による商は A1 とは両立するが採らない（D が商に降りない）。（構築側の後注 2026-12-10 19:1x、Connes–Consani arXiv:2609.00299 との照合の指摘 F2：前の文の根拠（位相が χ について乗法的になる）は点の写像による商に限られ、同変トポスの商 [X/⟨α⟩] には届かない（関門 F2 の盲検、確信度：高。照合者の文脈に CLAUDE.md が入っていた）。同変トポスの商の読みは、α が空間だけに働けばねじれが ±1（メビウス型）に限られ、α を χ ↦ χ̄ と組めば W による商に当たり（D は反同変で降りない）、その同型類は複素の指標の位相を忘れる。したがって「採らない」は変わらない。`notes/pag2_cc2609_and_gate_S_20261210.md` §6、`records/gate_F2/`、台帳 L87。）（構築側の後注 2026-12-10 20:5x、統合照合 XLV の中・低：前の括弧の確信度「高」が付く盲検の答えは「同変トポスの商には届かない」と「χ ↦ χ̄ と組んだときの同型類が複素の位相を忘れる」で、「W による商に当たる」は構築側の整理、それでも「採らない」とするのは構築側の判断（著者の確認待ち）。D は反同変で、ねじらない自己準同型としては降りない（符号の指標でねじった束の切断としては降りる。盲検、確信度の付記なし。ねじった束の D を許す読みを退ける理由がほかに要るかは著者に返した。台帳 L88）。「点の写像による商に限られ」という一般化も構築側の整理。χ ↦ χ̄ と組む読みは盲検の依頼文に構築側が入れたもので、盲検はこれから独立ではない。α が空間だけに働く場合（±1）を退ける根拠は A1 による（役割 D の除去テスト）。前の括弧の「前の文」は、この項の第 2 文（群の商の読み）を指す。前の括弧はコミット fff6f08 の CLAUDE.md の文のまま残す。台帳 L88。）（後注 2026-12-11 06:1x：同変トポスの商の読みを採るかどうかは、著者の選択（06:0x）「保留にする」で保留（開いた問い）になった（選択肢の文面は構築側：「採るかどうかを開いた問いとして第 2 版に書く」）。最初の括弧の「したがって「採らない」は変わらない」は構築側の文で、この選択で保留に置き換わる（もとの文は残す）。ねじった束の D を許す読みは、著者の選択「関門にかける（推薦）」（選択肢の文面は構築側）で関門 TD にかけた（`records/gate_TD/`）。この項の第 2・3 文（群の商の読みと W による商の読みを採らない、著者の記録）は変えていない。台帳 L90。）（後注 2026-12-11（20:28 までに書き（コミット 50dfa4a）、統合照合 LVII・LVIII・LIX の後に書き直した。LIX の役割 C の中 1 で旧文「20:4x に書き」を直した）：著者の選択（20:1x〜20:2x。選択は 20:17:50 のコミットの後、20:28:13 のコミットの前で、それより狭くは確かめていない。統合照合 LVII の役割 C の中 1、LVIII の役割 C の低 1 で時刻を直した）「採る（R0 と併用）」（選択肢の文面と説明は構築側：「W との両立を降下データとして幾何の形で書ける利点を取り、記述として併用する」。この利点が関門 TQ の役 1 の Q5 の「採る理由」に当たるとするのは構築側の対応づけで、「確信度：中」は役 1 が Q5 全体に付けたもの）で保留を閉じた。選択の前に構築側は関門 TQ（6 役、`records/gate_TQ/`、`notes/pag2_gate_TQ_20261211.md`。6 役とも文脈に CLAUDE.md が入っていた。役 2〜6 には構築側の文面の仮説 H を渡した。setting.md は位数 2 の作用素として W だけを定義していた（統合照合 LIX の役割 D）。役 1 の Q5 の (c) は、文脈の CLAUDE.md にあった読みと同じ実現から出ている（役 1 の申告、統合照合 LVIII の役割 D の低 3））を行い、推薦案は「採らない（R0 のまま）」だった（採られなかった。著者が選択の根拠を述べた記録はない）。関門 TQ では、A1 と両立する実現の範囲で、χ の添字を保つ同値のもとで（このとき H2 は恒真（役 2）。事前登録の判定規則を文字どおり当てると、添字を保たない同値で H2 は崩れていた（役 2 の C3、事前登録の否定 (c)。注入によらず否定 (c) に当たるとしたのは統合照合 LVII・LVIII の役割 D の読み。役 2 自身は「実質的な反例ではない」とし、統合照合 LIX の役割 D は、この崩れは R1 の側にだけ軌道の添字を残した比較から出るもので、両側とも添字を外すと崩れない（LIX の役割 D の 1 例の計算。役 4 の §7（模型の範囲、中）と合う）とした。統合照合 LX の役割 D は、核の上の W の符号を使う論証で一般に成り立つとした（照合者 1 人の論証で確信度の付記なし。この論証も「両側とも添字を外すと崩れない」も、成り立つのは実の χ の核の上の W の符号をすべての実の χ でそろえて固定した場合（setting では符号のない W で +1。統合照合 LXII の役割 D の読み。LIX の役割 D の計算の規約は確かめていない。LXIII の役割 B の低 1。−W でそろえて固定した場合も、実の χ 2 つと複素の軌道 1 つの小さい模型の数え上げでは崩れなかった（LXIV の役割 A の低 1。模型は複素の軌道の核で W の固有値が ±1 という前提）。全体の符号の取り替えで W の場合に帰着する（LXV の役割 D の極低 1、模型の (n+, n−) の入れ替えによる論証のみ。LXVI の役割 D の極低 1。模型（LXVI・LXVII の役割 D の組合せの模型）の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る。LXVII の役割 D の低 1。照合者 1 人の推論で、一般の R1 では計算していない。LXVI の役割 D は、R1 も σ に関手的なら一般にも立つ見込みとした（推論）。LXVIII の役割 A の低 1・B の低 2・D の極低 1・極低 2）。LX の役割 D の論証を −W で追ったものではない。LXV の役割 A の低 1・D の中 1）で、実の χ ごとに符号を混ぜると（ε を自由にした場合を含む）α = 0 でも崩れうる（統合照合 LXII の役割 D の低 1。打ち切った模型の数値）。α = π の軌道（核がない場合）はこの論証の外で、LXI の役割 A は穴の可能性を挙げ（推論、中）、LXI の役割 D は実の χ の個数 r で補えるとした（論証のみ。r は χ ↦ χ̄ の固定点の数で添字の側の情報、有限の水準で切った数え上げ。統合照合 LXII の役割 D の低 2。この補いも α = 0 の数え上げを通して核の上の W の符号をそろえた固定に依り（LXV の役割 D の中 1。式はすべて + の場合の形で、一様な − では向きが逆になり、そのときも LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えた。LXVI の役割 D の極低 2、LXVII の役割 A の極低 1、LXVIII の役割 A の極低 1）、r を使うので α = π では添字を完全には外していない（LXII の役割 D の低 2、LXIII の役割 A の低 1・D の低 1）））。統合照合 LXI の役割 A の中 1・B の低 1・D の極低 1、LXII の役割 D の低 1・低 2 で書き分けた）。添字を保つ同値は崩れの後に採った読みで、この読みのもとで α についての部分は構成によらず決まる（統合照合 LVIII の役割 D））、R1 が R0 に内容を足す構成は見つからなかった。ただしこれは、固定点の符号 ε を注入と見る読み（役 2 の C2 の注入の判定は α の 1 ビットについてで、それを ε に及ぼすのは、統合照合 LX の役割 D の低 2 の文面を構築側が写した対応づけ（LXI の役割 D の低 2、LXII の役割 B の低 1））か W を固定する読み（役 6）を採った場合で、H を渡されなかった役 1 は ε を R1 が足すものに挙げた（統合照合 LX の役割 D の低 2）。照合した範囲で、見つからなかったことは、ないことの証明ではなく、試していない実現が残る。A1 の値も実の指標の 1 ビットも注入なしには決まらなかった（照合した範囲で。H1′ にあたる文を判定したのは、自分が書いた直し案を支持した役 6 だけで、役 1・2・5 の答えは構築側が H1′ に割り付けた。統合照合 LIX で直した。旧文「この文 H1′ を判定したのは役 1・2・5・6」）が、R1 の設定は算術の入力を持たず、値を決める構成はどれも注入と判定したので、この文は設定から予期されるもの（統合照合 LVII の役割 D）。役 1 は、両端を貼る操作は ℤ による商（または亜群）で位数 2 の商ではないとした（確信度：中）。併用の範囲は構築側の読みで、位相の値は R0 の境界ユニタリ U（A1）が運び、同変トポスの商は W との両立を降下データの存在として書く記述に使う（σ を W と置いた実現（役 6 の依頼文で構築側が与えた実現 (ii)）では、降下データの存在は R0 の両立の条件の言い換えそのもの。関門 TQ の役 6）。この項の第 3 文（W による商は採らない（D が商に降りない）、著者の記録）は残す。この選択との関係（D はねじらない自己準同型としては降りず、符号の指標でねじった束の切断としては降りる）は著者に返した。最初の括弧の「その同型類は複素の指標の位相を忘れる」（構築側の文）は、著者の選択「限定を足して直す（推薦）」（選択肢の文面は構築側）により、位相的な束の同型類に限る（ゲージで自明にする水準の文と読むのは構築側の読み）。平坦な（接続つきの）同変束の同型類は位相を覚える（関門 TQ：役 1（cos α_χ。χ の値の作用をねじった同変構造として残すと α_χ をすべて覚えるとし、どの圏で同型を取るかによるとした）・6 は高、役 4 は中（±α_χ まで）。役 3 は平坦束（局所系）一般について e^{iα_χ} を覚えるとした（高。同変かどうかは書いていない）。役 3・6 は α_χ を保つとし、役 1・4 は ±α_χ までとした食い違いは、添字を保つかによる（構築側の読み）。役 5 は同変でない平坦束一般について記憶による。統合照合 LIX の役割 A の低 3・B の低 2 で役 3 を分けた。旧文の「±α_χ」は構築側が揃えた書き方。ただし平坦な類が位相を覚えることは、R0 の境界条件を平坦な接続のホロノミーとして読み替えた時点で決まり、R1 が R0 に足す内容ではない（統合照合 LIX の役割 D の低 2、LX の役割 D の低 1））。この後注の旧文（「20:4x」と書き、根拠を関門 TQ とし、確信度を一律に高としていた）はコミット 50dfa4a の CLAUDE.md、統合照合 LVIII の直しの前の文はコミット 2930058 の CLAUDE.md、LIX の直しの前の文はコミット dad33ca の CLAUDE.md、LX の直しの前の文はコミット cafa266 の CLAUDE.md、LXI の直しの前の文はコミット ff10bef の CLAUDE.md、LXII の直しの前の文はコミット 72df771 の CLAUDE.md、LXIII の直しの前の文はコミット dca9cb6 の CLAUDE.md、LXIV の直しの前の文はコミット b6af5d3 の CLAUDE.md、LXV の直しの前の文はコミット e97b2dc の CLAUDE.md、LXVI の直しの前の文はコミット af24bf3 の CLAUDE.md、LXVII の直しの前の文はコミット 2a32e4e の CLAUDE.md、LXVIII の直しの前の文はコミット e95ccb6 の CLAUDE.md。台帳 L100・L102〜L113。）（後注 2026-12-12 10:1x（統合照合 LIX の役割 C の低 1 で旧文「10:2x」を直した）：著者の選択（10:19）2 件（選択肢の文面と説明は構築側）。(1) 事前登録の判定規則を文字どおり当てると H は崩れていたこと（統合照合 LVIII の役割 D の中 1）を構築側が問うと、著者は「選択は維持、経緯を記録（推薦）」を選んだ（説明：「「採る（併用）」はそのままにし、H が規則上崩れていたことと、添字を保つ読みを後から採ったことを記録に残す」）。(2) 上の後注で著者に返した問い（§1 の著者の記録「W による商は A1 とは両立するが採らない（D が商に降りない）」と「採る（R0 と併用）」の関係）に、著者は「記述として併用、記録は残す（推薦）」を選んだ（説明：「R1 は W との両立条件を降下データとして書くためだけに使う。D はねじらない形では商に降りないままとし、§1 の記録は変えない」）。この項の第 3 文はこれで変わらない。台帳 L103。）（後注 2026-12-12 10:2x（コミット 795a85b、10:28:20。統合照合 LX の役割 C の低 1 で旧文「10:3x」を直した）、統合照合 LIX の役割 A の中 2・B の中 1・D の中 1：(1) の問いの前提「H は規則上崩れていた」は、役 2 自身の判定（「実質的な反例ではない」）と、崩れが R1 の側にだけ添字を残した比較から出ること（LIX の役割 D）を落とした強い書き方だった。構築側はこのことを著者に返した。著者の選択の記録は変えない。台帳 L104。）（後注 2026-12-12 10:3x（選択は 10:28:20 と 10:39:17 のコミットの間）：返した問い（構築側の要約：訂正を受けて (1) の選択をどう扱うか）に、著者は「維持し、訂正も記録（推薦）」を選んだ（選択肢の文面と説明は構築側：「選択はそのまま。前提が強かったことと訂正の内容を、記録に後注として足す（すでに足してある）」）。台帳 L104。）
+   - **重なりの定義の配置（2026-11-28 20:59、著者の決定）**：「「重なり」を無限素点に置かれた独立の対象としてではなく、大域のねじれから素点の寄与を差し引いた残りとして定義する」。A1 の因数分解 𝔀(χ) = ε_∞(χ)·∏_p ε_p(χ_p) で、素点側の ε_p は局所フーリエ変換から計算できる量なので、「無限素点の重なりとは、大域の回転 𝔀(χ) のうち、どの素点の貼り合わせにも帰属しない部分、すなわち ε_∞ の側に残る位相データである」と置く（著者の文面）。著者の注意：これは定義の配置であって A1 の導出ではない。この書き方を定理 2.6 や A1 の独立の証拠として引用しない。（構築側の後注（2026-12-06、統合照合 XXXVIII の極低 17 で「構築側の後注：」を足した。旧文はコミット 99f0aea の CLAUDE.md）：この項の著者の文面の正の記録は、ここ CLAUDE.md §1 の引用とする（2026-12-06 07:53、著者の決定「CLAUDE.md を正」）。ノート `notes/pag2_overlap_residual.md` §1 の要点の記録とは読点・「すべて」・鉤括弧の範囲が違う。草稿 1 の 2.1「因数分解と残り」の引用を rev 228〜229 でこちらに揃えた。）構築側の補足（数値、`records/overlap_residual/`）：規約 T と ω_q(q) = χ(q) のもとで、残り 𝔀(χ)/∏_p ε_p は法 120 までの原始指標 2,657 個すべてで (−i)^a に等しい（差 5.6e-14 以下。Tate の無限素点の局所定数の値と同じ。A1（境界の位相を 𝔀 と置く）のもとで、重なり（境界の位相の残り）は偶奇 a だけで決まる。2026-11-29、統合照合 XX の低 4 で括弧を直した。旧文「Tate の局所定数の値と同じで、A1 が成り立てば残りは偶奇 a だけで決まる」はコミット 3005e94 の CLAUDE.md。後注 2026-12-02：旧文の引用に前半を足した、統合照合 XXI の極低 3）。ただしこの一致は**構成から自明な形の一致**：素点の積 ∏_p ε_p（形 (II)）は τ の CRT 分解（PAG260 `gaussSum_prodChar`）により τ(χ)/√N に恒等的に等しく（listChar の形（互いに素な法の指標の積）の指標については、掛け算の形の Lean の定理 `PAG.Part261.rootNum_listChar_formII`（Part 257）：𝔀 = `parFac`·形 (II) の積、から直ちに出る。任意の原始指標の listChar（原始的な成分）への分解、割り算の形にするための τ(χ_i) ≠ 0（原始性から）、parFac = (−i)^a、形 (II) の因子と局所定数の同定は、この定理の外（分解の補題の有無は鎖全体で検索していない。2026-12-02、統合照合 XXIII の極低 2 で草稿と揃えた）。2026-12-02 の内部照合で足し、統合照合 XXI の低 2 で範囲を断った。後注 2026-12-02 19:5x：この括弧の旧文（「掛け算の形では Lean の定理…。2026-12-02 の内部照合で足した」）はコミット cf96e90 の CLAUDE.md にある。統合照合 XXII の極低 1・7 で τ(χ_i) ≠ 0 と旧文の所在を足した）、𝔀 = τ/(i^a√N) の定義から残りは恒等的に (−i)^a。数値はその確認で、差は丸めの誤差（2026-11-29、統合照合 XIX の中 2）。端点（2026-11-28 21:27、著者の決定「書き直してください」により構築側の案（ノート §3）を採った。(2) の「U_N = I、水準の全指標で 𝔀 = 1」と「N ∣ 24 がその場合」は著者の文面。下の (2) の本文の書き方は構築側。後注 2026-11-29：この括弧の旧文「2026-11-28 21:27、著者の決定で書き直した」はコミット c3552b2 の CLAUDE.md にある。統合照合 XIX の低 6 で分けた）：(1) ∏_p ε_p(1/2) = 1（値の条件。このとき ε_∞ = 𝔀）。(2) 大域のねじれが自明になる場合：U_N = I、つまり水準 N のすべての指標で 𝔀 = 1。N ∣ 24 がこの場合。**裁定 (a) の零点はこの大域の目盛りに置き、残りの目盛りには置かない（2026-11-28 21:27、著者の決定）**。(2) でも残りは (−i)^a（構築側の計算）。構築側の補足（2026-11-29、統合照合 XIX の中 1）：(2) の「水準 N の指標の 𝔀」は PAG258 の phaseA1(χ) = 𝔀(χ*)（χ* は誘導元の原始指標。U_N = Σ_χ phaseA1(χ)·P_χ）の読み。原始的でない指標で τ(χ)/(i^a√N) を文字どおり取ると 1 ではない（例：法 3 の自明な指標で −1/√3）。N ∣ 24 ⇒ U_N = I は原始指標 7 個の数値と、実の原始指標で 𝔀 = 1 になる古典的な事実（ガウス和の符号）から。U_N = I ⇒ N ∣ 24 は 1 ≤ N ≤ 120 の数値（`residual_check.log` の (e)）。ノート `notes/pag2_overlap_residual.md`。後注 2026-12-03：両方の向きに初等的な証明がある。⇐ は (ℤ/N)^× の指数が 2 以下 ⇔ N ∣ 24 とガウスの符号で、上の根拠と同じ古典の証明。⇒ は 5 以上の素数・9・16 の導手に 𝔀 ≠ 1 の原始指標があることで、構築側と盲検の照合者が別の証明で示した（照合者の文脈に CLAUDE.md が入っていた。確信度：高。統合照合 XXVIII の照合者も証明を追って誤りを見つけなかった）。Lean は未コンパイルの草稿 `drafts/PAG269.lean`（台帳 L57）。（後注 2026-12-05 22:0x：著者の手元でコンパイルが通った。エラー・警告・sorry は 0、`#print axioms` は標準の 3 つだけ。ルートの `PAG269.lean` に移した。形式文の照合は未了で、台帳 L57 は開いたまま。後注 2026-12-05 22:2x：形式文の照合（逆翻訳 3 回目）で、33 件の逆翻訳を構築側が意図と照らして食い違いがなく、照合者の指摘を構築側が格付けして形式文に直すべき点がなかったので、L57 を閉じた。短期層なので件数 3,695 件の外（構築側の判断）。2026-12-06、統合照合 XXXVI の中 7 で照らしと格付けの主体を明記した。旧文「33 件すべて意図どおりに読め、指摘は低・極低だけだったので L57 を閉じた。短期層なので件数 3,695 件の外。」はコミット a7da588 の CLAUDE.md。）関数体 F_q(t) では、大域の根数で同じ U を作ると ⇒ が成り立たない（q = 5、m = t など。関数等式が空になる原始指標があるため。［観察］、確信度：中〜高。根数の規約（∞ の局所因子・χ(−1) の置き場）による違いは未確認）。ノート `notes/pag2_UN_identity_24.md`。上の「数値」の文は 2026-11-29 の記録として残す（この後注は統合照合 XXVIII の低 1・3 で直した。旧文はコミット 2deac2a の CLAUDE.md）。
+   - 玩具（`notes/pag2_toy_origin_buildup.md`）の「ねじれて繋がる」は、複素指標の組の回転（A1 の位相 𝔀(χ) による、χ と χ̄ の組を実化した面の回転）と読む。メビウス型の −1 ではない（2026-11-27 08:21、著者の選択）。
+   - 玩具で素点どうしの結びつき（交差項）は、加法の側（大域の ψ(·/N)。ℚ の上で自明）に置く（2026-11-27 17:37、著者の選択。著者の回答は「加法側で」で、選択肢の文面（構築側）は「ψ(·/N) で加法の側に置く」。ノート §16。後注 2026-11-28：この行の旧文（一文全体に「著者の選択」、語は「局所の貼り合わせ」と「PAG260 と同じ割り振り」）は引き継ぎメモの 17:37 の行とコミット 83441a9 の CLAUDE.md にある。09:4x に構築側が選択と補足に分け、「局所の貼り合わせ」を「局所定数」に、「同じ割り振り」を「τ の割り振りは…から直ちに出る」に替え、同定の地位を足した。20:4x、統合照合 XVIII の中で ψ(·/N) を選択の側に戻した）。構築側の補足：素数 p_i の点の局所定数は χ_i(N/N_i)·τ(χ_i)/√N_i（PAG261 の形 (I)。τ の割り振りは PAG260 `gaussSum_prodChar`・`stdAddChar_crtMap` から直ちに出る。局所定数との同定は Lean の外。ノート §15・§17）。
+diff --git a/handoff/PAG2_handoff_part259.md b/handoff/PAG2_handoff_part259.md
+index fca520b..6885977 100644
+--- a/handoff/PAG2_handoff_part259.md
++++ b/handoff/PAG2_handoff_part259.md
+@@ -1920,4 +1920,5 @@
+   - 後注（2026-12-16、統合照合 LXV の役割 B の低 1）：上の LXIV の行の「著者の「もう一度試す」（12-16 17:22）」の 17:22 は、著者の自由入力のメッセージの送信時刻（チャットの表示）で、選択肢への回答ではない。照合者の起動は 17:22:43。原文と照らしたのは構築側で、チャットの記録による。鉤括弧の文面「もう一度試す」は原文と同じ（構築側がチャットの記録で照らした。統合照合 LXVI の役割 B の低 1 の求めで足し、LXVII の役割 B の低 1 で帰属を直した）。
+   - 後注（2026-12-16、統合照合 LXVI の役割 D の極低 3）：上の LXIV の行の「符号をそろえて −W で固定しても崩れない」は、LXIV の役割 A の小さい模型 1 組（実の χ 2 つと複素の軌道 1 つ）の数え上げの結果の要約。本文は L110 で「模型では崩れなかった」と、全体の符号の取り替えによる論証（論証のみ。範囲は L111 で模型の (n+, n−) の入れ替えに限った。統合照合 LXVII の役割 A の極低 2・D の極低 1）に分けた。
+ - **統合照合 LXVI（2026-12-16 17:52〜17:57、役割 A・B・C・D、台帳 L109・L110）**：全役割の指摘の和は高 0、中 0・低 2・極低 11。L109 はもう 1 回の照合として閉じた（2026-12-02・2026-12-11 07:0x の読み）。L110 は最初の照合で、直しが主張を強めたという指摘はなかったが、前からあった落とし（閉じた L106 の見出しの読み、引き継ぎメモの LXIV の行の「崩れない」）が見つかったので、2026-12-11 06:0x の読みで開いたまま（当てはめは構築側。統合照合 LXVII の B の極低 2。直しは L111、次は LXVII）。r の補いは一様な − でも式の向きを逆にすれば、LXVI の D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えた（統合照合 LXVII の A の極低 1）ので「すべて +」を外し、対称性の論証の範囲を「模型の (n+, n−) の入れ替え」に限った。第 2 版 rev 169〜170、写しは v32。
+-- **統合照合 LXVII（2026-12-16 17:59〜18:02、役割 A・B・C・D、台帳 L110・L111）**：全役割の指摘の和は高 0、中 0・低 4・極低 8。L110 はもう 1 回の照合として閉じた（2026-12-02・2026-12-11 07:0x の読み）。L111 は最初の照合で、直しが主張を強めたという指摘はなかったが、D の低 1（全体の符号の取り替えによる帰着は、模型の R1 が符号を含まない作りであることに依り、一般の R1 で立つかは ε の読みに依る）は L110 で入った文の依存で、L111 にとっては前からあった落としと読み、2026-12-11 06:0x の読みで開いたまま（当てはめは構築側。直しは L112、次は LXVIII）。ほかに −W の r の補いの模型を「(c, r) が 11 組の組合せの模型」と特定、台帳の時刻 18:0x→17:5x（C の低 1）、帰属の書き分け（B の低 1・低 2）。第 2 版 rev 171〜172、写しは v33。
++- **統合照合 LXVII（2026-12-16 17:59〜18:02、役割 A・B・C・D、台帳 L110・L111）**：全役割の指摘の和は高 0、中 0・低 4・極低 8。L110 はもう 1 回の照合として閉じた（2026-12-02・2026-12-11 07:0x の読み）。L111 は最初の照合で、直しが主張を強めたという指摘はなかったが、D の低 1（全体の符号の取り替えによる帰着は、模型の R1 が符号を含まない作りであることに依り、一般の R1 で立つかは ε の読みに依る。照合者 1 人の推論で、計算はしていない。統合照合 LXVIII の A の低 1）は L110 で入った文の依存で、L111 にとっては前からあった落としと読み（D 自身は前からあった落としは見つからなかったとした。分類は構築側。統合照合 LXVIII の B の低 3）、2026-12-11 06:0x の読みで開いたまま（当てはめは構築側。直しは L112、次は LXVIII）。ほかに −W の r の補いの模型を「(c, r) が 11 組の組合せの模型」と特定（A の極低 1、C の役割の外 2。統合照合 LXVIII の B の極低 4 で帰属を足した）、台帳の時刻 18:0x→17:5x（C の低 1）、帰属の書き分け（B の低 1・低 2）。第 2 版 rev 171〜172、写しは v33。
++- **統合照合 LXVIII（2026-12-16 18:06 起動、役割 A・B・C・D、台帳 L111・L112）**：4 役割とも依頼文を読んだ直後に API の利用上限で中断し、2026-12-17 07:26 に同じ照合者に続きを依頼して 07:29 までに完了した（新しい照合者は起こしていない）。全役割の指摘の和は高 0、中 0、低 9、極低 10。L111 はもう 1 回の照合として閉じた（2026-12-02 の読み。前からあった落としは 4 役割とも見つからなかった。当てはめは構築側）。L112 は最初の照合で、足した D の低 1 の文に推論の地位がないこと（A の低 1・B の低 2・D の極低 1）を、照合者は強めではないとしたが、2026-12-09 の読みで根拠の落としに数えて開いたまま（当てはめは構築側。直しは L113、次は LXIX）。ほかに台帳の時刻 18:1x→18:0x（C の低 1）、L112 の出所の番号（B の低 1・C の低 2）、ノートの「下の」の指す先（C の低 3・D の低 1）、ノートの「人工物」の −W の α = 0（A の低 2）。第 2 版 rev 173〜177、写しは v34。
+diff --git a/notes/pag2_gate_TQ_20261211.md b/notes/pag2_gate_TQ_20261211.md
+index ee972ae..8476c72 100644
+--- a/notes/pag2_gate_TQ_20261211.md
++++ b/notes/pag2_gate_TQ_20261211.md
+@@ -1,6 +1,6 @@
+ # アーデル射影幾何 — 関門 TQ：同変トポスの商の読みの 6 役の仮説検証（2026-12-11、構築側）
+ 
+-著者の指示（2026-12-11 20:09）「複数(6体？)での仮説検証」と選択（20:1x：仮説は「同変トポスの商の読み」、使い方は「角度を分けて 6 体」。選択肢の文面は構築側）による。記録は `records/gate_TQ/`（事前登録、設定、依頼文 6 つ、出力 6 つの全文、所要は `outputs/meta.txt`。出力の中の date の値は、役 1・6 が実時間を反映していない可能性を申告し、役 2・5 も間隔の限定を書いている）。このノートは統合照合 LVII〜LXVII で照らした（台帳 L100・L102〜L111）。LXVII の後の直しは台帳 L112（照合待ち）。所要の所在は `outputs/meta.txt` で、そのツール回数は役 1〜3 で照合者の申告より 1 回ずつ少ない（数え方の違い。統合照合 LIX の役割 C の極低 3）。
++著者の指示（2026-12-11 20:09）「複数(6体？)での仮説検証」と選択（20:1x：仮説は「同変トポスの商の読み」、使い方は「角度を分けて 6 体」。選択肢の文面は構築側）による。記録は `records/gate_TQ/`（事前登録、設定、依頼文 6 つ、出力 6 つの全文、所要は `outputs/meta.txt`。出力の中の date の値は、役 1・6 が実時間を反映していない可能性を申告し、役 2・5 も間隔の限定を書いている）。このノートは統合照合 LVII〜LXVIII で照らした（台帳 L100・L102〜L112）。LXVIII の後の直しは台帳 L113（照合待ち）。所要の所在は `outputs/meta.txt` で、そのツール回数は役 1〜3 で照合者の申告より 1 回ずつ少ない（数え方の違い。統合照合 LIX の役割 C の極低 3）。
+ 
+ **独立性の断り**：6 役とも、システムが文脈に CLAUDE.md（関門 F2 の結論を含む）を入れていたと申告した。完全な盲検ではない。役 1 の依頼文には、前の関門の留保に当たる構築側の読み（α を χ ↦ χ̄ と組む読み、候補の構造の列挙、D が降りる形の前提）を入れなかった。役 2〜6 には構築側の文面の仮説 H を渡した。
+ 
+@@ -23,7 +23,7 @@ R0（重なりを境界ユニタリ U で運ぶ）に R1（位数 2 の作用に
+ ## 3. 構築側のまとめ（事前登録の判定のしかたに従う）
+ 
+ - **H の否定のうち (a)(b)（A1 の値・ε_∞・実の χ の 1 ビットを注入なしに運ぶ構成）は、照合した範囲では見つからなかった（(c) は次の項目）。** 役 1（Q2、高）・役 2（C1〜C6、高）・役 5（読めた範囲、中）はそれぞれの実現で、役 6 は自分の 4 実現の除去テスト（中〜高）で、残らないとした。「見つからなかった」は「ない」ではない。試していない実現（無限二面体群など、役 6）が残る。ただし統合照合 LVII の役割 D によれば、R1 の設定は算術の入力を持たず、値を決める構成はどれも注入と判定したので、H1′ は設定と判定のしかたから予期される文で、6 役が否定を見つけなかったことは H1′ の証拠としては弱い。
+-- **事前登録の判定規則との関係（統合照合 LVIII の役割 D の中 1 で足した）**：事前登録は H の否定に (c)「R0 にない幾何のデータ（R0 のユニタリ同値類で決まらない不変量）を運ぶもの」を含め、「どれか 1 役が H の否定（(a)〜(c)）を、注入でないと示せる形で出したら、H は崩れたとして著者に返す」としていた。上の 1 項目の括弧はこの (c) を落としていた。規則を文字どおり当てると、役 2 の C3（添字を忘れたユニタリ同値では H2 は文字どおりには崩れる）で H は崩れていた（統合照合 LVII・LVIII の役割 D の読み。注入によらず否定 (c) に当たるとしたのも役割 D）。ただし役 2 自身は C3 を「実質的な反例ではない」とし、H の否定としては出していない。統合照合 LIX の役割 D は、この崩れは R1 の側にだけ軌道の添字を残し、添字を忘れた R0 の同値と比べたことから出るもので、両側とも添字を外すと崩れない（役 4 の §7「ラベルを保たない同値類では…平坦な R1 の量も同じく ±α まで」（模型の範囲、中）と合う。役割 D の 1 例の計算 /tmp/indep_ledger_LIX_D/c3.py）とした。統合照合 LX の役割 D は、核の上の W の符号を使う論証で一般に成り立つとした（照合者 1 人の論証で確信度の付記なし。この論証も「両側とも添字を外すと崩れない」も、成り立つのは実の χ の核の上の W の符号をすべての実の χ でそろえて固定した場合（setting では符号のない W で +1。統合照合 LXII の役割 D の読み。LIX の役割 D の計算の規約は確かめていない。LXIII の役割 B の低 1。−W でそろえて固定した場合も、実の χ 2 つと複素の軌道 1 つの小さい模型の数え上げでは崩れなかった（LXIV の役割 A の低 1。模型は複素の軌道の核で W の固有値が ±1 という前提）。全体の符号の取り替えで W の場合に帰着する（LXV の役割 D の極低 1、模型の (n+, n−) の入れ替えによる論証のみ。LXVI の役割 D の極低 1。模型の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る。LXVII の役割 D の低 1）。LX の役割 D の論証を −W で追ったものではない。LXV の役割 A の低 1・D の中 1）で、実の χ ごとに符号を混ぜると（ε を自由にした場合を含む）α = 0 でも崩れうる（統合照合 LXII の役割 D の低 1。打ち切った模型の数値）。α = π の軌道（核がない場合）はこの論証の外で、LXI の役割 A は穴の可能性を挙げ（推論、中）、LXI の役割 D は実の χ の個数 r で補えるとした（論証のみ。r は χ ↦ χ̄ の固定点の数で添字の側の情報、有限の水準で切った数え上げ。統合照合 LXII の役割 D の低 2。この補いも α = 0 の数え上げを通して核の上の W の符号をそろえた固定に依り（LXV の役割 D の中 1。式はすべて + の場合の形で、一様な − では向きが逆になり、そのときも補えることは、LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えたことによる。LXVI の役割 D の極低 2、LXVII の役割 A の極低 1）、r を使うので α = π では添字を完全には外していない（LXII の役割 D の低 2、LXIII の役割 A の低 1・D の低 1）））。「と同じ」は統合照合 LXII の役割 C の低 4 で「と合う」に直した。この読みでは（W の符号を固定した場合（統合照合 LXIII の役割 A の低 2）で、すべての実の χ でそろえた場合（LXV の役割 D の中 1）。α = π では r（添字の側の情報）を使う場合に限る（LXIV の役割 A の低 2）。−W でそろえた場合の α = π の補いは、LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えた（LXVI の役割 D の極低 2。LXVI の役割 A の低 1 の指摘を受けて足した。LXVII の役割 A の極低 1・B の極低 1）。出所の並びは LXVI の役割 C の極低 4 で直した）崩れは添字のそろえ方の人工物で、「注入でないと示せる形」を満たすかは開いている。構築側はこれを著者に崩れとして返さず、χ の添字を保つ同値の読みを崩れの後に採って H2 を恒真にした（同値性の循環の型に当たり、規約の選択とも言える（統合照合 LVIII の役割 D）。役 1 の Q2 の補足のとおり χ の名札は R0 の側でも外からの入力）。この読みのもとでは、α についての部分は構成によらず決まり、経験的に開いているのは α の外のデータ（固定点の符号 ε、試していない実現）の部分だけ（統合照合 LVIII の役割 D）。H2 は、どちらの同値の読みでも経験的な判定の対象になっていない（統合照合 LIX の役割 D）。(c) を落とした書き方は、構築側がコミット 50c29eb（L100 の最初の版、20:17:50）のこのノートで確かめたところ、その版（「R1 が R0 を超える内容（A1 の値、ε_∞、実の χ の 1 ビット）を、注入なしに運ぶ」構成）からあり、L102 でも直していなかった（台帳 L103）。
++- **事前登録の判定規則との関係（統合照合 LVIII の役割 D の中 1 で足した）**：事前登録は H の否定に (c)「R0 にない幾何のデータ（R0 のユニタリ同値類で決まらない不変量）を運ぶもの」を含め、「どれか 1 役が H の否定（(a)〜(c)）を、注入でないと示せる形で出したら、H は崩れたとして著者に返す」としていた。上の 1 項目の括弧はこの (c) を落としていた。規則を文字どおり当てると、役 2 の C3（添字を忘れたユニタリ同値では H2 は文字どおりには崩れる）で H は崩れていた（統合照合 LVII・LVIII の役割 D の読み。注入によらず否定 (c) に当たるとしたのも役割 D）。ただし役 2 自身は C3 を「実質的な反例ではない」とし、H の否定としては出していない。統合照合 LIX の役割 D は、この崩れは R1 の側にだけ軌道の添字を残し、添字を忘れた R0 の同値と比べたことから出るもので、両側とも添字を外すと崩れない（役 4 の §7「ラベルを保たない同値類では…平坦な R1 の量も同じく ±α まで」（模型の範囲、中）と合う。役割 D の 1 例の計算 /tmp/indep_ledger_LIX_D/c3.py）とした。統合照合 LX の役割 D は、核の上の W の符号を使う論証で一般に成り立つとした（照合者 1 人の論証で確信度の付記なし。この論証も「両側とも添字を外すと崩れない」も、成り立つのは実の χ の核の上の W の符号をすべての実の χ でそろえて固定した場合（setting では符号のない W で +1。統合照合 LXII の役割 D の読み。LIX の役割 D の計算の規約は確かめていない。LXIII の役割 B の低 1。−W でそろえて固定した場合も、実の χ 2 つと複素の軌道 1 つの小さい模型の数え上げでは崩れなかった（LXIV の役割 A の低 1。模型は複素の軌道の核で W の固有値が ±1 という前提）。全体の符号の取り替えで W の場合に帰着する（LXV の役割 D の極低 1、模型の (n+, n−) の入れ替えによる論証のみ。LXVI の役割 D の極低 1。模型（LXVI・LXVII の役割 D の組合せの模型）の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み（§4 の、ε を注入と見る読みの条件。§3 の H2 の項目の役 1 と役 6 の ε の食い違い。LXVIII の役割 C の低 3・D の低 1）に依る。LXVII の役割 D の低 1。照合者 1 人の推論で、一般の R1 では計算していない。LXVI の役割 D は、R1 も σ に関手的なら一般にも立つ見込みとした（推論）。LXVIII の役割 A の低 1・B の低 2・D の極低 1・極低 2）。LX の役割 D の論証を −W で追ったものではない。LXV の役割 A の低 1・D の中 1）で、実の χ ごとに符号を混ぜると（ε を自由にした場合を含む）α = 0 でも崩れうる（統合照合 LXII の役割 D の低 1。打ち切った模型の数値）。α = π の軌道（核がない場合）はこの論証の外で、LXI の役割 A は穴の可能性を挙げ（推論、中）、LXI の役割 D は実の χ の個数 r で補えるとした（論証のみ。r は χ ↦ χ̄ の固定点の数で添字の側の情報、有限の水準で切った数え上げ。統合照合 LXII の役割 D の低 2。この補いも α = 0 の数え上げを通して核の上の W の符号をそろえた固定に依り（LXV の役割 D の中 1。式はすべて + の場合の形で、一様な − では向きが逆になり、そのときも LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えた。LXVI の役割 D の極低 2、LXVII の役割 A の極低 1、LXVIII の役割 A の極低 1）、r を使うので α = π では添字を完全には外していない（LXII の役割 D の低 2、LXIII の役割 A の低 1・D の低 1）））。「と同じ」は統合照合 LXII の役割 C の低 4 で「と合う」に直した。この読みでは（W の符号を固定した場合（統合照合 LXIII の役割 A の低 2）で、すべての実の χ でそろえた場合（LXV の役割 D の中 1）。α = π では r（添字の側の情報）を使う場合に限る（LXIV の役割 A の低 2）。−W でそろえた場合の α = π の補いは、LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えた（LXVI の役割 D の極低 2。LXVI の役割 A の低 1 の指摘を受けて足した。LXVII の役割 A の極低 1・B の極低 1）。−W でそろえた場合の α = 0 は、模型の範囲と、一般の R1 では ε の読みに依る帰着による（推論。LXVII の役割 D の低 1、LXVIII の役割 A の低 2）。出所の並びは LXVI の役割 C の極低 4 で直した）崩れは添字のそろえ方の人工物で、「注入でないと示せる形」を満たすかは開いている。構築側はこれを著者に崩れとして返さず、χ の添字を保つ同値の読みを崩れの後に採って H2 を恒真にした（同値性の循環の型に当たり、規約の選択とも言える（統合照合 LVIII の役割 D）。役 1 の Q2 の補足のとおり χ の名札は R0 の側でも外からの入力）。この読みのもとでは、α についての部分は構成によらず決まり、経験的に開いているのは α の外のデータ（固定点の符号 ε、試していない実現）の部分だけ（統合照合 LVIII の役割 D）。H2 は、どちらの同値の読みでも経験的な判定の対象になっていない（統合照合 LIX の役割 D）。(c) を落とした書き方は、構築側がコミット 50c29eb（L100 の最初の版、20:17:50）のこのノートで確かめたところ、その版（「R1 が R0 を超える内容（A1 の値、ε_∞、実の χ の 1 ビット）を、注入なしに運ぶ」構成）からあり、L102 でも直していなかった（台帳 L103）。
+ - **H1 の文面は崩れた。** 崩したのは、R1 が R0 より強い制約（α ∈ {0, π}、±1）を課す実現で、A1 と両立しない。強すぎる実現は、内容を足すのでなく、A1 と両立しないことで退く（A1 をふるいに使っている）。H1′ は構築側の言い換え。
+ - **H2 は、χ の添字を保つ同値のもとで支持（役 2（条件つき）・4・5・6）。** このとき H2 は恒真（役 2。役 4 は模型の範囲で「ほぼ自明」、役 5 は「半分は自明」。添字の条件を明示したのは役 2・4。役 5・6 の支持をこの条件のもとに置いたのは構築側の枠づけ）。添字を保たない同値なら文面どおりは崩れる（役 2。これを R1 が足す内容と見ないのは構築側の判断。上の項目）。役 1 は明示の判定をせず、固定点の符号 ε を R0 の外の不変量に挙げた。役 6 は W を固定すればそれは R0 から決まるとした（食い違い）。
+ - **H3 の文面はそのままでは成り立たない（H を渡した役 2〜6 が限定が要るとした。役 1 は構築側の当てはめで、Q3 にどの圏で同型を取るかによると書いた。役 4・6 は限定つきの支持の語）。** 構築側の H3 は「同型類」に平坦な束と η を含めていたが、平坦な同変束の同型類は位相を覚え（役 1・6 は高、役 4 は中。役 3 は平坦束（局所系）一般について e^{iα_χ} を覚えるとし（高）、同変かどうかは書いていない。役 3・6 は α_χ を保つとし、役 1・4 は ±α_χ までとした食い違いは、添字を保つかによる（構築側の読み）。役 1 は cos α_χ で、χ の値の作用をねじった同変構造として残すと α_χ をすべて覚えるとし、どの圏で同型を取るかによるとした。役 4 は ±α_χ）、成分ごとの η も α を覚える（役 2・3・5・6、高。役 4 はラベルつきの ξ で、η の型の量は依頼文が与えた。役 1 は η に触れていない）。照らした量の範囲では、忘れるのは位相的・K 理論的な類、次数つきの指数、軌道で足した η・ξ。覚える量は、χ の添字を保てば R0 の (D_U, W)（スペクトルと核の上の W の符号）から決まる（役 4・6。役 4 は模型の範囲、中。添字を保つ同値のもとではこれは恒真（統合照合 LVIII の役割 D））。
+diff --git a/notes/pag2_tail_ledger.md b/notes/pag2_tail_ledger.md
+index d76b433..f32f7dd 100644
+--- a/notes/pag2_tail_ledger.md
++++ b/notes/pag2_tail_ledger.md
+@@ -4,44 +4,62 @@
+ 
+ ## 開いている項目
+ 
+-### L112：統合照合 LXVII の後の直し（2026-12-16 18:1x）
++### L113：統合照合 LXVIII の後の直し（2026-12-17 07:3x）
++
++- 範囲：統合照合 LXVIII（`records/ledger_LXVIII/outputs/integrated_LXVIII_{A,B,C,D}_output.md`。全文、構築側が通知の本文から写した）の指摘への直し。
++  - D の低 1 の文の地位（A の低 1、B の低 2、D の極低 1・極低 2）：CLAUDE.md 日英、第 2 版（rev 173〜177）、ノート §3 で、「LXVII の役割 D の低 1」の後に「照合者 1 人の推論で、一般の R1 では計算していない。LXVI の役割 D は、R1 も σ に関手的なら一般にも立つ見込みとした（推論）」を足した。「模型の R1」を「模型（LXVI・LXVII の役割 D の組合せの模型）の R1」にした（A の極低 2）。
++  - −W の r の補いを「そのときも LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えた」に（A の極低 1。C の極低 1・B の役割の外 2 の読点の違いもこれで消えた）。同じ 4 か所。
++  - ノート §3：「下の、ε を注入と見る読みの条件」を「§4 の、ε を注入と見る読みの条件。§3 の H2 の項目の役 1 と役 6 の ε の食い違い」に（C の低 3、D の低 1）。「人工物」の括弧に「−W でそろえた場合の α = 0 は、模型の範囲と、一般の R1 では ε の読みに依る帰着による（推論）」（A の低 2）。冒頭を LVII〜LXVIII、L100・L102〜L112、直しは L113 に。
++  - 台帳：時刻「18:1x」を「18:0x」に（C の低 1、A・B の役割の外。L112 の見出し、L111 の扱い、閉じた L110 の扱い。旧文はコミット 21a7ea4 の台帳）。L112 の出所「LXVI の B の役割の外 1」を「LXVII の B の役割の外 1」に（B の低 1、C の低 2）。L111 の扱いに D 自身の判定（B の低 3）。L110 を閉じた記録に「当てはめは構築側」（B の極低 2）。L112 の記録で代える欄（B の極低 1・3、C の極低 2）。L111 を閉じ、L112 に扱い。CLAUDE.md 日英の旧文の所在（e95ccb6）と台帳の範囲（L102〜L113）。
++  - 引き継ぎメモ：LXVII の行の「(c, r) が 11 組」の特定に帰属（A の極低 1、C の役割の外 2。B の極低 4）、D の低 1 に D 自身の判定と推論の地位（B の低 3、A の低 1）。LXVIII の行。
++  - 第 2 版は `records/draft2/draft2_v34_source.md`（rev 177）。
++- 記録で代える：
++  - D の極低 2 の後半（σ を −W に固定する読みでも ε は R0 から決まり、帰着は立つ見込み。D の推論）：「役 6 の h = −1 と −W の関係」の照らしていない問いと同じ論点として記録に残す。
++  - B の役割の外 3（引き継ぎメモ 80 行の「原文と照らしたのは構築側で、チャットの記録による」と「構築側がチャットの記録で照らした」の重なり）：重複だが食い違いはないので動かさない。
++  - C の役割の外 2（英語版の挿入の形は読める）、A・D の役割の外（第 2 版の r の補いの主語に「LXI の」がない）：記録として残す。
++- 扱い：照合は受けていない。L112 とあわせて次の統合照合（LXIX）にかける。
++
++### L112：統合照合 LXVII の後の直し（2026-12-16 18:0x。統合照合 LXVIII の役割 C の低 1 で旧文「18:1x」を直した。旧文はコミット 21a7ea4 の台帳）
+ 
+ - 範囲：統合照合 LXVII（`records/ledger_LXVII/outputs/integrated_LXVII_{A,B,C,D}_output.md`。全文、構築側が通知の本文から写した）の指摘への直し。
+   - 全体の符号の取り替えによる帰着の括弧に「模型の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る」（D の低 1）。CLAUDE.md 日英、第 2 版（rev 171〜172）、ノート TQ §3。
+   - −W のもとでの r の補いを「LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えたことによる」に（A の極低 1、C の役割の外 2：LXIV の A の模型と区別）。同じ 4 か所。ノート §3 の「人工物」の括弧も同じ形にし、出所に「LXVI の役割 A の低 1 の指摘を受けて足した」と書き分けた（B の極低 1）。
+   - ノート TQ の冒頭：LVII〜LXVII、台帳 L100・L102〜L111、直しは L112。
+   - 台帳：時刻「18:0x」を「17:5x」に（C の低 1。L111 の見出し、L110 の扱い、閉じた L109 の扱い。旧文はコミット 469ff0b の台帳）。閉じた L109 の扱いの当てはめの主語を分けた（B の低 2）。L111 の「もう一度試す」の帰属（B の低 1）。L110 を閉じ、L111 に扱い。CLAUDE.md 日英の旧文の所在（2a32e4e）と台帳の範囲（L102〜L112）。
+-  - 引き継ぎメモ：「もう一度試す」の後注の帰属（B の低 1）。LXIV の行の後注に「範囲は L111 で模型の (n+, n−) の入れ替えに限った」（A の極低 2、D の極低 1、LXVI の B の役割の外 1）。LXVI の行に「（当てはめは構築側）」（B の極低 2）と「模型では補えた」（A の極低 1）。LXVII の行。
++  - 引き継ぎメモ：「もう一度試す」の後注の帰属（B の低 1）。LXIV の行の後注に「範囲は L111 で模型の (n+, n−) の入れ替えに限った」（A の極低 2、D の極低 1、LXVII の B の役割の外 1。LXVIII の B の低 1・C の低 2 で旧文「LXVI の B の役割の外 1」を直した）。LXVI の行に「（当てはめは構築側）」（B の極低 2）と「模型では補えた」（A の極低 1）。LXVII の行。
+   - 第 2 版は `records/draft2/draft2_v33_source.md`（rev 172）。
+ - 記録で代える：
+-  - B の極低 3・C の極低 1（L111 の記録に LXVI の B の役割の外 3（英語版の "fixed uniformly over all real χ" の主語の語）が挙がっていなかった。また直し済みの出所に LXVI の B の役割の外 2 を挙げていなかった）：ここに記す。英語版は意味が保たれているので変えない。
++  - C の極低 1。前半は B の極低 3 も同じ（L111 の記録に LXVI の B の役割の外 3（英語版の "fixed uniformly over all real χ" の主語の語）が挙がっていなかった。また直し済みの出所に LXVI の B の役割の外 2 を挙げていなかった）：ここに記す。英語版は意味が保たれているので変えない。
+   - C の極低 2（「LXIV の行に後注」と書いたが、後注は LXV の行の下にある）：本文で対象を名指ししているので動かさない。
+   - D の範囲の注記（setting の A1 では実の χ の α は 0 で、α = π の実の χ の議論は U の選び方の比較についてのもの）：文面と矛盾しないので記録に残す。
+   - A・D の役割の外（第 2 版の r の補いの主語に「LXI の」がない、役 6 の「h = −1」と −W の関係（D の低 1 と同じ論点））：照らしていない問いと書き方の記録として残す。
++- 記録で代える（LXVIII の B の極低 1・3、C の極低 2 で足した）：LXVII の B の極低 1 の後半（L111 に「A の低 1 の直し案（+ の場合だけと断る）に代えて、D の模型の結果で答えた」）はここに記す。LXVII の A の役割の外 2（「setting では」と「設定では」）、LXVII の B の役割の外 2（L111 の「模型の範囲でこれで答えた」の根拠は LXVI の D の模型だけ）は書き方の記録として残す。「直し済みの出所に LXVI の B の役割の外 2 を挙げていなかった」は C の極低 1 だけの指摘（B の極低 3 は扱われているとした）。
+ - 扱い：照合は受けていない。L111 とあわせて次の統合照合（LXVIII）にかける。
+-
+-### L111：統合照合 LXVI の後の直し（2026-12-16 17:5x。統合照合 LXVII の役割 C の低 1 で旧文「18:0x」を直した。旧文はコミット 469ff0b の台帳）
+-
+-- 範囲：統合照合 LXVI（`records/ledger_LXVI/outputs/integrated_LXVI_{A,B,C,D}_output.md`。全文、構築側が通知の本文から写した）の指摘への直し。
+-  - r の補いの「そろえた固定（すべて +）に依り」を「そろえた固定に依り（…式はすべて + の場合の形で、一様な − では向きが逆になり、そのときも補えることは LXVI の役割 D の小さい模型の数え上げによる）」に（D の極低 2、A の低 1）。CLAUDE.md 日英、第 2 版（rev 169〜170）、ノート TQ §3。L110 で照らしていない問いとして残した「−W のもとでの r の補い」は、模型の範囲でこれで答えた。
+-  - 「全体の符号の取り替えで W の場合に帰着する」の括弧を「模型の (n+, n−) の入れ替えによる論証のみ」に（D の極低 1）。同じ 4 か所。
+-  - ノート §3 の「人工物」の括弧の出所を部分ごとに並べ直し、−W でそろえた場合の α = π の補いの出所（LXVI の D の模型）を足した（C の極低 4、A の低 1）。
+-  - ノート TQ の冒頭：LVII〜LXVI、台帳 L100・L102〜L110、直しは L111。
+-  - 台帳：閉じた L106 の見出しに 07:0x の読み（B の極低 3、C の極低 2）。L109 の扱いに「D の中 1 も同じ当てはめ」（B の極低 1）。L109 を閉じ、L110 に扱い。CLAUDE.md 日英の旧文の所在（af24bf3）と台帳の範囲（L102〜L111）。
+-  - 引き継ぎメモ：LXV の行の読みを「2026-12-02・2026-12-11 07:0x の読み」に（B の極低 2、C の極低 3）。LXIV の行に後注（D の極低 3：「崩れない」は模型 1 組の数え上げの結果の要約で、本文は L110 で「模型では崩れなかった」と対称性の論証に分けた）。「もう一度試す」の後注に照らした結果（鉤括弧の文面は原文と同じ。構築側がチャットの記録で照らし、LXVI の B の低 1 の求めで足した。LXVII の B の低 1 で帰属を直した）。LXVI の行。
+-  - 第 2 版は `records/draft2/draft2_v32_source.md`（rev 170）。
+-- 記録で代える：
+-  - A の極低 1（「この論証も…」の主語と「そろえて」の組み合わせが −W の論証を言うように読める）：括弧の「LX の役割 D の論証を −W で追ったものではない」で補えるので変えない。
+-  - C の極低 1・B の役割の外 1（L110 の範囲の引用の「setting では」は、第 2 版では「設定では」）：L109・L110 と同じ型の記録として残す。
+-  - C・A・D の役割の外（「固有値が ±1」は「2 つの成分を入れ替える」の縮め、「実の χ」が 2 回出る、英語版の "also"、CLAUDE.md の帰属の並び（「+1」と LXII の D の読み）、第 2 版の r の補いの主語に「LXI の」がない）：書き方の記録として残す。
+-  - D の G2 の所見（模型では、比べる配置どうしで同じ符号を使うことまでは要らず、配置ごとに一様なら崩れない）：文面は十分条件の側（狭い書き方）なので変えない。
+-  - 役 6 の「h = −1 のときはユニタリ同値」と一様な −W の関係：照らしていない問いとして残す。
+-- 扱い：照合は受けていない。L110 とあわせて次の統合照合（LXVII）にかける。
+-- 扱い（2026-12-16 18:1x）：統合照合 LXVII（役割 A・B・C・D、2026-12-16 17:59〜18:02、`records/ledger_LXVII/`）で照らした。全役割の指摘の和は高 0、中 0、低 4、極低 8。LXVII はこの項目の最初の照合。L111 の直しが主張を強めたという指摘はない（A・D）。D の低 1（全体の符号の取り替えによる帰着は、模型の R1 が符号を含まない作りであることに依る）は L110 で入った文の依存で、L111 にとっては前からあった落としと読み、2026-12-11 06:0x の読みにより、この項目ももう 1 回照合する（当てはめは構築側）。直しは L112。次の統合照合（LXVIII）でもう 1 回照らす。
++- 扱い（2026-12-17 07:3x）：統合照合 LXVIII（役割 A・B・C・D、2026-12-16 18:06 起動、利用上限で中断、2026-12-17 07:26〜07:29 に再開して完了、`records/ledger_LXVIII/`）で照らした。全役割の指摘の和は高 0、中 0、低 9、極低 10。LXVIII はこの項目の最初の照合。A の低 1・B の低 2・D の極低 1（足した D の低 1 の文に、照合者 1 人の推論で計算していないという根拠の種類がない）は、照合者はいずれも範囲を広げる強めではないとしたが、2026-12-09 の読み（範囲を広げない根拠だけの落としも数える）に照らして強める文に数え（当てはめは構築側。照合が増える側）、この項目は開いたまま。直しは L113。次の統合照合（LXIX）でもう 1 回照らす。
+ 
+ ## 閉じた項目
+ 
+-- L110（2026-12-16 に閉じた）：統合照合 LXVI が最初の照合、LXVII がもう 1 回（2026-12-02・2026-12-11 07:0x の読み）。直しは L111・L112。
++- L111（2026-12-17 に閉じた）：統合照合 LXVII が最初の照合、LXVIII がもう 1 回（2026-12-02 の読み。前からあった落としは 4 役割とも見つからなかった。当てはめは構築側）。直しは L112・L113。
++    ### L111：統合照合 LXVI の後の直し（2026-12-16 17:5x。統合照合 LXVII の役割 C の低 1 で旧文「18:0x」を直した。旧文はコミット 469ff0b の台帳）
++
++    - 範囲：統合照合 LXVI（`records/ledger_LXVI/outputs/integrated_LXVI_{A,B,C,D}_output.md`。全文、構築側が通知の本文から写した）の指摘への直し。
++      - r の補いの「そろえた固定（すべて +）に依り」を「そろえた固定に依り（…式はすべて + の場合の形で、一様な − では向きが逆になり、そのときも補えることは LXVI の役割 D の小さい模型の数え上げによる）」に（D の極低 2、A の低 1）。CLAUDE.md 日英、第 2 版（rev 169〜170）、ノート TQ §3。L110 で照らしていない問いとして残した「−W のもとでの r の補い」は、模型の範囲でこれで答えた。
++      - 「全体の符号の取り替えで W の場合に帰着する」の括弧を「模型の (n+, n−) の入れ替えによる論証のみ」に（D の極低 1）。同じ 4 か所。
++      - ノート §3 の「人工物」の括弧の出所を部分ごとに並べ直し、−W でそろえた場合の α = π の補いの出所（LXVI の D の模型）を足した（C の極低 4、A の低 1）。
++      - ノート TQ の冒頭：LVII〜LXVI、台帳 L100・L102〜L110、直しは L111。
++      - 台帳：閉じた L106 の見出しに 07:0x の読み（B の極低 3、C の極低 2）。L109 の扱いに「D の中 1 も同じ当てはめ」（B の極低 1）。L109 を閉じ、L110 に扱い。CLAUDE.md 日英の旧文の所在（af24bf3）と台帳の範囲（L102〜L111）。
++      - 引き継ぎメモ：LXV の行の読みを「2026-12-02・2026-12-11 07:0x の読み」に（B の極低 2、C の極低 3）。LXIV の行に後注（D の極低 3：「崩れない」は模型 1 組の数え上げの結果の要約で、本文は L110 で「模型では崩れなかった」と対称性の論証に分けた）。「もう一度試す」の後注に照らした結果（鉤括弧の文面は原文と同じ。構築側がチャットの記録で照らし、LXVI の B の低 1 の求めで足した。LXVII の B の低 1 で帰属を直した）。LXVI の行。
++      - 第 2 版は `records/draft2/draft2_v32_source.md`（rev 170）。
++    - 記録で代える：
++      - A の極低 1（「この論証も…」の主語と「そろえて」の組み合わせが −W の論証を言うように読める）：括弧の「LX の役割 D の論証を −W で追ったものではない」で補えるので変えない。
++      - C の極低 1・B の役割の外 1（L110 の範囲の引用の「setting では」は、第 2 版では「設定では」）：L109・L110 と同じ型の記録として残す。
++      - C・A・D の役割の外（「固有値が ±1」は「2 つの成分を入れ替える」の縮め、「実の χ」が 2 回出る、英語版の "also"、CLAUDE.md の帰属の並び（「+1」と LXII の D の読み）、第 2 版の r の補いの主語に「LXI の」がない）：書き方の記録として残す。
++      - D の G2 の所見（模型では、比べる配置どうしで同じ符号を使うことまでは要らず、配置ごとに一様なら崩れない）：文面は十分条件の側（狭い書き方）なので変えない。
++      - 役 6 の「h = −1 のときはユニタリ同値」と一様な −W の関係：照らしていない問いとして残す。
++    - 扱い：照合は受けていない。L110 とあわせて次の統合照合（LXVII）にかける。
++    - 扱い（2026-12-16 18:0x。LXVIII の C の低 1 で旧文「18:1x」を直した）：統合照合 LXVII（役割 A・B・C・D、2026-12-16 17:59〜18:02、`records/ledger_LXVII/`）で照らした。全役割の指摘の和は高 0、中 0、低 4、極低 8。LXVII はこの項目の最初の照合。L111 の直しが主張を強めたという指摘はない（A・D）。D の低 1（全体の符号の取り替えによる帰着は、模型の R1 が符号を含まない作りであることに依る）は L110 で入った文の依存で、L111 にとっては前からあった落としと読み（D 自身は前からあった落としは見つからなかったとした。分類は構築側。LXVIII の B の低 3）、2026-12-11 06:0x の読みにより、この項目ももう 1 回照合する（当てはめは構築側）。直しは L112。次の統合照合（LXVIII）でもう 1 回照らす。
++    - 扱い（2026-12-17 07:3x）：統合照合 LXVIII（役割 A・B・C・D、`records/ledger_LXVIII/`）で照らした。和は高 0、中 0、低 9、極低 10。LXVIII はこの項目のもう 1 回で、2026-12-02 の読みにより閉じた（当てはめは構築側）。直しは L113。
++- L110（2026-12-16 に閉じた）：統合照合 LXVI が最初の照合、LXVII がもう 1 回（2026-12-02・2026-12-11 07:0x の読み。当てはめは構築側）。直しは L111・L112。
+     ### L110：統合照合 LXV の後の直し（2026-12-16 17:3x）
+ 
+     - 範囲：統合照合 LXV（`records/ledger_LXV/outputs/integrated_LXV_{A,B,C,D}_output.md`。全文、構築側が通知の本文から写した）の指摘への直し。
+@@ -61,7 +79,7 @@
+       - A・D の役割の外の役 6 の「h = −1」と −W の関係、A の役割の外の −W のもとでの r の補い：照らしていない問いとして残す。
+     - 扱い：照合は受けていない。L109 とあわせて次の統合照合（LXVI）にかける。
+     - 扱い（2026-12-16 17:5x。LXVII の C の低 1 で旧文「18:0x」を直した）：統合照合 LXVI（役割 A・B・C・D、2026-12-16 17:52〜17:57、`records/ledger_LXVI/`）で照らした。全役割の指摘の和は高 0、中 0、低 2、極低 11。LXVI はこの項目の最初の照合。L110 の直しが主張を強める文を足したという指摘はない（A・D）。ただし前からあった落とし（閉じた L106 の見出しの読み、引き継ぎメモの LXIV の行の「崩れない」）が見つかったので、2026-12-11 06:0x の読みにより、この項目ももう 1 回照合する（当てはめは構築側）。直しは L111。次の統合照合（LXVII）でもう 1 回照らす。
+-    - 扱い（2026-12-16 18:1x）：統合照合 LXVII（役割 A・B・C・D、`records/ledger_LXVII/`）で照らした。和は高 0、中 0、低 4、極低 8。LXVII はこの項目のもう 1 回で、2026-12-02 と 2026-12-11 07:0x の読みにより閉じた。直しは L112。
++    - 扱い（2026-12-16 18:0x。LXVIII の C の低 1 で旧文「18:1x」を直した）：統合照合 LXVII（役割 A・B・C・D、`records/ledger_LXVII/`）で照らした。和は高 0、中 0、低 4、極低 8。LXVII はこの項目のもう 1 回で、2026-12-02 と 2026-12-11 07:0x の読みにより閉じた（当てはめは構築側。LXVIII の B の極低 2）。直しは L112。
+ - L109（2026-12-16 に閉じた）：統合照合 LXV が最初の照合、LXVI がもう 1 回（2026-12-02・2026-12-11 07:0x の読み）。直しは L110・L111。
+     ### L109：統合照合 LXIV の後の直し（2026-12-16 17:2x。統合照合 LXV の役割 C の低 1 で旧文「17:3x」を直した）
+ 
+```
+
+## §3 第 2 版の markdown の差分（draft2_v33 → draft2_v34。v33 は rev 172、v34 は rev 177 の写し。書き出しの逃がし記号は構築側が外した）
+
+```diff
+--- records/draft2/draft2_v33_source.md	2026-12-16 18:04:57.012226277 +0900
++++ records/draft2/draft2_v34_source.md	2026-12-17 07:32:41.499566762 +0900
+@@ -357,7 +357,7 @@
+ 
+ ### 開いている問い（2026-12-11）
+ 
+-- **同変トポスの商の読み**：重なりを Connes–Consani の同変トポスの商として読むかどうかは保留（2026-12-11 06:0x、著者の選択「保留にする」。選択肢の文面は構築側）。群の商を退けた根拠はこの商に届かない（関門 F2 の盲検、確信度：高）。符号の指標でねじった束の切断として D を置く読みは、関門 TD にかけた（2.1 の段落「先行との関係」）。関門 TD の盲検（2026-12-11。照合者は自分の文脈について申告していない。依頼文の前提は関門 F2 の答えから構築側が書いた。依頼文の Q3 が候補の構造（次数つきのディラック作用素、超対称量子力学の対、Real／Quaternionic 構造、軌道体の上のねじれたディラック作用素、KR 理論など）を挙げていたので、同定の一致はこれから独立ではない）は、この読みは W を次数とする次数つきの作用素（超対称量子力学の対と同じ形。同定の確信度：高）で、A1 の位相は作用素の定義域として入る（両端を貼って円にした場合は平坦接続のホロノミー）が決まらず（課される条件は α_{χ̄} = −α_χ だけ。高）、商の位相的な不変量（束の同型類・指数（導手で切った範囲で）・η 不変量）は位相を見ない（高）とした。盲検が挙げた入力（加法の側との可換性、スペクトルの指定）はどれもガウス和を含み、A1 の値を導こうとすると注入→回収になる（中〜高）。退ける理由（商は商を取る前のデータに情報を足さない）は A1 の値によらないと盲検は明言した（中）。ただし、位相的な不変量（盲検の限定の主語は束の同型類）が位相を忘れることが退ける理由になる動機は、±1 でない位相（A1、あるいは一般の複素の位相）を運びたいことから来る、と盲検は限定している。採る理由が A1 によるかは、盲検は明言していない。採るかどうかは保留のまま。その後、2026-12-11 20:1x〜20:2x に著者の選択「採る（R0 と併用）」で閉じた（選択肢の文面と説明は構築側：「W との両立を降下データとして幾何の形で書ける利点を取り、記述として併用する」。この利点が関門 TQ の役 1 の Q5 の「採る理由」に当たるとするのは構築側の対応づけで、「確信度：中」は役 1 が Q5 全体に付けたもの。時刻は統合照合 LVII・LVIII で直した。20:17:50 と 20:28:13 のコミットの間で、それより狭くは確かめていない）。選択の前に構築側は関門 TQ（6 役：盲検・反例・対照群・数値・文献・円環。6 役とも文脈に CLAUDE.md が入っていた。役 2〜6 には構築側の文面の仮説 H を渡した。6 役に渡した設定は位数 2 の作用素として W だけを定義していた（統合照合 LIX の役割 D）。役 1 の Q5 の (c) は、文脈の CLAUDE.md にあった読みと同じ実現から出ていた（役 1 の申告、統合照合 LVIII の役割 D））を行い、推薦案は「採らない（R0 のまま）」だった（採られなかった。著者が選択の根拠を述べた記録はない）。関門 TQ では、A1 と両立する実現の範囲で、χ の添字を保つ同値のもとで（このとき H2 は恒真（役 2）。事前登録の判定規則を文字どおり当てると、添字を保たない同値で H2 は崩れていた（役 2 の C3、事前登録の否定 (c)。注入によらず否定 (c) に当たるとしたのは統合照合 LVII・LVIII の役割 D の読み。役 2 自身は「実質的な反例ではない」とし、統合照合 LIX の役割 D は、この崩れは R1 の側にだけ軌道の添字を残した比較から出るもので、両側とも添字を外すと崩れないとした（1 例の計算。役 4 の §7（模型の範囲、中）と合う）。統合照合 LX の役割 D は、核の上の W の符号を使う論証で一般に成り立つとした（照合者 1 人の論証で確信度の付記なし。この論証も「崩れない」も、成り立つのは実の χ の核の上の W の符号をすべての実の χ でそろえて固定した場合（設定では符号のない W で +1。統合照合 LXII の役割 D の読み。LIX の役割 D の計算の規約は確かめていない。LXIII の役割 B の低 1。−W でそろえて固定した場合も、実の χ 2 つと複素の軌道 1 つの小さい模型の数え上げでは崩れなかった（LXIV の役割 A の低 1。模型は複素の軌道の核で W の固有値が ±1 という前提）。全体の符号の取り替えで W の場合に帰着する（LXV の役割 D の極低 1、模型の (n+, n−) の入れ替えによる論証のみ。LXVI の役割 D の極低 1。模型の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る。LXVII の役割 D の低 1）。LX の役割 D の論証を −W で追ったものではない。LXV の役割 A の低 1・D の中 1）で、実の χ ごとに符号を混ぜると（ε を自由にした場合を含む）α = 0 でも崩れうる（統合照合 LXII の役割 D の低 1、打ち切った模型の数値）。α = π の軌道（核がない場合）はこの論証の外で、LXI の役割 A は穴の可能性を挙げ（推論、中）、役割 D は実の χ の個数 r で補えるとした（論証のみ。r は χ ↦ χ̄ の固定点の数で添字の側の情報、有限の水準で切った数え上げ。この補いも α = 0 の数え上げを通して核の上の W の符号をそろえた固定に依り（LXV の役割 D の中 1。式はすべて + の場合の形で、一様な − では向きが逆になり、そのときも補えることは LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えたことによる。LXVI の役割 D の極低 2、LXVII の役割 A の極低 1）、r を使うので α = π では添字を完全には外していない。統合照合 LXII の役割 D の低 2、LXIII の役割 A の低 1・D の低 1）））。添字を保つ同値は崩れの後に採った読みで、この読みのもとで α についての部分は構成によらず決まる（統合照合 LVIII の役割 D））、R1 が R0 に内容を足す構成は見つからなかった。ただしこれは、固定点の符号 ε を注入と見る読み（役 2 の C2 の注入の判定は α の 1 ビットについてで、それを ε に及ぼすのは、統合照合 LX の役割 D の低 2 の文面を構築側が写した対応づけ）か W を固定する読み（役 6）を採った場合で、H を渡されなかった役 1 は ε を R1 が足すものに挙げた（統合照合 LX の役割 D の低 2）。照合した範囲で、見つからなかったことは、ないことの証明ではなく、試していない実現が残る。A1 の値も実の指標の 1 ビットも注入なしには決まらなかった（照合した範囲で。H1′ にあたる文を判定したのは、自分が書いた直し案を支持した役 6 だけで、役 1・2・5 の答えは構築側が H1′ に割り付けた）が、R1 の設定は算術の入力を持たず、値を決める構成はどれも注入と判定したので、この文は設定から予期されるもの（統合照合 LVII の役割 D）。役 1 は、両端を貼る操作は ℤ による商（または亜群）で位数 2 の商ではないとした（確信度：中）。併用の範囲は構築側の読みで、位相の値は R0 の境界ユニタリ U（A1）が運び、同変トポスの商は W との両立（α_{χ̄} = −α_χ）を降下データの存在として書く記述に使う（σ を W と置いた実現（役 6 の依頼文で構築側が与えた実現 (ii)）では、降下データの存在は両立の条件の言い換えそのもの。関門 TQ の役 6）。上の「商の位相的な不変量は位相を見ない」は位相的な類に限る文で、列挙の η は軌道で足した η に限る（構築側の読み）。平坦な同変束の類は位相を覚える（関門 TQ：役 1・6 は高、役 4 は中。役 1 は cos α_χ（χ の値の作用をねじった同変構造として残すと α_χ をすべて）、役 4 は ±α_χ まで。役 1 はどの圏で同型を取るかによるとした。役 3 は平坦束（局所系）一般について e^{iα_χ} を覚えるとした（高。同変かどうかは書いていない）。役 3・6 は α_χ を保つとし、役 1・4 は ±α_χ までとした食い違いは、添字を保つかによる（構築側の読み））。成分ごとの η も位相を覚える（役 2・3・5・6、高。役 4 はラベルつきの ξ で、η の型の量は依頼文が与えた）。それらは、χ の添字を保てば R0 の (D_U, W)（スペクトルと核の上の W の符号）から決まる（役 4・6。役 4 は模型の範囲、中。添字を保つ同値のもとではこれは恒真（統合照合 LVIII の役割 D）。平坦な類が位相を覚えることは、R0 の境界条件を平坦な接続のホロノミーとして読み替えた時点で決まり、R1 が R0 に足す内容ではない（統合照合 LIX・LX の役割 D））。
++- **同変トポスの商の読み**：重なりを Connes–Consani の同変トポスの商として読むかどうかは保留（2026-12-11 06:0x、著者の選択「保留にする」。選択肢の文面は構築側）。群の商を退けた根拠はこの商に届かない（関門 F2 の盲検、確信度：高）。符号の指標でねじった束の切断として D を置く読みは、関門 TD にかけた（2.1 の段落「先行との関係」）。関門 TD の盲検（2026-12-11。照合者は自分の文脈について申告していない。依頼文の前提は関門 F2 の答えから構築側が書いた。依頼文の Q3 が候補の構造（次数つきのディラック作用素、超対称量子力学の対、Real／Quaternionic 構造、軌道体の上のねじれたディラック作用素、KR 理論など）を挙げていたので、同定の一致はこれから独立ではない）は、この読みは W を次数とする次数つきの作用素（超対称量子力学の対と同じ形。同定の確信度：高）で、A1 の位相は作用素の定義域として入る（両端を貼って円にした場合は平坦接続のホロノミー）が決まらず（課される条件は α_{χ̄} = −α_χ だけ。高）、商の位相的な不変量（束の同型類・指数（導手で切った範囲で）・η 不変量）は位相を見ない（高）とした。盲検が挙げた入力（加法の側との可換性、スペクトルの指定）はどれもガウス和を含み、A1 の値を導こうとすると注入→回収になる（中〜高）。退ける理由（商は商を取る前のデータに情報を足さない）は A1 の値によらないと盲検は明言した（中）。ただし、位相的な不変量（盲検の限定の主語は束の同型類）が位相を忘れることが退ける理由になる動機は、±1 でない位相（A1、あるいは一般の複素の位相）を運びたいことから来る、と盲検は限定している。採る理由が A1 によるかは、盲検は明言していない。採るかどうかは保留のまま。その後、2026-12-11 20:1x〜20:2x に著者の選択「採る（R0 と併用）」で閉じた（選択肢の文面と説明は構築側：「W との両立を降下データとして幾何の形で書ける利点を取り、記述として併用する」。この利点が関門 TQ の役 1 の Q5 の「採る理由」に当たるとするのは構築側の対応づけで、「確信度：中」は役 1 が Q5 全体に付けたもの。時刻は統合照合 LVII・LVIII で直した。20:17:50 と 20:28:13 のコミットの間で、それより狭くは確かめていない）。選択の前に構築側は関門 TQ（6 役：盲検・反例・対照群・数値・文献・円環。6 役とも文脈に CLAUDE.md が入っていた。役 2〜6 には構築側の文面の仮説 H を渡した。6 役に渡した設定は位数 2 の作用素として W だけを定義していた（統合照合 LIX の役割 D）。役 1 の Q5 の (c) は、文脈の CLAUDE.md にあった読みと同じ実現から出ていた（役 1 の申告、統合照合 LVIII の役割 D））を行い、推薦案は「採らない（R0 のまま）」だった（採られなかった。著者が選択の根拠を述べた記録はない）。関門 TQ では、A1 と両立する実現の範囲で、χ の添字を保つ同値のもとで（このとき H2 は恒真（役 2）。事前登録の判定規則を文字どおり当てると、添字を保たない同値で H2 は崩れていた（役 2 の C3、事前登録の否定 (c)。注入によらず否定 (c) に当たるとしたのは統合照合 LVII・LVIII の役割 D の読み。役 2 自身は「実質的な反例ではない」とし、統合照合 LIX の役割 D は、この崩れは R1 の側にだけ軌道の添字を残した比較から出るもので、両側とも添字を外すと崩れないとした（1 例の計算。役 4 の §7（模型の範囲、中）と合う）。統合照合 LX の役割 D は、核の上の W の符号を使う論証で一般に成り立つとした（照合者 1 人の論証で確信度の付記なし。この論証も「崩れない」も、成り立つのは実の χ の核の上の W の符号をすべての実の χ でそろえて固定した場合（設定では符号のない W で +1。統合照合 LXII の役割 D の読み。LIX の役割 D の計算の規約は確かめていない。LXIII の役割 B の低 1。−W でそろえて固定した場合も、実の χ 2 つと複素の軌道 1 つの小さい模型の数え上げでは崩れなかった（LXIV の役割 A の低 1。模型は複素の軌道の核で W の固有値が ±1 という前提）。全体の符号の取り替えで W の場合に帰着する（LXV の役割 D の極低 1、模型の (n+, n−) の入れ替えによる論証のみ。LXVI の役割 D の極低 1。模型（LXVI・LXVII の役割 D の組合せの模型）の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る。LXVII の役割 D の低 1。照合者 1 人の推論で、一般の R1 では計算していない。LXVI の役割 D は、R1 も σ に関手的なら一般にも立つ見込みとした（推論）。LXVIII の役割 A の低 1・B の低 2・D の極低 1・極低 2）。LX の役割 D の論証を −W で追ったものではない。LXV の役割 A の低 1・D の中 1）で、実の χ ごとに符号を混ぜると（ε を自由にした場合を含む）α = 0 でも崩れうる（統合照合 LXII の役割 D の低 1、打ち切った模型の数値）。α = π の軌道（核がない場合）はこの論証の外で、LXI の役割 A は穴の可能性を挙げ（推論、中）、役割 D は実の χ の個数 r で補えるとした（論証のみ。r は χ ↦ χ̄ の固定点の数で添字の側の情報、有限の水準で切った数え上げ。この補いも α = 0 の数え上げを通して核の上の W の符号をそろえた固定に依り（LXV の役割 D の中 1。式はすべて + の場合の形で、一様な − では向きが逆になり、そのときも LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えた。LXVI の役割 D の極低 2、LXVII の役割 A の極低 1、LXVIII の役割 A の極低 1）、r を使うので α = π では添字を完全には外していない。統合照合 LXII の役割 D の低 2、LXIII の役割 A の低 1・D の低 1）））。添字を保つ同値は崩れの後に採った読みで、この読みのもとで α についての部分は構成によらず決まる（統合照合 LVIII の役割 D））、R1 が R0 に内容を足す構成は見つからなかった。ただしこれは、固定点の符号 ε を注入と見る読み（役 2 の C2 の注入の判定は α の 1 ビットについてで、それを ε に及ぼすのは、統合照合 LX の役割 D の低 2 の文面を構築側が写した対応づけ）か W を固定する読み（役 6）を採った場合で、H を渡されなかった役 1 は ε を R1 が足すものに挙げた（統合照合 LX の役割 D の低 2）。照合した範囲で、見つからなかったことは、ないことの証明ではなく、試していない実現が残る。A1 の値も実の指標の 1 ビットも注入なしには決まらなかった（照合した範囲で。H1′ にあたる文を判定したのは、自分が書いた直し案を支持した役 6 だけで、役 1・2・5 の答えは構築側が H1′ に割り付けた）が、R1 の設定は算術の入力を持たず、値を決める構成はどれも注入と判定したので、この文は設定から予期されるもの（統合照合 LVII の役割 D）。役 1 は、両端を貼る操作は ℤ による商（または亜群）で位数 2 の商ではないとした（確信度：中）。併用の範囲は構築側の読みで、位相の値は R0 の境界ユニタリ U（A1）が運び、同変トポスの商は W との両立（α_{χ̄} = −α_χ）を降下データの存在として書く記述に使う（σ を W と置いた実現（役 6 の依頼文で構築側が与えた実現 (ii)）では、降下データの存在は両立の条件の言い換えそのもの。関門 TQ の役 6）。上の「商の位相的な不変量は位相を見ない」は位相的な類に限る文で、列挙の η は軌道で足した η に限る（構築側の読み）。平坦な同変束の類は位相を覚える（関門 TQ：役 1・6 は高、役 4 は中。役 1 は cos α_χ（χ の値の作用をねじった同変構造として残すと α_χ をすべて）、役 4 は ±α_χ まで。役 1 はどの圏で同型を取るかによるとした。役 3 は平坦束（局所系）一般について e^{iα_χ} を覚えるとした（高。同変かどうかは書いていない）。役 3・6 は α_χ を保つとし、役 1・4 は ±α_χ までとした食い違いは、添字を保つかによる（構築側の読み））。成分ごとの η も位相を覚える（役 2・3・5・6、高。役 4 はラベルつきの ξ で、η の型の量は依頼文が与えた）。それらは、χ の添字を保てば R0 の (D_U, W)（スペクトルと核の上の W の符号）から決まる（役 4・6。役 4 は模型の範囲、中。添字を保つ同値のもとではこれは恒真（統合照合 LVIII の役割 D）。平坦な類が位相を覚えることは、R0 の境界条件を平坦な接続のホロノミーとして読み替えた時点で決まり、R1 が R0 に足す内容ではない（統合照合 LIX・LX の役割 D））。
+ 
+ ### 閉じた・外した問い（記録）
+ 
+```
+
+## §3.2 git log（直近 12 件、時刻つき、JST）
+
+```
+326921c 12-17 07:33:18 Hirota Hidekazu 統合照合 LXVIII の出力と直し（台帳 L113）：L111 を閉じた。帰着の条件の文に推論の地位、ノートの参照先と −W の α = 0、台帳の時刻と出所の番号。第 2 版 rev 173〜177
+e95ccb6 12-16 18:06:36 Hirota Hidekazu 統合照合 LXVIII（台帳 L111・L112、役割 A・B・C・D）の入力と依頼文
+21a7ea4 12-16 18:05:25 Hirota Hidekazu 統合照合 LXVII の出力と直し（台帳 L112）：L110 を閉じた。帰着の論証が模型の R1 の作りに依ること、−W の r の補いの模型の特定、台帳の時刻、帰属の書き分け。第 2 版 rev 171〜172
+2a32e4e 12-16 17:59:52 Hirota Hidekazu 統合照合 LXVII（台帳 L110・L111、役割 A・B・C・D）の入力と依頼文
+469ff0b 12-16 17:58:57 Hirota Hidekazu 統合照合 LXVI の出力と直し（台帳 L111）：L109 を閉じた。r の補いの一様な − の場合、対称性の論証の範囲、ノート §3 の出所、台帳・引き継ぎメモの読みと後注。第 2 版 rev 169〜170
+af24bf3 12-16 17:52:50 Hirota Hidekazu 統合照合 LXVI（台帳 L109・L110、役割 A・B・C・D）の入力と依頼文
+3237b86 12-16 17:35:04 Hirota Hidekazu 統合照合 LXV の出力と直し（台帳 L110）：L108 を閉じた。「そろえて固定」に限定、−W の文を模型の範囲と対称性に分けた、台帳の時刻。第 2 版 rev 164〜168
+e97b2dc 12-16 17:29:21 Hirota Hidekazu 統合照合 LXV（台帳 L108・L109、役割 A・B・C・D）の入力と依頼文
+fd74d16 12-16 17:27:57 Hirota Hidekazu 統合照合 LXIV の出力と直し（台帳 L109）：L107 を閉じた。「限られ」の強めを直した、ノート §3 の α = π の限定、§4 の断り、第 2 版の出所。第 2 版 rev 160〜163
+b6af5d3 12-12 17:43:34 Hirota Hidekazu 統合照合 LXIV（台帳 L107・L108、役割 A・B・C・D）の入力と依頼文
+f9b92bf 12-12 16:50:53 Hirota Hidekazu 統合照合 LXIII の出力と直し（台帳 L108）：L106 を閉じた。r の補いの W 依存、「崩れない」の条件の帰属、ノート §3・§4・冒頭、第 2 版の出所の粒度。第 2 版 rev 155〜159
+dca9cb6 12-12 16:44:08 Hirota Hidekazu 統合照合 LXIII（台帳 L106・L107、役割 A・B・C・D）の入力と依頼文
+```
+
+## §4 統合照合 LXVIII の出力（役割 A・B・C・D、全文）と meta
+
+### 役割 A
+
+# 統合照合 LXVIII・役割 A（主張の強めと留保の落とし）の報告
+
+## 結論
+
+指摘は高 0、中 0、低 2、極低 2 です。
+
+- **L112 の直し（この照合が最初）**：範囲を広げる文や、留保・根拠の落としは見つかりませんでした。L112 で直した文面は、CLAUDE.md の日本語版と英語版、第 2 版 rev 172、ノート §3 の 4 か所で同じ限定を持っています。
+- **低 1・低 2 について**：
+  - 低 1 は、L112 で足した文に根拠の地位（照合者の推論であること）が書かれていない、というものです。
+  - 低 2 は、L112 の限定がノート §3 の「人工物」の括弧に届いていない、というものです。
+  - どちらも、もとからあった留保を消したものではありません。そのため、強める文としては数えていません。ただし低 1 は、構築側が「根拠の落とし」と読むなら、停止規則では強める文に当たります。
+- **L111 の直し（この照合がもう 1 回）**：L111 で入れた限定は、L112 の後も 4 か所に残っています。弱まった所はありません。L111 で入れた限定は「模型の (n+, n−) の入れ替えによる論証のみ」「式はすべて + の場合の形で、一様な − では向きが逆」の 2 つです。
+- **LXVII の指摘の直り方（役割 A の範囲）**：
+  - A の極低 1：おおむね直りました。模型の中身（(c, r) が 11 組）と「では補えた」が入りました。言い回しが一部残っています（極低 1）。
+  - A の極低 2、D の極低 1：引き継ぎメモの後注に「範囲は L111 で模型の (n+, n−) の入れ替えに限った」が入り、直っています。
+  - D の低 1：4 か所に入っています（低 1 の留保つき）。
+  - B の極低 1：ノート §3 の出所の書き分けで直っています。
+- **確信度と断り**：照合者の確信度が上がった文はありません。「見つからなかった」が「ない」に強まった文もありません。次の 3 つの断りは、第 2 版 rev 172 とノート §3 に残っています。
+  - 「試していない実現が残る」
+  - 「6 役とも文脈に CLAUDE.md が入っていた」
+  - 「照合者 1 人の論証で確信度の付記なし」
+- **確信度の写しの抜き取り確認**：次の 2 点は §6・§7 の原文と合いました。
+  - 関門 F2 の「高」は、§7 の Q1「及びません（確信度：高）」と合います。
+  - 役 1 の Q5 の「確信度：中」と「ℤ による商（または亜群）」は、§6 の役 1 の Q5 と合います。
+- **前からあった落とし**：見つかりませんでした。
+- **文脈の申告**：システムは私の文脈に CLAUDE.md の全文とユーザーの記憶を入れていました。照合の根拠は入力（§1〜§9）と Docs に置きました。記憶は使っていません。
+- **Docs**：第 2 版タブを sinceRev 168 で読みました。
+  - 返りは rev 172 で complete でした。172 より進んだ版はありません。
+  - 返ったのは「同変トポスの商の読み」の 1 ブロックです。L112 の 2 つの語句（.35928、.36004・.36037）は §3 の v33 と同じ文面です。
+  - 草稿 1 本文タブは読んでいません。L111・L112 の範囲に、草稿 1 から写した文がないためです。
+
+## 低
+
+### 低 1（L112 の直し）：「一般の R1 で立つかは ε の読みに依る」に、照合者の推論であることが書かれていない
+
+- **根拠の文**
+  - LXVII の役割 D の §5：「一般の R1 で符号の取り替えが同型を保つかは計算していません。低 1 は推論です」
+  - LXVII の役割 D の低 1：「模型の外で帰着が立つかは G1 の条件（ε を注入と見る読み）に依ります」
+  - LXVI の役割 D の G2a・G2b：「模型の外の私の推論ですが…R1 も σ に関手的なら、帰着は一般にも立つ見込みです」。LXVII の D とは見通しの向きが違います。
+- **対象の文**（CLAUDE.md の日英、第 2 版 rev 172 の .35928、ノート §3）：「模型の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る。LXVII の役割 D の低 1」
+  - 英語版は "whether it holds for a general R1 depends on the reading of ε" です。
+- **何が強まったか**
+  - 前半の「模型の R1 は符号を含まない」は模型の作りの事実です。後半の「…に依る」は照合者 1 人の推論で、確信度の付記もありません。
+  - この文は、前後の文には付けてある根拠の種類の断りを持っていません。前後の断りは「論証のみ」や、LX の役割 D の「照合者 1 人の論証で確信度の付記なし」です。そのため、確かめた依存関係として読めます。
+  - LXVI の D の推論（関手的なら一般にも立つ見込み）と向きが分かれていることも書かれていません。
+  - 主文の帰着を狭める方向の文なので、範囲は広げていません。
+- **直し案**：「…ε の読み…に依る（LXVII の役割 D の低 1。照合者 1 人の推論で、一般の R1 では計算していない）」とします。日英、第 2 版、ノートの 4 か所で同じにします。
+
+### 低 2（L112 の直しが届いていない所在）：ノート §3 の「人工物」の括弧の条件が、−W の一般の R1 を含んだまま
+
+- **根拠の文**
+  - L112 で 4 か所に足した「一般の R1 で立つかは ε の読み…に依る」
+  - LXVII の役割 D の低 1：「−W は W ではないので、「W を固定する読み（役 6）」はここには使えません」
+- **対象の文**（ノート §3、§8 の 2231 行）：「この読みでは（W の符号を固定した場合（…）で、すべての実の χ でそろえた場合（…）。α = π では r…を使う場合に限る（…）。−W でそろえた場合の α = π の補いは、…数え上げでは補えた（…））崩れは添字のそろえ方の人工物で」
+- **何が強まったか**
+  - 「すべての実の χ でそろえた場合」は一様な −W を含みます。−W の場合の α = 0 の「崩れない」の根拠は次の 2 つだけです。
+    - LXIV の役割 A の模型 1 組
+    - 模型の中の (n+, n−) の入れ替えの論証
+  - その論証が一般の R1 で立つかは、L112 によって ε の読みに依ることになりました。
+  - 括弧は α = π の −W については模型だと断っています。一方、α = 0 の −W が一般の R1 では読みに依ることは書いていません。
+  - 前の段落を読めば補えますが、同じ直しの限定がこの所在だけ欠けています（L112 の範囲）。
+- **直し案**：括弧に「−W でそろえた場合は、模型の範囲と、一般の R1 では ε の読みに依る帰着による（LXVII の役割 D の低 1）」を足すか、台帳に記録します。
+
+## 極低
+
+### 極低 1（L112 の直し）：r の補いの文に、一般形の主語「補えること」が残っている
+
+- **根拠の文**
+  - LXVII の役割 A の極低 1 の直し案：「一様な − でも、LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えた」
+  - LXVI の役割 D の §2：「これは組合せの模型で、証明ではありません」
+- **対象の文**（CLAUDE.md の日英、第 2 版、ノート §3 の本文）：「そのときも補えることは、LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えたことによる」
+  - 英語版は "that it still fills in then rests on the fact that it did in a count in …" です。
+- **何が強まったか**
+  - 根拠の限定は入りましたが、主語の「補えること」は一般の文の形のままです。
+  - 同じ直しを入れたほかの所在とは書き方が違います。ノート §3 の「人工物」の括弧と引き継ぎメモは「数え上げでは補えた」としています。
+  - 限定はあるので、範囲は広げていません。
+  - 第 2 版だけは「補えることは」の後の読点がありません（表記の違い）。
+- **直し案**：「一様な − では向きが逆になり、そのときも LXVI の役割 D の…数え上げでは補えた」とします。
+
+### 極低 2（L112 の直し）：「模型の R1」がどの模型を指すかが曖昧
+
+- **根拠の文**
+  - LXVI の役割 D：「R1 は、（型, α）の多重集合です」
+  - LXVII の役割 D：同じ趣旨（自分で作り直した m.py の模型）
+- **対象の文**：「全体の符号の取り替えで W の場合に帰着する（LXV の役割 D の極低 1、模型の (n+, n−) の入れ替えによる論証のみ。…模型の R1 は符号を含まない作りで…）」
+- **所見**
+  - 括弧の「模型」は、文の並びからは LXV の役割 D の模型（入れ替えの論証）と読めます。
+  - 一方、R1 が符号を含まないと書いてあるのは LXVI・LXVII の役割 D の模型です。
+  - LXV の役割 D の模型の作りは、この入力にはありません。そのため、同じ模型かどうかは確かめられませんでした。
+- **直し案**：「模型（LXVI・LXVII の役割 D の組合せの模型）の R1 は…」とします。
+
+## 根拠どおりと確かめたもの
+
+- **L112 の 2 つの文面の直し**：§2.1 の 51/52、64/65、100/101 行と §3 の 217/218 行を、文字単位の差分（/tmp/indep_ledger_LXVIII_A/d.py）で比べました。4 か所に同じ文が入っています。Docs rev 172 とも一致しました。
+- **「(c, r) が 11 組」**：LXVI の役割 D の「調べた (c, r) は 11 組です」「11 組の全配置で…復元できました（True）」と合います。LXIV の役割 A の模型（実の χ 2 つと複素の軌道 1 つ）とは書き分けてあります。
+- **ノート §3 の出所**：「LXVI の役割 D の極低 2。LXVI の役割 A の低 1 の指摘を受けて足した」は、LXVII の役割 B の極低 1 の直し案と合います。
+- **引き継ぎメモ**
+  - LXVI の行の「数え上げでは補えた」と「（当てはめは構築側…）」は、LXVII の A の極低 1 と B の極低 2 のとおりです。
+  - LXVII の行の D の低 1 の要約は、ε の読みの依存まで書いています。
+- **台帳**
+  - L111 の扱いの「L111 の直しが主張を強めたという指摘はない（A・D）」は、LXVII の A（「範囲を広げる文や…落としは見つかりませんでした」）と D（「根拠より強いことを言う文はありません」）と合います。
+  - 閉じた L109 の扱いの書き分け（「−W の文は D の極低 1 では強めではないとされ、強めとしたのは A の低 1」）は、LXVII の B の低 2 の直し案のとおりです。
+- **L110 で入れた限定**：差分の文脈行で、そのまま残っています。限定は「すべての実の χ でそろえて固定」「模型の数え上げでは崩れなかった」「LX の役割 D の論証を −W で追ったものではない」「ε を自由にした場合を含む」です。
+
+## 確かめられなかったこと
+
+- **LXV の役割 D の模型の作り**（R1 が符号を含むか）：入力の外です（極低 2）。
+- **一般の R1 で、符号の取り替えが帰着を保つか**：計算していません。
+- **第 2 版 rev 171 だけの中身**：sinceRev はブロックごとの最新の rev しか返しません。
+- **§4・§4.2・§6・§7 の写しが原本どおりか**
+- **入力のうち読んでいない部分**
+  - §4.2 の LXVI の A・B・C（772〜1135 行）
+  - §5
+  - §6・§7（抜き取りで照らしただけ）
+  - §9（§2.1 の差分と文脈の版で代えました）
+
+## 役割の外
+
+- 台帳の「18:1x」は、L112 を含むと見られるコミット 21a7ea4（18:05:25）より後の時刻です。LXVII の C の低 1 と同じ型で、L112 の見出しと、L111・閉じた L110 の扱いの 3 か所にあります。
+- 第 2 版の r の補いの主語に「LXI の」がない件は、記録で代えたまま残っています。
+
+---
+
+- **ツール**：計 17 回
+  - Read 6 回：依頼文 1 回、input_LXVIII.md 4 回（うち 1 回は大きさの超過で失敗）、抜き出したノート 1 回
+  - Bash 9 回：date を含む
+  - ToolSearch 1 回
+  - mcp__Claude_Docs__read 1 回：第 2 版タブ、sinceRev 168。返りは rev 172、complete
+- **読んだ範囲**（input_LXVIII.md の行）
+  - 1〜770 行（§1、§2.1、§3、§3.2、§4 の LXVII の全役割と meta）。長い行（51/52、64/65、100/101、217/218）は文字単位の差分で比べました。
+  - 1136〜1315 行（LXVI の D と meta）
+  - 2204〜2255 行（§8 のノート全文）
+  - §6 の役 1 の Q5（1617〜1640 行）と §7 の確信度の語は、抜き取りで見ました。
+- **計算**：/tmp/indep_ledger_LXVIII_A/d.py（文字単位の差分）。模型の計算はしていません。
+- **時刻**（date の値）
+  - 中断の前は、依頼文を読んだだけで date を取っていないので、値はありません。
+  - 中断の後：開始 2026-12-17 07:26:40 JST、終了 2026-12-17 07:27:59 JST（報告を書いた時間は含みません）
+
+### 役割 B
+
+## 統合照合 LXVIII・役割 B（帰属と著者の記録）の報告
+
+**結論**：指摘は高 0、中 0、低 3、極低 4 です。
+
+**著者の記録は書き換えられていません。**
+- 確かめ方：CLAUDE.md の差分を文字単位で比べました（`/tmp/indep_ledger_LXVIII_B/wd.py`）。
+- 変わった箇所：日英とも、§1「重なり」の項の 2026-12-11 の後注の中の 1 ハンクだけです。直したのは 3 点です。
+  - D の低 1 の文を足した。
+  - −W の r の補いを「組合せの模型（(c, r) が 11 組）…では補えた」にし、「LXVII の役割 A の極低 1」を足した。
+  - 旧文の所在（2a32e4e）と台帳の範囲（L102〜L112）を足した。
+- 差分に出てこないもの（書き換えなし）：
+  - 項の第 2・3 文
+  - 20:1x〜20:2x の 2 件、10:19 の 2 件、10:3x
+  - §6 の 20:33
+  - ノート §4 の「残余は空と見る（構築側の判断…）」の主体
+  - ε の対応づけの出所（「統合照合 LX の役割 D の低 2 の文面を構築側が写した対応づけ」）
+- 新しく足した文は、すべて照合者の番号に帰してあります。著者の文として書かれたものはありません。
+- 現在の全文との照合：CLAUDE.md の + 行は §9 に、ノートの + 行 2 本は §8 に、字のとおりにあります（機械で照合）。
+
+**LXVII の B の指摘の直り方**
+- 低 1：直っています。引き継ぎメモ 80 行と台帳 L111 は、どちらも「構築側がチャットの記録で照らした。…LXVI の B の低 1 の求めで足し」になりました。
+- 低 2：直案のとおりに入っています（台帳 201 行）。
+- 極低 1：一部だけです（下の極低 1）。
+- 極低 2：直っています。
+- 極低 3：記録で代えています。
+
+**前からあった落とし**：低 3 と極低 2 は、同じ型が新しい文に出たものです。台帳の直しではない、前からあった落としは見つかりませんでした。
+
+**文脈**：システムは私の文脈に CLAUDE.md とユーザーの記憶を入れていました。根拠は入力と Docs に置き、記憶は使っていません。
+
+**Docs**：第 2 版タブを sinceRev 168 で読みました。
+- 返りは rev 172 で complete でした。172 より進んだ版はありません。
+- 文面は §3 の v33 の + 行と合いました。D の低 1 の文、「組合せの模型（(c, r) が 11 組）」、「LXVII の役割 A の極低 1」を含みます。
+- 草稿 1 本文タブは読んでいません。範囲の直しに、草稿 1 から写した文がないためです。
+
+## 低
+
+### 低 1：台帳 L112 で、引き継ぎメモの LXIV の行の後注の出所を「LXVI の B の役割の外 1」としている
+- **対象の文の帰属**：§1 の L112（§2.1 の 121 行）「LXIV の行の後注に「範囲は L111 で模型の (n+, n−) の入れ替えに限った」（A の極低 2、D の極低 1、LXVI の B の役割の外 1）」
+- **入力の中の出所の文**
+  - LXVI の B の役割の外 1（1003 行）は、別の件です：「L110 の範囲は「setting では符号のない W で +1」と引いていますが、第 2 版では「設定では」です」
+  - この件の出所は LXVII の B の役割の外 1（472 行）です：「引き継ぎメモの LXIV の行の新しい後注は、「全体の符号の取り替えによる論証（論証のみ）」です。…「模型の (n+, n−) の入れ替えによる」という限定がありません」
+  - LXVII の meta（764 行）も「A 極低 2 = D 極低 1 = B 役割の外 1」としています。
+- **食い違い**：照合の回の番号を取り違えています。引き継ぎメモそのもの（81 行「統合照合 LXVII の役割 A の極低 2・D の極低 1」）には、この誤りはありません。
+- **直し案**：台帳の文を「LXVII の B の役割の外 1」にします。
+
+### 低 2：新しく足した D の低 1 の文が、D 自身が「推論」と書いた地位を落としている
+- **対象の文の帰属**
+  - CLAUDE.md の日英、第 2 版 rev 172、ノート §3：「模型の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る。LXVII の役割 D の低 1」
+  - 引き継ぎメモ 83 行・台帳 L111 の扱いの D の低 1 の要約も同じです。
+- **入力の中の出所の文**
+  - LXVII の D の §5（712 行）：「一般の R1 で符号の取り替えが同型を保つかは計算していません。低 1 は推論です」
+  - LXVII の D の 681 行：一般の R1 についての所見は推論の形です。
+  - LXVI の D の 1201 行：「模型の外の私の推論ですが」
+- **食い違い**
+  - 同じ括弧の中では、前の出所に「論証のみ」「数え上げ」「打ち切った模型の数値」と根拠の種類が付いています。この文だけ、根拠の種類（照合者 1 人の推論、計算なし）が付いていません。
+  - 文は依存を足して主張を弱める側なので、範囲を広げる強めではありません。ただ、「一般の R1 で立つかは ε の読みに依る」という依存そのものが確かめられた事実のように読めます。
+- **直し案**：「LXVII の役割 D の低 1。推論、計算なし」とします。4 か所と引き継ぎメモで同じにします。
+
+### 低 3：D の低 1 を「L111 にとっては前からあった落とし」とした読みについて、D 自身の判定が書かれていない
+- **対象の文の帰属**
+  - 台帳 L111 の扱い（§1 の 38 行）：「D の低 1 …は L110 で入った文の依存で、L111 にとっては前からあった落としと読み、2026-12-11 06:0x の読みにより、この項目ももう 1 回照合する（当てはめは構築側）」
+  - 引き継ぎメモ 83 行も同じです。
+- **入力の中の出所の文**
+  - LXVII の D の結論（615〜616 行）：「この依存は、L111 で「模型の…論証」と書いたことで見えるようになりました。強める直しではありません」「前からあった落としは見つかりませんでした」
+  - meta（768 行）：「前からあった落としに当たると読む」（構築側の読み）
+- **食い違い**
+  - 「当てはめは構築側」とは書いてあります。
+  - ただ、「前からあった落とし」という分類が D の低 1 の中身のすぐ後に続くので、D がそう分類したようにも読めます。
+  - D は逆に「見つかりませんでした」と書いていますが、そのことが記録にありません。
+  - 照合が増える側の読みなので、閉じ方には影響しません。
+- **直し案**：「（D 自身は前からあった落としは見つからなかったとした。当てはめと分類は構築側）」とします。
+
+## 極低
+
+1. **LXVII の B の極低 1 の後半が、直しにも記録にもない**
+   - 対象：L112「出所に「LXVI の役割 A の低 1 の指摘を受けて足した」と書き分けた（B の極低 1）」
+   - 出所：B の極低 1 の直し案（424 行）は 2 つありました。1 つは「台帳 L111 に「A の低 1 の直し案（+ の場合だけと断る）に代えて、D の模型の結果で答えた」と 1 行足します」です。
+   - 食い違い：ノートの側の直し案は入っています（2231 行）。台帳 L111 の 26 行は「（C の極低 4、A の低 1）」のままで、記録で代える欄にも挙がっていません。
+   - 直し案：1 行足すか、記録で代える欄に挙げます。
+2. **L110 を閉じた記録に、当てはめの主語がない**
+   - 対象：台帳の閉じた項目の 171 行「LXVII がもう 1 回（2026-12-02・2026-12-11 07:0x の読み）」、191 行「…の読みにより閉じた」、引き継ぎメモ 83 行「L110 はもう 1 回の照合として閉じた」
+   - 出所：meta の 766〜767 行「停止規則の当てはめ（構築側の読み）」
+   - 食い違い：同じ行の L111 の側には「（当てはめは構築側）」が付いています。L109 を閉じた行も同じ形で、LXVII の B はそちらを許容していました。今回のずれは、同じ行の中での不揃いだけです。
+3. **L112 の記録で代える欄の帰属の束ね方**
+   - 対象：「B の極低 3・C の極低 1（…また直し済みの出所に LXVI の B の役割の外 2 を挙げていなかった）」
+   - 出所：後半の件は C の極低 1（555 行）だけが挙げています。B の極低 3 は、役割の外 2 は扱われていると書いています（432 行）。
+   - あわせて、LXVII の B の役割の外 2（473 行。L111 の「模型の範囲でこれで答えた」の根拠は、D 自身が「証明ではありません」と書いた模型だけ）が L112 のどこにも挙がっていません。
+4. **引き継ぎメモ 83 行に、帰属のない項目がある**
+   - 対象：「−W の r の補いの模型を「(c, r) が 11 組の組合せの模型」と特定」
+   - 出所：A の極低 1 と C の役割の外 2 です。同じ行のほかの項目（C の低 1、B の低 1・低 2）には帰属が付いています。
+
+## 根拠どおりと確かめたもの
+- **D の低 1 の文面**：D の直し案（686 行）「模型の R1 は符号を含まない。一般の R1 で立つかは ε の読み（下の G1 の条件）に依る」と合います。
+  - 「W を固定する読みはここには使えない」（682 行）とも矛盾しません。文は ε の読みだけを挙げています。
+- **「組合せの模型（(c, r) が 11 組）…では補えた」**：A の極低 1 の直し案（292 行）どおりです。11 組は LXVI の D の 1187 行と合います。
+- **ノート §3 の「人工物」の括弧**：「（LXVI の役割 D の極低 2。LXVI の役割 A の低 1 の指摘を受けて足した。LXVII の役割 A の極低 1・B の極低 1）」は、B の極低 1 の直し案どおりです。
+- **閉じた L109 の扱い（201 行）**：「「固定」の部分は D の中 1 も同じ当てはめ。−W の文は D の極低 1 では強めではないとされ、強めとしたのは A の低 1」は、LXVII の B の低 2 の直し案どおりです。
+  - ただし LXV の出力そのものは入力にありません。照らせたのは、LXVII の B の引用を通してだけです。
+- **引き継ぎメモ 81 行**：「統合照合 LXVII の役割 A の極低 2・D の極低 1」は出所と合います。
+- **引き継ぎメモ 82 行**：「当てはめは構築側。統合照合 LXVII の B の極低 2」は出所と合います。
+- **台帳の時刻の直し**：C の低 1 に帰してあり、出所と合います。
+- **記録で代えた C の極低 2・D の範囲の注記**：それぞれ C（561 行「取り違えは起きにくい」）と D（668 行「矛盾はしません」）の判定と合います。
+
+## 確かめられなかったこと
+- **入力に出所がないもの**
+  - 「もう一度試す」の原文と、それが原文と同じであること
+  - 20:1x〜20:2x・10:19・10:3x・20:33 の著者の原文
+- **LXV の出力の原文**：L109 の扱いの「D の極低 1 では強めではない」は、LXVII の B の引用でだけ照らしました。
+- **§4・§4.2 の写しが原本どおりかどうか。**
+- **rev 171 と rev 172 それぞれの中身**：Docs はブロックごとの最新の rev しか返しません。
+- **入力のうち読んでいない部分**：§5・§6・§7、§4.2 の LXVI の A・C・D の本文（語で拾った箇所を除く）。
+
+## 役割の外
+- 台帳 L112 の見出し、L111 の扱い、L110 を閉じた記録の「18:1x」は、§3.2 の最新コミット 21a7ea4（18:05:25）より後です。LXVII の C の低 1 と同じ型です（コミットしていない変更の可能性は確かめていません）。
+- CLAUDE.md は「補えることは、LXVI」ですが、第 2 版 rev 172 は「補えることは LXVI」で、読点の有無が違います。
+- 引き継ぎメモ 80 行で、「原文と照らしたのは構築側で、チャットの記録による」と「構築側がチャットの記録で照らした」が重なっています。
+
+---
+
+- **ツール**：計 21 回
+  - Read 9 回：依頼文 1 回、input_LXVIII.md 8 回（うち 2 回は大きさの超過で失敗）
+  - Bash 10 回（date 3 回を含む）
+  - ToolSearch 1 回
+  - mcp__Claude_Docs__read 1 回：第 2 版タブ、sinceRev 168。返りは rev 172、complete
+- **読んだ範囲**（input_LXVIII.md の行）
+  - 1〜769 行（§1、§2.1、§3、§3.2、§4 の LXVII の A・B・C・D と meta）。長い行は文字単位の差分で比べ、引き継ぎメモの 74〜83 行と台帳の変わった行は全文を読みました。
+  - 901〜1024 行（§4.2 の LXVI の B）
+  - 1183〜1201 行付近（LXVI の D）は、語で拾った行だけです。
+  - §8 と §9：+ 行との機械的な照合と、ノート §3・§4 の抜き出しだけです。
+- **計算**：`/tmp/indep_ledger_LXVIII_B/wd.py`（文字単位の差分）。照合は Python のその場の実行。
+- **時刻**（date の値）
+  - 開始 2026-12-17 07:26:42 JST、終了 2026-12-17 07:28:54 JST（報告を書いた時間は含みません）。
+  - 中断の前の date の値は、私の文脈にはありません。中断の前に行ったのは依頼文の Read だけで、date はまだ取っていませんでした。上の開始時刻は、中断の後に最初に取った値です。
+
+### 役割 C
+
+# 統合照合 LXVIII・役割 C（事実・所在・数値）の報告
+
+## 結論
+
+指摘は高 0・中 0・低 3・極低 2 です。
+
+- **低 1**：新しく書いた時刻「18:1x」が、それを含むファイルとコミットより後の時刻です。LXVII の C の低 1 と同じ型が、その直しの中でまた出ています。
+- **低 2**：L112 が直しの出所に挙げた「LXVI の B の役割の外 1」は、実物では別の指摘です。
+- **低 3**：ノート §3 に足した「下の、ε を注入と見る読みの条件」が指す文が、ノートの中にありません。
+- 前からあった落とし：役割 C の範囲では見つかりませんでした。低 3 は L112 で入った文なので、前からあったものではありません。
+
+ほかの所在・番号・件数・時刻・rev は、入力の実物と合いました。L112 が挙げた直しは、挙げた所在のすべてに入っていました。所在は、CLAUDE.md の日本語版と英語版、第 2 版 rev 172 と v33、ノート TQ の冒頭と §3、台帳、引き継ぎメモです。
+
+**文脈について**：システムが私の文脈に CLAUDE.md とユーザーの記憶を入れていました。照合の根拠は入力と Docs だけに置き、記憶は使っていません。CLAUDE.md の今の文面は、§2.1 の + 行が §9 に字のとおりに出てくることを機械で確かめました。
+
+**Docs**：第 2 版タブを sinceRev 168 で読みました。
+- 返りは rev 172 で、complete でした。172 より進んだ版はありません。
+- 返ったのは「同変トポスの商の読み」の 1 ブロックだけでした。
+- 草稿 1 本文タブは読んでいません。L111・L112 の範囲に、草稿 1 から写した文がないためです。
+
+## 1. 確かめた項目の一覧
+
+| 項目 | 対象の記述 | 実物 | 判定 |
+|---|---|---|---|
+| D の低 1 の括弧（4 か所） | 「模型の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る。LXVII の役割 D の低 1」 | 文字単位の差分で、次の 4 か所に同じ文が入っていました。<br>・日本語版 64→65 行<br>・英語版 51→52 行（"the model's R1 does not contain the sign…; low 1 of role D of LXVII"）<br>・ノート 100→101 行<br>・v33 と Docs のノード .35928<br>文面は D の直し案（「模型の R1 は符号を含まない。一般の R1 で立つかは ε の読み（下の G1 の条件）に依る」）と合います | 一致。ただしノートでは「下の」の指す先がない（低 3） |
+| −W のもとでの r の補い（4 か所とノートの「人工物」） | 「LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えたことによる」 | 4 か所すべてに入っています。<br>・Docs ではノード .35898・.36004・.35908・.36037<br>・「11 組」は LXVI の D の 1187 行「調べた (c, r) は 11 組です」と合います<br>・「人工物」の括弧（101 行）は「数え上げでは補えた（LXVI の役割 D の極低 2。LXVI の役割 A の低 1 の指摘を受けて足した。LXVII の役割 A の極低 1・B の極低 1）」で、B の極低 1 の直し案どおりです | 一致。読点に 1 つ違いがある（極低 1） |
+| ノート TQ の冒頭 | 「LVII〜LXVII、台帳 L100・L102〜L111、直しは L112」 | 92 行と §8 の 2208 行に入っています | 一致 |
+| CLAUDE.md の旧文の所在と台帳の範囲 | 2a32e4e、L102〜L112 | 日本語版：「LXVII の直しの前の文はコミット 2a32e4e の CLAUDE.md…台帳 L100・L102〜L112」<br>英語版："before those of LXVII in commit 2a32e4e … L102–L112"<br>§3.2 では 2a32e4e は LXVII の入力のコミット（17:59:52）です | 一致 |
+| 時刻を 17:5x に直したこと（3 か所） | L111 の見出し、L110 の扱い、閉じた L109 の扱い | ・130 行（見出し。旧文はコミット 469ff0b の台帳）<br>・190 行（閉じた L110 に移した扱い）<br>・202 行（L109）<br>469ff0b は 17:58:57 で、LXVI は 17:52〜17:57 です | 一致 |
+| 閉じた L110 の移し方 | 「L110 を閉じ、L111 に扱い」 | ・旧 148〜166 行の本文は、172〜190 行に字下げして全文移っています<br>・191 行に LXVII の扱いがあります<br>・閉じた項目の頭書きは「LXVI が最初の照合、LXVII がもう 1 回…直しは L111・L112」です<br>・L111 の扱いは 167 行にあります | 一致 |
+| L109 の当てはめの主語（B の低 2） | 「「固定」の部分は D の中 1 も同じ当てはめ。−W の文は D の極低 1 では強めではないとされ、強めとしたのは A の低 1」 | 201 行に入っています。B の低 2 の直し案と同じ文です | 一致 |
+| 「もう一度試す」の帰属（B の低 1） | 引き継ぎメモと台帳 | 引き継ぎメモの 80 行と台帳の 139 行に「構築側がチャットの記録で照らし…LXVI の B の低 1 の求めで足した。LXVII の B の低 1 で帰属を直した」が入っています | 一致 |
+| 引き継ぎメモの LXIV の行の後注 | 「範囲は L111 で模型の (n+, n−) の入れ替えに限った」 | 81 行に入っています。出所は「LXVII の役割 A の極低 2・D の極低 1」です | 一致（台帳の出所の番号は低 2） |
+| 引き継ぎメモの LXVI の行 | 「（当てはめは構築側）」と「模型では補えた」 | 82 行に「当てはめは構築側。統合照合 LXVII の B の極低 2」と「では補えた（統合照合 LXVII の A の極低 1）」が入っています | 一致 |
+| 引き継ぎメモの LXVII の行 | 17:59〜18:02、和は高 0・中 0・低 4・極低 8、第 2 版 rev 171〜172、写しは v33 | ・meta の起動は 17:59:55 です。D の 155,682 ms を足すと 18:02:31 です<br>・各役割の件数は A 極低 2、B 低 2・極低 3、C 低 1・極低 2、D 低 1・極低 1 で、和は低 4・極低 8 です | 一致 |
+| L111 の扱い（§1 の 38 行） | 和、時刻、「当てはめは構築側」 | meta の 759〜768 行と合います | 一致 |
+| 閉じた L110 の LXVI の扱い | 和は高 0・中 0・低 2・極低 11、17:52〜17:57 | LXVI の meta（1306〜1311 行）と合います | 一致 |
+| 記録で代えた項目 | B の極低 3・C の極低 1、C の極低 2、D の範囲の注記、A・D の役割の外 | どれも LXVII の出力にあります（B の 430 行、C の 550・558 行、D の 668 行、A の 337 行、D の 722・723 行） | 一致。ただし A の役割の外 2 と B の役割の外 2 が挙がっていない（極低 2） |
+| §1 の写しと台帳 | §1 の L112・L111 | 台帳の差分の + 行と前後の行に、§1 のすべての行がありました。差分にない 3 行は、ハンクの外の変わっていない行です | 一致 |
+| 第 2 版の現物と v33 | 下付き・記号・括弧 | ・v32→v33 で入ったのは 5 か所だけで、Docs の rev 172 の新しいノードの文面と同じです<br>・α_{χ̄}（2）、α_χ（8）、e^{iα_χ}（1）、D_U、(n+, n−)、χ ↦ χ̄ は v32 と同じ数で残っています<br>・括弧の数は（64 と ）64、( 7 と ) 7、「 10 と 」10、{ 3 と } 3 で対応しています | 一致 |
+| rev の範囲 | rev 171〜172 | Docs の最新は rev 172 です。rev 170 より後のノード id（.35928・.36004・.36037）だけが新しくなっています | 範囲は一致。rev 171 と rev 172 のそれぞれの中身は確かめられない |
+| L112 の見出しなどの時刻 | 「18:1x」 | 下の低 1 | 不一致 |
+
+## 2. 指摘
+
+### 低 1：L112 の見出し、L111 の扱い、閉じた L110 の扱いの時刻「18:1x」が、それを含むものより後になっている
+
+- **対象の語句**：
+  - L112 の見出し「（2026-12-16 18:1x）」
+  - L111 の「扱い（2026-12-16 18:1x）」（§1 の 38 行、§2.1 の 167 行）
+  - 閉じた L110 の「扱い（2026-12-16 18:1x）」（191 行）
+- **実物の語句**：
+  - §3.2 の最新のコミットは「21a7ea4 12-16 18:05:25 … 統合照合 LXVII の出力と直し（台帳 L112）：L110 を閉じた」です。
+  - v33 の写しのファイル時刻は 18:04:57 です（§3 の見出し）。
+  - 入力ファイル input_LXVIII.md の更新時刻は 18:06:13 です（stat で確かめました）。このファイルにはもう「18:1x」が入っています。
+- **所見**：
+  - この 3 か所は、遅くとも 18:06 までに書かれています。時刻は 18:0x です。
+  - LXVII の C の低 1（「18:0x」が、それを含むコミットより後）を直した同じ L112 の中で、同じ型がまた出ています。
+- **直し案**：3 か所を「18:0x」に直します。旧文の所在（21a7ea4 の台帳）を後注に書きます。
+
+### 低 2：L112 が引き継ぎメモの直しの出所に挙げた「LXVI の B の役割の外 1」は、番号が違う
+
+- **対象の語句**：L112「LXIV の行の後注に「範囲は L111 で模型の (n+, n−) の入れ替えに限った」（A の極低 2、D の極低 1、LXVI の B の役割の外 1）」
+- **実物の語句**：
+  - LXVI の B の役割の外 1（1003 行）は「L110 の範囲は「setting では…」と引いていますが、第 2 版では「設定では」」で、別の論点です。
+  - この直しの論点を挙げたのは LXVII の B の役割の外 1（472 行）で、「引き継ぎメモの LXIV の行の新しい後注は、「全体の符号の取り替えによる論証（論証のみ）」です。…限定がありません」とあります。
+  - LXVII の meta（764 行）も「A 極低 2 = D 極低 1 = B 役割の外 1」と書いています。
+- **直し案**：「LXVII の B の役割の外 1」に直します。
+
+### 低 3：ノート §3 の「下の、ε を注入と見る読みの条件」が指す文が、ノートの中にない
+
+- **対象の語句**：ノート §3（2231 行）「一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る」
+- **実物の語句**：
+  - CLAUDE.md の日本語版と第 2 版では、同じ段落の後ろに「ただしこれは、固定点の符号 ε を注入と見る読み…」があります。英語版では "This holds only under the reading that treats the sign ε…" です。そのため「下の」は成り立ちます。
+  - ノート §8 で「注入と見」を検索すると、当たるのはこの新しい文とノート §4（2245 行）の「ε を注入と見るか W を固定する読み（§3）」だけでした。§3 の中の後ろにあるのは、H2 の項目（2233 行）の「役 1 は…固定点の符号 ε を R0 の外の不変量に挙げた。役 6 は W を固定すればそれは R0 から決まるとした（食い違い）」で、条件の形では書かれていません。
+- **所見**：CLAUDE.md の文面をノートに写したので、所在の語が合わなくなったと見られます。ノート §4 は「§3」にこの読みがあるものとして参照しています。
+- **直し案**：ノートでは「（§3 の H2 の項目の、役 1 と役 6 の ε の食い違い）」とします。あるいは、§3 の該当の項目に条件の文を 1 つ足します。
+
+### 極低 1：読点の有無が所在によって違う
+
+- CLAUDE.md の日本語版（65 行）とノート（101 行）は「そのときも補えることは、LXVI の…」です。
+- 第 2 版の v33 と Docs のノード .35835 は「補えることは LXVI の…」で、読点がありません。
+
+### 極低 2：L112 の「記録で代える」に、LXVII の A の役割の外 2 と B の役割の外 2 が挙がっていない
+
+- A の役割の外 2（338 行）：「setting では」と「設定では」の違いが残っている。
+- B の役割の外 2（473 行）：L111 の「模型の範囲でこれで答えた」の根拠は、LXVI の D の模型だけ。
+- L112 の「A・D の役割の外」には、A の役割の外 1 と D の役割の外 1・2 しか挙がっていません。
+
+## 3. LXVII（と LXVI）の指摘の直り方（役割 C の範囲）
+
+- **C の低 1**：直っています（17:5x の 3 か所）。ただし、新しい時刻で低 1 がまた出ています。
+- **C の極低 1**：L112 の記録に入っています。
+- **C の極低 2**：記録で代えています。
+- **C の役割の外 2**：「組合せの模型（(c, r) が 11 組）」で区別がつくようになりました。
+- **C の役割の外 1**：「数え上げでは補えた」の形になり、答えています。
+- **A の極低 1・2、B の低 1・低 2・極低 1〜3、D の低 1・極低 1**：表のとおり、挙げた所在で直っています。ただし出所の番号は低 2 のとおりです。
+- **LXVI の指摘（L111 の直し）**：§2.1 の前後の行で、そのまま残っています。
+
+## 4. 確かめられなかったこと
+
+- 21a7ea4 の中身と、作業ツリーにコミットしていない変更があるか。git を使わない指示のためです。低 1 は、コミットの時刻とファイル時刻から推しています。
+- rev 171 と rev 172 のそれぞれの中身。Docs はブロックごとの最新の rev しか返しません。
+- §4・§4.2 の写しが原本どおりかどうか。
+- 入力のうち次は読んでいません。L112 はこれらの本文を新しく引いていないためです。
+  - §4.2 の LXVI の A・B・C の本文（見出しと語の検索だけ）
+  - §5、§6、§7
+  - §9 の残り（§2.1 の + 行との機械的な照合だけ）
+- 草稿 1。理由は上のとおりです。
+
+## 役割の外
+
+- 第 2 版の r の補いの主語は、今も「役割 D」で、「LXI の」がありません。これは記録で代えたものです。
+- 英語版の差分で、"very-low 2 of role D of LXVI" の後に "very-low 1 of role A of LXVII" を挿入した形は、文として正しく読めます。
+
+---
+
+- **ツール**：計 29 回
+  - Read 15 回：依頼文 1 回、input_LXVIII.md 14 回（うち 2 回は大きさの超過で失敗）
+  - Bash 12 回：date 2 回、見出しと行の長さ、§3・§3.2 の表示、stat、語の検索 3 回、v32 と v33 の差分と記号の数え上げ、文字単位の差分、§1 と台帳の照合
+  - ToolSearch 1 回
+  - mcp__Claude_Docs__read 1 回：第 2 版タブ、sinceRev 168。返りは rev 172、complete
+- **読んだ範囲**（input_LXVIII.md の行）：
+  - 全文を読んだ範囲
+    - 1〜63 行
+    - 74〜83、91・92、100・101、130〜206 行
+    - 208〜240 行
+    - 241〜769 行（§4 の LXVII の全役割と meta）
+    - 1001〜1008 行
+    - 1181〜1316 行（LXVI の D と meta）
+  - 部分的に見た範囲
+    - 64〜68、84〜129 行：先頭と長さ、文字単位の差分
+    - 2204〜2256 行（§8）：先頭と語の検索
+- **計算**：python のインライン実行だけです。ファイルは作っていません。/tmp/indep_ledger_LXVIII_C/ は作っただけです。
+- **時刻**（date の値）
+  - 中断の前：date を取っていませんでした。中断の前の作業は依頼文を読んだところまでです。
+  - 中断の後：開始 2026-12-17 07:26:42 JST、終了 2026-12-17 07:28:51 JST（報告を書いた時間は含みません）
+
+### 役割 D
+
+# 統合照合 LXVIII・役割 D（円環：注入→回収）の報告
+
+## 結論
+
+指摘は高 0、中 0、低 1、極低 2 です。
+
+- **L112 の 2 つの直しの写し方**
+  - LXVII の役割 D の低 1 と、役割 A の極低 1 を正しく写しています。
+  - 4 か所の文面はそろっています。4 か所は、CLAUDE.md の日本語版と英語版、第 2 版 rev 172、ノート §3 です。
+  - 根拠より強いことを言う文はありません。範囲が広がる留保の落としも、根拠だけの落としも見つかりませんでした。
+- **L111 の直し（この照合はもう 1 回）**：直ったままです。L112 で弱まった箇所はありません。
+- **指摘の中身**
+  - 低 1：ノートにだけ写した参照先の問題です。
+  - 極低 1：新しい条件の文に、推論の地位が書かれていません。
+  - 極低 2：新しい条件の文が、根拠より狭い側に寄っています。
+- **前からあった落とし**：見つかりませんでした。
+- **文脈の申告**
+  - システムは私の文脈に、CLAUDE.md の全文とユーザーの記憶を入れていました。
+  - 照合の根拠は入力と Docs に置きました。記憶は使っていません。
+  - CLAUDE.md の今の文面は、§2.1 の差分を文字単位で比べて確かめました。
+- **Docs**
+  - 第 2 版タブを sinceRev 168 で読みました。返りは rev 172 で complete でした。172 より進んだ版はありません。
+  - 返ったのは「同変トポスの商の読み」の 1 ブロックだけで、§3 の v33 の + 行と一致しました。
+  - 草稿 1 は読んでいません。範囲の直しに、草稿 1 から写した文がないためです。
+
+## 1. 依存表
+
+| # | 主張 | 入力・借りた前提 | 目標が入力の側にあるか |
+|---|---|---|---|
+| G1 | 「R1 が R0 に内容を足す構成は見つからなかった」。成り立つのは、ε を注入と見る読みか、W を固定する読み（役 6）の場合 | ① A1 をふるいに使う ② 添字を保つ同値（崩れの後に採った読み） ③ setting の符号のない W ④ 役 2〜6 に H を渡した ⑤ 6 役とも文脈に CLAUDE.md | ある。条件は文面にある |
+| G2 | 「両側とも添字を外すと崩れない」と、LX の役割 D の論証。成り立つのは、すべての実の χ でそろえて固定した場合（setting では +1） | ③：実の χ の核の上で W は一様に +1 | ある。一様性は条件として書いてある |
+| G2a | −W でそろえて固定しても、模型の数え上げでは崩れなかった | LXIV の役割 A の模型。その模型の R1 が符号を含むかは入力にない | 範囲は「模型」と書いてある |
+| G2b | 全体の符号の取り替えで W の場合に帰着する（L112 で条件を足した） | G2 と、模型の (n+, n−) の入れ替え。**模型の R1 が符号を含まないこと**。一般の場合は ε の読み | L112 で書かれた（下の「依頼の重点」） |
+| G2c | 実の χ ごとに符号を混ぜると、α = 0 でも崩れうる | LXII の役割 D の数値 | 存在の文で、根拠の種類が書いてある |
+| G2′ | α = π を r で補う。そろえた固定に依る。一様な − では、LXVI の役割 D の模型で補えた | ③、r（添字の側の情報）、有限の水準での切断、LXVI の役割 D の模型（R1 は（型, α）の多重集合） | ある。「模型の数え上げでは補えた」と書いてある |
+| G3 | H2 は恒真 | ②、役 2 の C3 | ある（「恒真」と明記） |
+| G4・G5 | H1′・H4 | setting が 𝔀 と「実の χ で 𝔀 = 1」を与え、算術の入力は A1 の値だけ | ある（「設定から予期される」と明記） |
+| G6 | ノート §3 の「人工物」 | ③、G2、G2′ | ある |
+| G7 | ノート §4 の「残余は空と見る」 | 対照群と、G1 の 2 つの読み | ある |
+| G8 | 降下データの存在は、W との両立の言い換え | σ = W（構築側が役 6 の依頼文で与えた実現 (ii)） | ある（断りあり） |
+| G9 | 平坦な類は位相を覚える | R0 の境界条件をホロノミーとして読み替えること | ある（断りあり） |
+
+**目標が入力の側にある主張**：G1〜G9 のすべてです。いまは、どれにも依存の断りが文面にあります。L112 で、G2b に残っていた断りが入りました。
+
+## 2. 除去テスト
+
+今回は計算していません。LXVI の役割 D と LXVII の役割 D が組合せの模型で数えた結果と、役 6 の §3 を使いました。
+
+- **G2b**
+  - 模型の R1 から符号を除いたものを外し、R1 が固定点の符号 ε を持つとします。その ε が σ によらず自由に選べるなら、帰着は閉じません。これは LXVII の役割 D の低 1 と同じ結論で、文面の新しい条件と合います。
+  - ε が σ に関手的な場合（σ を取り替えると ε も一緒に変わる）は、R0 と R1 の両方で取り替えが全単射になるので、帰着は残る見込みです。これは私の推論で、LXVI の役割 D の「R1 も σ に関手的なら」と同じ筋です（極低 2）。
+- **G2′（一様な −）**
+  - 根拠は LXVI の役割 D の模型だけです。この模型の R1 は符号を含みません。
+  - 文面は「模型の数え上げでは補えた」と結論の側で限っているので、強めではありません。
+  - ただし、「R1 が符号を含まない」という依存は、帰着の文（G2b）にしか書かれていません。
+- **G2・G2c**：一様性を外すと崩れます。これは文面の条件と合います。
+- **G3〜G9**：前回と変わりません。② を外すと G3 は文字どおり崩れます。setting を外すと G4・G5 は空になります。σ = W を外すと G8 は立ちません。どれも断りが文面にあります。
+
+## 3. 指摘
+
+### 低 1（L112 の直し。ノートにだけ写した文）：ノート §3 の「下の、ε を注入と見る読みの条件」に、ノートの中で指す先がない
+
+- **対象の語句**（ノート §3、事前登録の判定規則の項）：「一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る」
+- **根拠の語句**
+  - CLAUDE.md と第 2 版では、同じ段落の後ろに「ただしこれは、固定点の符号 ε を注入と見る読み…か W を固定する読み（役 6）を採った場合で」があり、「下の」はこれを指します。
+  - ノートで「注入と見る」が出るのはここと §4 だけです。§4 の文は「ε を注入と見るか W を固定する読み（§3）にも依る」で、§3 を指し返しています。
+  - §3 で ε を扱うのは H2 の項目だけです（「役 1 は…ε を R0 の外の不変量に挙げた。役 6 は W を固定すればそれは R0 から決まる」）。そこには「ε を注入と見る」という条件の文はありません。
+- **所見**
+  - CLAUDE.md と第 2 版の文面をそのままノートに写したので、ノートの中では参照先が循環しています。
+  - 条件の中身（G1 の条件）がノートで書かれていないわけではありません。§4 にあります。ただ、「下の」が指す文はノートにはありません。
+- **直し案**：ノートでは「（§4 の、ε を注入と見る読みの条件。§3 の H2 の項目の役 1 と役 6 の食い違い）」とします。
+
+### 極低 1（L112 の直し）：新しい条件の文に、推論であることが書かれていない
+
+- **対象の語句**：「模型の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み…に依る。LXVII の役割 D の低 1」
+- **根拠の語句**：LXVII の役割 D の §5「一般の R1 で符号の取り替えが同型を保つかは計算していません。低 1 は推論です」
+- **所見**
+  - 同じ括弧の中では、ほかの文に地位が添えてあります（「論証のみ」「推論、中」「打ち切った模型の数値」）。
+  - 後半の「依る」は、照合者 1 人の推論です。
+  - 主張を弱める側の文なので、強めには当たりません。
+- **直し案**：「…に依る（推論。LXVII の役割 D の低 1）」とします。
+
+### 極低 2（L112 の直し）：条件を「ε を注入と見る読み」の 1 つに絞ったが、根拠では条件の立て方が分かれている
+
+- **対象の語句**：「一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る」
+- **根拠の語句**
+  - LXVII の役割 D：「「W を固定する読み（役 6）」はここには使えません」
+  - LXVI の役割 D：「R1 も σ に関手的なら、帰着は一般にも立つ見込みです」
+  - 役 6 §3：「R0 の W（符号なし）に固定すると ε_{L/2} = +1、ε₀ = h となり、これは R0 から決まります」
+- **所見**（私の推論）
+  - σ を −W に固定する読み（W を固定する読みの −W 版）でも、ε は R0 から決まります。その場合、帰着は ε を注入と見なくても立つ見込みがあります。
+  - 文面は 2 つの条件のうち 1 つだけを写しているので、根拠より狭い側です。強めではありません。
+  - これは、台帳で照らしていない問いとして残っている「役 6 の h = −1 と −W の関係」と同じ論点です。
+- **扱い**：記録で代えてかまいません。
+
+## 4. 依頼の重点への答え
+
+- **「模型の R1 は符号を含まない作りで、…ε の読み（…）に依る」**
+  - LXVII の役割 D の低 1 の直し案（「模型の R1 は符号を含まない。一般の R1 で立つかは ε の読み（下の G1 の条件）に依る」）をそのまま写しています。
+  - 「模型の R1」は、LXVI・LXVII の役割 D の模型では（型, α）の多重集合で、記述と合います。
+  - 確かめられなかったこと：帰着の論証の元になった LXV の役割 D の模型（入力にない）、−W の模型である LXIV の役割 A の模型（k.py）で、R1 が符号を含まないか。
+- **「LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えたことによる」**
+  - LXVII の役割 A の極低 1 の直し案と一致します。
+  - LXVI の役割 D の「11 組の全配置で (c0, r0, cπ, rπ) が復元できました」とも合います。
+  - 引き継ぎメモの LXVI の行（「では補えた」）とノートの「人工物」の括弧も、同じ形に直っています。
+- **「崩れない」**
+  - 条件は一様性で、文面にあります。
+  - −W の場合は「模型では」と、条件つきの帰着で支えられていて、地位はそれぞれ書いてあります。
+  - 依存が残るのは G2′ の一様な − の文です。R1 が符号を含まない模型に依ることは、隣の文にしか書かれていません（除去テスト）。結論を模型に限っているので、指摘にはしません。
+- **H2**：「恒真」は添字を保つ同値についての文のままです。
+- **H3**：「覚える量は…R0 の (D_U, W)（…核の上の W の符号）から決まる」は、ε の部分が σ = W に依ります。この断りは同じ段落にはありませんが、H2 の項目にあります。前回までと同じ見立てなので、指摘にはしません。
+- **H4**：「設定から予期される」は残っています。
+- **「見つからなかった」**：次の断りは、第 2 版 rev 172、CLAUDE.md、ノートに残っています。
+  - 「ないことの証明ではなく、試していない実現が残る」
+  - 「「見つからなかった」は「ない」ではない」
+  - ε の読みと W の読みの条件
+- **LXVII の役割 D の極低 1**：引き継ぎメモの後注に「範囲は L111 で模型の (n+, n−) の入れ替えに限った」が入り、直っています。
+
+## 5. 確かめられなかったこと
+
+- LXV の役割 D の模型と、LXIV の役割 A の模型（k.py）で、R1 が符号を含むかどうか。入力の外です。
+- 一般の R1 で、符号の取り替えのもとで同型が保たれるかどうか。計算していません。極低 2 は推論です。
+- 第 2 版の rev 171 だけの中身。sinceRev はブロックごとの最新の rev しか返しません。
+- 入力のうち読んでいない部分
+  - §4 の LXVII の B・C
+  - §4.2 の LXVI の A・B・C
+  - §6 の役 1・3・4・5
+  - §7
+  - §9（文脈の版と §2.1 の差分で代えました）
+
+## 役割の外
+
+- 第 2 版の r の補いの主語は、今も「役割 D」で「LXI の」がありません（記録で代えたもの）。
+- ノート §3 の「人工物」の括弧の出所の「LXVII の役割 B の極低 1」は、台帳 L112 の B の極低 1 の記述と照らしていません。
+
+---
+
+- **ツール**：計 13 回
+  - Read 4 回：依頼文、入力 3 回（うち 2 回は大きさの超過で失敗）
+  - Bash 7 回：date 3 回（そのうち 1 回は語句の検索と同時）、行の長さ、文字単位の差分、節の書き出し
+  - ToolSearch 1 回
+  - mcp__Claude_Docs__read 1 回：第 2 版タブ、sinceRev 168。返りは rev 172、complete
+- **読んだ範囲**（input_LXVIII.md の行）
+  - 1〜63 行（§1 と §2.1 の冒頭）
+  - 64〜240 行は、行の先頭と長さで見ました。長い行 64/65、91/92、100/101、217/218、77〜83 は、文字単位の差分か全文で比べました。
+  - 243〜354 行（LXVII の役割 A）、602〜769 行（LXVII の役割 D と meta）、1136〜1292 行（LXVI の役割 D）
+  - 1317〜1526 行（§5 の全部）
+  - 1647〜1737 行（役 2）、2038〜2115 行（役 6）、2204〜2255 行（§8 のノート全文）
+- **計算**：なし。/tmp/indep_ledger_LXVIII_D/ には、差分用の wd.py と、ノートの抜き出し note.txt だけを置きました。
+- **時刻**（date の値）
+  - 中断の前は、依頼文を Read しただけで、date を取っていません。中断前の時刻の値はありません。
+  - 中断の後：開始 2026-12-17 07:26:43 JST、途中 07:28:19、終了 07:28:36 JST（報告を書いた時間は含みません）
+
+### meta
+
+統合照合 LXVIII（台帳 L111・L112、役割 A・B・C・D、並行、入力は同じ input_LXVIII.md）
+起動：2026-12-16 18:06:38（start.txt）。4 役割とも、依頼文を Read した後に API の利用上限で途中終了（2026-12-16 18:0x）。
+再開：2026-12-17 07:26:34 に各照合者に SendMessage で続きを依頼（新しい照合者は起こしていない）。4 役割とも、中断の前は依頼文の Read だけで date は取っていなかったと申告。
+各役割の時刻（再開後、照合者の date の申告）：
+  A 07:26:40〜07:27:59（ツール申告 17、通知 16、133,686 ms）
+  B 07:26:42〜07:28:54（申告 21、通知 20、187,378 ms）
+  C 07:26:42〜07:28:51（申告 29、通知 28、181,019 ms）
+  D 07:26:43〜07:28:36（申告 13、通知 20、160,223 ms）
+出力は通知の本文を一字も変えずに保存した（C の表の <br> は通知では &lt;br&gt; と逃がされていたものを戻した）。
+
+件数（各役割の申告）：
+  A 高 0・中 0・低 2・極低 2
+  B 高 0・中 0・低 3・極低 4
+  C 高 0・中 0・低 3・極低 2
+  D 高 0・中 0・低 1・極低 2
+  和：高 0・中 0・低 9・極低 10
+  重なり：A 低 1 = B 低 2 = D 極低 1（D の低 1 の文に推論の地位がない）。B 低 1 = C 低 2（「LXVI の B の役割の外 1」は LXVII の番号）。C 低 3 = D 低 1（ノートの「下の」の指す先）。A 極低 1 と C 極低 1・B 役割の外 2（「補えることは」の形と読点）。C 低 1 = A 役割の外 1 = B 役割の外 1（18:1x）。
+
+停止規則の当てはめ（構築側の読み）：
+  L111：LXVIII は LXVII の後の「もう 1 回」。前からあった落としは 4 役割とも見つからなかった。2026-12-02 の読みにより閉じる。
+  L112：LXVIII が最初の照合。中以上はない。A 低 1・B 低 2・D 極低 1 は、新しく足した文に根拠の種類（照合者 1 人の推論、計算なし）を添えなかったもので、照合者はいずれも範囲を広げる強めではないとした（A は「根拠の落とし」と読むなら強めに当たると留保）。2026-12-09 の読み（範囲を広げない根拠だけの落としも数える）に照らし、照合が増える側で、強める文に数える。したがって L112 は開いたまま、直しは L113、次の統合照合（LXIX）で L112 のもう 1 回と L113 を照らす。
+
+## §4.2 統合照合 LXVII の出力（役割 A・B・C・D、全文）と meta
+
+### 役割 A
+
+# 統合照合 LXVII・役割 A（主張の強めと留保の落とし）の報告
+
+## 結論
+
+指摘は高 0、中 0、低 0、極低 2 です。
+
+- **L110 の直しについて（この照合はもう 1 回）**
+  - L110 で入れた「すべての実の χ でそろえて固定」「模型の数え上げでは崩れなかった」「LX の役割 D の論証を −W で追ったものではない」「実の χ ごとに符号を混ぜると（ε を自由にした場合を含む）」は、L111 の後も 4 か所すべてに残っています。L111 で弱まった箇所はありません。
+  - 4 か所は、CLAUDE.md の日本語版と英語版、第 2 版 rev 170、ノート §3 です。
+- **L111 の直しについて（この照合が最初）**
+  - 範囲を広げる文や、留保・根拠の落としは見つかりませんでした。直しはどれも、LXVI の役割 D の極低 1・2、役割 A の低 1、役割 C の極低 4 の直し案どおりか、それより狭く書かれています。
+  - 極低 1・2 は、書き方の限定が所在によってそろっていない、というものです。根拠より強いことを言う文ではありません。
+- **LXVI の指摘の直り方（役割 A の範囲）**
+  - A の低 1（ノート §3 の「人工物」で、−W の α = π の根拠がない件）：直っています。根拠は、−W でそろえた場合の補いが LXVI の役割 D の模型の数え上げによる、という出所の文で示されました。
+  - A の極低 1：記録で代えています。今は括弧の中に「模型の (n+, n−) の入れ替えによる論証のみ」が入ったので、主語と条件の字面のずれは前より小さくなっています。
+  - D の極低 1・2：4 か所とも直っています。
+- **前からあった落とし**：見つかりませんでした。
+- **確信度と断り**：照合者の確信度が上がった文はありません。「見つからなかった」が「ない」に強まった文もありません。次の断りは 4 か所とも残っています。
+  - 「試していない実現が残る」
+  - 「6 役とも文脈に CLAUDE.md が入っていた」
+  - 「照合者 1 人の論証で確信度の付記なし」
+  - 関門 F2 の確信度「高」が付く範囲。§7 の Q1 の「及びません（確信度：高）」と合います。
+
+**文脈の申告**
+- システムは私の文脈に CLAUDE.md の全文とユーザーの記憶を入れていました。照合の根拠は入力と Docs に置きました。記憶は使っていません。
+- CLAUDE.md の今の文面は、§2.1 の差分（67→68 行）で確かめました。英語版は 54→55 行です。
+
+**Docs**
+- 第 2 版タブを sinceRev 163 で読みました。返りは rev 170 で complete でした。170 より進んだ版はありません。
+- 返ったのは「同変トポスの商の読み」の 1 ブロックだけで、§3 の v32 と同じ文面です。
+- 草稿 1 は読んでいません。L110・L111 の範囲に、草稿 1 から写した文がないためです。
+
+## 極低
+
+### 極低 1（L111 の直し）：−W のもとでの r の補いを、所在によって「模型では」と限定せずに書いている
+
+- **根拠の文**
+  - LXVI の役割 D の §2：「これは組合せの模型で、証明ではありません」。G2′：「11 組の全配置で (c0, r0, cπ, rπ) が復元できました」「補いは一様な − でも、式の向きを逆にすれば成り立ちます」「−W のもとでの r の補いには、模型の範囲で答えが出ます」。
+  - 台帳 L111：「「−W のもとでの r の補い」は、模型の範囲でこれで答えた」。
+- **対象の文**
+  - CLAUDE.md の日英、第 2 版 rev 170（ノード .35835〜.35898）、ノート §3：「そのときも補えることは LXVI の役割 D の小さい模型の数え上げによる」。
+  - ノート §3 の「人工物」の括弧：「−W でそろえた場合の α = π の補いは、LXVI の役割 D の小さい模型の数え上げによる」。
+  - 引き継ぎメモの LXVI の行：「r の補いは一様な − でも式の向きを逆にすれば補える（LXVI の D の小さい模型の数え上げ）ので」。
+- **何が強まったか**
+  - 出所の種類（模型の数え上げ）は 4 か所とも書いてあるので、範囲を広げる強めには当たりません。
+  - ただし、同じ括弧の中の −W の崩れの文は「小さい模型の数え上げでは崩れなかった」と結論の側で限定し、模型の中身（実の χ 2 つと複素の軌道 1 つ）と前提も書いています。−W の補いの文は「補える」と言い切り、模型の中身（調べた (c, r) は 11 組、α ∈ {0, π} の組合せの模型）を書いていません。台帳 L111 の「模型の範囲で」とも書き方がそろっていません。
+  - 一般の場合の根拠である LXI の役割 D の論証（すべて +）と比べると、−W の側の根拠は照合者 1 人の模型の数え上げだけで、一段弱いものです。
+- **直し案**：「一様な − でも、LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えた」とします。引き継ぎメモは「補える」を「模型では補えた」にします。
+
+### 極低 2（L111 で書いた引き継ぎメモの後注）：「論証のみ」に、L111 で入れた模型の限定がない
+
+- **根拠の文**：LXVI の役割 D の極低 1：「文面には模型の限定がなく、一般の帰着として読めます。…直すなら「（模型の (n+, n−) の入れ替えによる論証のみ）」とします」。L111 は 4 か所をこのとおりに直しました。
+- **対象の文**：引き継ぎメモの LXIV の行の後注（§2.1 の 84 行）：「本文は L110 で「模型では崩れなかった」と、全体の符号の取り替えによる論証（論証のみ）に分けた」。
+- **何が強まったか**
+  - 同じ L111 で書いた新しい文に、D の極低 1 が直すように求めた形（模型の限定のない「論証のみ」）が、もう一度出ています。
+  - L110 の時点の本文を述べた文なので、記録としては正しいと言えます。それでも、読み手には一般の帰着の論証と読めます。
+- **直し案**：「全体の符号の取り替えによる論証（論証のみ。範囲は L111 で模型の (n+, n−) の入れ替えに限った）」とします。
+
+## 根拠どおりと確かめたもの
+
+- **「式はすべて + の場合の形で、一様な − では向きが逆になり」**
+  - LXV の役割 D の G2′ と合います（「符号がすべて + のときの式です。−W ではこの関係の向きが逆になり」）。
+  - LXVI の役割 D の G2′ とも合います（「すべて −」では r0 = n− − n+）。
+  - 「混ぜると成り立ちません」は、すぐ前の「実の χ ごとに符号を混ぜると…崩れうる」で表されています。
+- **「模型の (n+, n−) の入れ替えによる論証のみ。LXVI の役割 D の極低 1」**：D の直し案の文面のとおりです。
+  - 主文の「W の場合に帰着する」は限定の語なしで残っていますが、括弧と「LX の役割 D の論証を −W で追ったものではない」から範囲が読めます。
+  - LXVI の D が模型で数値でも確かめた点（−W の衝突数は W と同じ）は写されていません。これは弱める側の省略です。
+- **ノート §3 の「人工物」の出所の並び**：LXVI の C の極低 4 の直し案どおりに、部分ごとに出所が付いています（LXIII の A の低 2、LXV の D の中 1、LXIV の A の低 2、LXVI の A の低 1・D の極低 2）。条件の「すべての実の χ でそろえた場合」と「α = π では r を使う場合に限る」は落ちていません。
+- **所在の間のそろい**
+  - L111 の 2 つの文面の直し（r の補い、対称性の論証の範囲）は、CLAUDE.md の日英、第 2 版 rev 170、ノート §3 で同じ限定を持っています。
+  - 英語版の文面は "the formula is written for all +, for uniform − its direction is reversed, and that it still fills in then rests on a count in a small model by role D of LXVI" と "an argument only, by swapping (n+, n−) in the model" です。
+- **台帳 L111 の「記録で代える」**
+  - D の G2 の所見（配置ごとに一様なら崩れない）について「十分条件の側（狭い書き方）なので変えない」としているのは、D 自身の判定（「狭い書き方です。強めではありません」）と合います。
+  - 役 6 の「h = −1」の問いは、照らしていない問いとして残っています。
+- **引き継ぎメモの LXVI の行**
+  - 「直しが主張を強めたという指摘はなかった」：LXVI の A（「留保の落としや範囲を広げる文はありませんでした」）と D（「根拠より強いことを言う文はありません」）と合います。
+  - 前からあった落とし 2 件：B の極低 3・C の極低 2、D の極低 3 と合います。
+- **ノート §4 と §3 の最初の項目**：「照合した範囲では見つからなかった」「「見つからなかった」は「ない」ではない」「独立の証拠としては弱い」「ε を注入と見るか W を固定する読み（§3）にも依る」は変わっていません。
+
+## 確かめられなかったこと
+
+- LXVI の役割 D の m.py・f.py、LXIV の役割 A の k.py の中身。入力の外です。私は計算をしていません。
+- 第 2 版の rev 169 だけの中身。sinceRev はブロックごとの最新の rev しか返しません。
+- §4・§4.2・§6 の写しが原本どおりかどうか。
+- 入力のうち次は読んでいません。
+  - §4.2 の LXV の出力（781〜1307 行）
+  - §5、§6
+  - §7 は確信度の語で抜き出しただけです。
+  - §9（§2.1 の差分と文脈の版で代えました）
+
+## 役割の外
+
+- 第 2 版の r の補いの主語は、今も「役割 D」で「LXI の」がありません（L111 で記録で代えたものです）。
+- L111 の範囲の文と第 2 版の語の違い（「setting では」と「設定では」）は、記録で代えた型のまま残っています。
+
+---
+
+- **ツール**：計 11 回
+  - Read 4 回：依頼文 1 回、input_LXVII.md 3 回（うち 1 回は大きさの超過で失敗）
+  - Bash 6 回：date 2 回、行の長さ、文字単位の差分、語の位置、範囲の表示
+  - ToolSearch 1 回
+  - mcp__Claude_Docs__read 1 回：第 2 版タブ、sinceRev 163。返りは rev 170、complete
+- **読んだ範囲**（input_LXVII.md）
+  - 1〜232 行。長い行 54/55、67/68、102/103、210/211 は文字単位の差分で比べ、103 行は全文を読みました。
+  - 233〜780 行（§4 の LXVI の A・B・C・D と meta）
+  - 2107〜2194 行（§7。確信度の語で抜き出し）
+  - 2195〜2246 行（§8。各行の先頭 1,800 字）
+- **計算**：なし。/tmp/indep_ledger_LXVII_A/ は作業用に作っただけです。
+- **時刻**（date の値）：開始 2026-12-16 18:00:05、終了 2026-12-16 18:01:24（報告を書いた時間は含みません）
+
+### 役割 B
+
+# 統合照合 LXVII・役割 B（帰属と著者の記録）の報告
+
+## 結論
+
+指摘は高 0、中 0、低 2、極低 3 です。
+
+- **著者の記録は書き換えられていません。**
+  - CLAUDE.md の差分は、日英とも §1「重なり」の項の 2026-12-11 の後注の中だけでした（文字単位で比べました：/tmp/indep_ledger_LXVII_B/d.py）。
+  - 変わったのは次の 3 つだけです。
+    - 「論証のみ」を「模型の (n+, n−) の入れ替えによる論証のみ。LXVI の役割 D の極低 1」にした。
+    - r の補いの「（すべて +）」を外し、LXVI の D の極低 2 に帰した括弧を足した。
+    - 旧文の所在（af24bf3）と台帳の範囲（L102〜L111）を足した。
+  - 英語版は、ほかに "argument only" を "an argument only" にしただけです。
+  - 差分に出てこないものは次のとおりです。
+    - 項の第 2・3 文
+    - 20:1x〜20:2x の 2 件、10:19 の 2 件、10:3x
+    - §6 の 20:33
+    - ノート §5（著者の選択）
+  - §9 の現在の行（2269 行）は、§2.1 の + 行と一致しました。
+  - 新しく足した文は、どれも照合者の番号か構築側の記録として書かれていて、著者の文として書かれたものはありません。
+- **L111 の帰属は、おおむね LXVI の出力と合っています。** 例外は低 1・低 2 と極低 1〜3 です。
+- **前からあった落とし**：極低 2 が、前からある型（当てはめの主語がない）の再発です。それ以外は見つかりませんでした。
+- **文脈**：システムは私の文脈に CLAUDE.md とユーザーの記憶を入れていました。根拠は入力と Docs に置き、記憶は使っていません。
+- **Docs**：第 2 版タブを sinceRev 163 で読みました。
+  - 返りは rev 170 で complete でした。170 より進んだ版はありません。
+  - 返ったのは「開いている問い」の 1 ブロックで、§3 の v32 の + 行と文面が一致しました（「設定では」の語を含みます）。
+  - 草稿 1 本文タブは読んでいません。範囲の直しに、草稿 1 から写した文がないためです。
+
+## 低
+
+### 低 1：「もう一度試す」の後注で、照らした主体が LXVI の役割 B のように読める（入力に出所がない）
+
+- **対象の文の帰属**
+  - 引き継ぎメモ（§2.1 の 83 行）：「鉤括弧の文面「もう一度試す」は原文と同じ（統合照合 LXVI の役割 B の低 1 で照らした結果を足した）」
+  - 台帳 L111：「「もう一度試す」の後注に照らした結果（B の低 1：鉤括弧の文面は原文と同じ）」
+- **入力の中の出所の文**
+  - LXVI の B の低 1 は「照らした結果を足します」と求めただけです。B 自身は照らしていません。B は「確かめられなかったこと」に「入力に出所がないもの：「もう一度試す」の原文」と書いています。
+  - 同じ後注の前の文には「原文と照らしたのは構築側で、チャットの記録による」とあります。
+  - 原文そのものは、入力に出所がありません。
+- **食い違い**
+  - 「LXVI の役割 B の低 1 で照らした結果」は、照らしたのが B であるようにも読めます。
+  - 台帳の「（B の低 1：鉤括弧の文面は原文と同じ）」は、B が「原文と同じ」と言ったように読めます。
+- **直し案**
+  - 引き継ぎメモ：「鉤括弧の文面「もう一度試す」は原文と同じ（構築側がチャットの記録で照らした。統合照合 LXVI の役割 B の低 1 の求めで足した）」とします。
+  - 台帳も同じ形にします。
+
+### 低 2：閉じた L109 の扱いの「D の中 1 も同じ当てはめ」が、D が当てはめなかった部分まで含む
+
+- **対象の文の帰属**（§2.1 の 185 行）：「D の中 1・A の低 1 は、…「W の符号を固定した場合」が…を含み、−W の文が模型 1 組の結果の一般化になっていた、という指摘で、主張を強める文の追加に当たる（当てはめは構築側。D の中 1 も同じ当てはめ。LXVI の B の極低 1）」
+- **入力の中の出所の文**
+  - LXV の D の中 1：「これは範囲が広がる直しです。停止規則の読みでは、主張を強める文に数えます」。対象は「固定した場合」だけです。
+  - LXV の D の極低 1（−W の文）：「強めではありません」
+  - −W の文を強めとしたのは LXV の A の低 1（「何が強まったか」）です。
+- **食い違い**
+  - D が「主張を強める文」に当てはめたのは「固定」の部分だけです。−W の一般化については、D は逆に強めではないとしています。
+  - 「同じ当てはめ」は、文全体（−W の文を含む）について D も当てはめたように読めます。
+  - この文面は LXVI の B の極低 1 の直し案を写したもので、広さは直し案から来ています。閉じた項目の中の文で、照合が増える側の読みなので、閉じ方への影響はありません。
+- **直し案**：「（当てはめは構築側。「固定」の部分は D の中 1 も同じ当てはめ。−W の文は D の極低 1 では強めではないとされ、強めとしたのは A の低 1）」とするか、記録で代えます。
+
+## 極低
+
+1. **ノート §3 の「人工物」の括弧で、A の低 1 が中身の出所のように並んでいる**
+   - 対象の文の帰属（§8 の 2222 行）：「−W でそろえた場合の α = π の補いは、LXVI の役割 D の小さい模型の数え上げによる（LXVI の役割 A の低 1・D の極低 2）」
+   - 入力の中の出所の文
+     - LXVI の A の低 1 は「これを支える文は入力にありません」と書いています。直し案は「そのときの根拠は符号がすべて + の場合だけ（−W のもとでの r の補いは照らしていない）」でした。A が挙げた符号を取り替える見込みについては、A 自身が「私の推論」としています。
+     - 中身の出所は D の G2′（「「すべて −」では r0 = n− − n+ とすると…復元できました（True）」）です。
+   - 食い違い：A の低 1 は直しのきっかけで、中身の出所ではありません。A の直し案は採られず、D の模型で答えた、という経緯は書かれていません（台帳 L111 にもありません）。
+   - 直し案：「（LXVI の役割 D の極低 2。LXVI の役割 A の低 1 の指摘を受けて足した）」とし、台帳 L111 に「A の低 1 の直し案（+ の場合だけと断る）に代えて、D の模型の結果で答えた」と 1 行足します。
+2. **引き継ぎメモの LXVI の行に、当てはめの主語がない**（前からある型の再発）
+   - 対象（§2.1 の 85 行）：「前からあった落とし（…）が見つかったので、2026-12-11 06:0x の読みで開いたまま」
+   - 出所：meta の「停止規則の当てはめ（構築側の読み）」と、台帳 L110 の扱いの「（当てはめは構築側）」
+   - 食い違い：台帳には主語がありますが、引き継ぎメモにはありません。LXIII・LXV の B が挙げたのと同じ型です。
+   - 直し案：「（当てはめは構築側）」を足すか、記録で代えます。
+3. **L111 の「記録で代える」に、LXVI の B の役割の外 3 が挙がっていない**
+   - 出所：LXVI の B の役割の外 3：「英語版は "fixed uniformly over all real χ" で、日本語版の「実の χ の核の上の」の「実の χ の」に当たる語が主語の側から落ちています」
+   - 食い違い：C・A・D の役割の外は挙げてありますが、B の役割の外 3 は直しにも記録にもありません。B の役割の外 1 は C の極低 1 と一緒に挙げてあり、役割の外 2 は D の極低 3 で扱われています。
+   - 直し案：記録で代える項目に 1 行足します。
+
+## 問題なしと確かめたもの
+
+- **CLAUDE.md・第 2 版・ノートの「模型の (n+, n−) の入れ替えによる論証のみ。LXVI の役割 D の極低 1」**：LXVI の D の極低 1 の直し案「（模型の (n+, n−) の入れ替えによる論証のみ）」と、字のとおり同じです。LXV の D の極低 1 の「全体を −W に替えると (n+, n−) が (n−, n+) に入れ替わるだけ」とも合います。
+- **r の補いの括弧「式はすべて + の場合の形で、一様な − では向きが逆になり」**
+  - これは LXV の D の G2′（「符号がすべて + のときの式です。−W ではこの関係の向きが逆になり」）の文面です。中 1 の本文にも「G2′ の数え上げの式は、一様に + であることを使っています」とあり、「LXV の役割 D の中 1」への帰属は許容範囲です。
+  - 「そのときも補える…LXVI の役割 D の小さい模型の数え上げ」は、LXVI の D の G2′・極低 2 と合います。
+  - 主語は照合者 D で、構築側や著者の文としては書かれていません。
+- **ノート §3 の出所の並べ直し**：次の 3 つは、LXVI の C の極低 4 の直し案のとおりです。
+  - 「W の符号を固定した場合（統合照合 LXIII の役割 A の低 2）」。C の極低 4 の「固定の条件を最初に足したのは LXIII の A の低 2」と、引き継ぎメモの LXIII の行と合います。
+  - 「すべての実の χ でそろえた場合（LXV の役割 D の中 1）」
+  - 「α = π では r…（LXIV の役割 A の低 2）」
+- **台帳 L111 の帰属**：次はそれぞれ出力にあります。
+  - 閉じた L106 の見出しの 07:0x：B の極低 3、C の極低 2
+  - 引き継ぎメモの LXV の行の 07:0x：B の極低 2、C の極低 3。引き継ぎメモにも「統合照合 LXVI の B の極低 2・C の極低 3 で 07:0x を足した」とあります。
+  - LXIV の行の後注：D の極低 3
+  - A の極低 1、C の極低 1、D の G2 の所見、役 6 の「h = −1」
+- **閉じた L109 の扱い（18:0x）**：「もう 1 回、2026-12-02 と 2026-12-11 07:0x の読み」は、meta の当てはめ（構築側の読みと明記）と合います。
+- **L110 の扱いの「L110 の直しが主張を強める文を足したという指摘はない（A・D）」**：A の「留保の落としや範囲を広げる文はありませんでした」と、D の「根拠より強いことを言う文はありません」と合います。
+- **変わっていないもの**
+  - ε の対応づけの出所（「統合照合 LX の役割 D の低 2 の文面を構築側が写した対応づけ」）：CLAUDE.md、第 2 版 rev 170、ノート
+  - ノート §4 の「残余は空と見る（構築側の判断。…）」の主体
+- **LXVI の B の指摘の直り方**
+  - 低 1：結果は足してありますが、帰属の書き方に低 1 が残っています。
+  - 極低 1：直っていますが、低 2 が残っています。
+  - 極低 2・極低 3：直っています。
+
+## 確かめられなかったこと
+
+- **入力に出所がないもの**
+  - 「もう一度試す」の原文と、それが原文と同じであること
+  - 20:1x〜20:2x、10:19、10:3x、20:33 の著者の原文
+- **LXIII の A の低 2、LXII・LX の D の出力の原文**：引き継ぎメモと LXV・LXVI の出力の引用でだけ照らしました。
+- **§4・§4.2 の写しが原本どおりかどうか。**
+- **第 2 版 rev 164〜169 の個々の中身**：sinceRev はブロックごとの最新の rev だけを返します。
+
+## 役割の外
+
+- 引き継ぎメモの LXIV の行の新しい後注は、「全体の符号の取り替えによる論証（論証のみ）」です。同じ L111 で 4 か所に入れた「模型の (n+, n−) の入れ替えによる」という限定がありません。L110 の時点の文面を説明する文としては合っています。
+- 台帳 L111 の「L110 で照らしていない問いとして残した「−W のもとでの r の補い」は、模型の範囲でこれで答えた」の根拠は、LXVI の D の組合せの模型（D 自身が「証明ではありません」と書いたもの）だけです。
+
+---
+
+- **ツール**：計 12 回
+  - Read 8 回（依頼文 1 回、input_LXVII.md 7 回。うち 1 回は大きさの超過で失敗）
+  - Bash 4 回（date 2 回を含む）
+  - ToolSearch 1 回
+  - mcp__Claude_Docs__read 1 回（第 2 版タブ、sinceRev 163。返りは rev 170、complete）
+- **読んだ範囲**（input_LXVII.md の行）
+  - 1〜1306 行（§1、§2.1、§3、§3.2、§4 の LXVI の全役割と meta、§4.2 の LXV の A・B・D と meta）
+  - 2195〜2246 行（§8 のノート全文）
+  - §9 は「重なり」の行（2269 行）を + 行と機械的に照合しました。
+  - 長い行（54/55、67/68、102/103、210/211）は文字単位の差分で比べました。
+  - 読んでいないもの：§4.2 の LXV の C、§5、§6、§7、§9 の残り。草稿 1 本文タブも読んでいません。
+- **計算**：/tmp/indep_ledger_LXVII_B/d.py（文字単位の差分と §9 の照合）
+- **時刻**（date の値）：開始 2026-12-16 18:00:05 JST、終了 2026-12-16 18:01:45 JST（報告を書いた時間は含みません）
+
+### 役割 C
+
+# 統合照合 LXVII・役割 C（事実・所在・数値）の報告
+
+**結論**：指摘は高 0、中 0、低 1、極低 2 です。
+
+L111 が挙げた直しは、挙げた所在にすべて入っていました。所在は CLAUDE.md の日本語版・英語版、第 2 版 rev 170 と v32、ノート TQ の冒頭と §3、台帳、引き継ぎメモです。LXVI の件数・時刻・指摘の番号も、§4 の実物と合いました。
+
+食い違いは 1 点です。新しく書いた時刻「18:0x」が、§3.2 で最後のコミット 469ff0b（17:58:57）より後になっています。これは LXV の C の低 1 と同じ型です。
+
+**前からあった落とし**：役割 C の範囲では見つかりませんでした。極低 2 は前からあった置き方ですが、これは落としではありません。
+
+**文脈**：システムが私の文脈に CLAUDE.md とユーザーの記憶を入れていました。照合の根拠は入力と Docs に置き、記憶は使っていません。CLAUDE.md の今の文面は、§9 と §2.1 の + 行を機械的に照合して確かめました（文脈の版とは突き合わせていません）。
+
+**Docs**：第 2 版タブを sinceRev 163 で読みました。
+- 返りは rev 170 で、complete でした。170 より進んだ版はありません。
+- 返ったのは「開いている問い」の項の 1 ブロックだけでした。
+- 草稿 1 本文タブは読んでいません。L110・L111 の範囲に、草稿 1 から写した文がないためです。
+
+## 1. 確かめた項目の一覧
+
+| 項目 | 対象の記述 | 実物 | 判定 |
+|---|---|---|---|
+| r の補いの直し（4 か所） | L111「そろえた固定に依り（…一様な − では向きが逆になり、…LXVI の役割 D の小さい模型の数え上げによる）」 | 文字単位の差分で見ると、4 か所とも「（すべて +）」が消え、同じ文が入っています。<br>・日本語 67→68 行<br>・英語 54→55 行（"; the formula is written for all +, for uniform − its direction is reversed … very-low 2 of role D of LXVI"）<br>・ノート 102→103 行<br>・v31→v32<br>・Docs のノード .35835・.35778「LXV」+ .35897「I」・.35898 | 一致 |
+| 対称性の論証の範囲（4 か所） | 「模型の (n+, n−) の入れ替えによる論証のみ」（D の極低 1） | 4 か所とも「模型の (n+, n−) の入れ替えによる」と「。LXVI の役割 D の極低 1」が入っています。英語は "by swapping (n+, n−) in the model"。Docs はノード .35793 | 一致 |
+| 直しの根拠 | −W でも補える（LXVI の D の模型）、(n+, n−) の全単射（LXV の D の極低 1） | ・LXVI の D の G2′：「「すべて −」では r0 = n− − n+ とすると、11 組の全配置で…復元できました」<br>・LXVI の D の極低 1：「直すなら「（模型の (n+, n−) の入れ替えによる論証のみ）」」 | 一致 |
+| ノート §3 の「人工物」の括弧の並べ直し（C の極低 4、A の低 1） | 出所を部分ごとに付ける | 103 行：「W の符号を固定した場合（統合照合 LXIII の役割 A の低 2）で、すべての実の χ でそろえた場合（LXV の役割 D の中 1）。…（LXIV の役割 A の低 2）。−W でそろえた場合の α = π の補いは、LXVI の役割 D の小さい模型の数え上げによる（LXVI の役割 A の低 1・D の極低 2）」。LXIII の A の低 2 は、引き継ぎメモの LXIII の行の「W の固定の条件がない」と合います | 一致 |
+| ノートの冒頭 | 「LVII〜LXVI、台帳 L100・L102〜L110、直しは L111」 | §2.1 の 94 行と §8 の 2199 行に入っています | 一致 |
+| CLAUDE.md の旧文の所在と台帳の範囲 | af24bf3、L102〜L111 | ・日本語：「LXVI の直しの前の文はコミット af24bf3 の CLAUDE.md。台帳 L100・L102〜L111」<br>・英語："before those of LXVI in commit af24bf3. Ledgers L100 and L102–L111"<br>・§3.2：af24bf3 は LXVI の入力のコミット（17:52:50）で、直しより前 | 一致 |
+| §9・§8 と差分 | 今の全文 | CLAUDE.md の + 行は §9 に 1 回、ノートの + 行 2 本は §8 に 1 回ずつ、字のとおりに出てきます | 一致 |
+| 閉じた L106 の見出し | 07:0x の読みを足す（B の極低 3、C の極低 2） | 195 行：「2026-12-02・2026-12-11 07:0x の読み。LXVI の B の極低 3・C の極低 2 で 07:0x を足した」。読みが当てはまることも確かめました（LXIII は前からあった落とし、A の低 2 を見つけています。78 行） | 一致 |
+| L109 の扱いの足し書き | 「D の中 1 も同じ当てはめ」（B の極低 1） | 185 行：「当てはめは構築側。D の中 1 も同じ当てはめ。LXVI の B の極低 1」 | 一致 |
+| L109 を閉じたこと | 「LXVI がもう 1 回（2026-12-02・07:0x）」 | 165・186 行。meta の当てはめ（777 行）と合います | 一致 |
+| L110 の扱い | 和は高 0・中 0・低 2・極低 11、17:52〜17:57、前からあった落とし 2 件 | ・各役割の結論：A 低 1・極低 1、B 低 1・極低 3、C 極低 4、D 極低 3。和は低 2・極低 11<br>・起動 17:52:53。D の date の終了は 17:56:14 で、246,873 ms を起動に足すと 17:56:59<br>・前からあった落としは meta の B 極低 3・C 極低 2・D 極低 3 と合います | 一致 |
+| 引き継ぎメモの LXV の行 | 「2026-12-02・2026-12-11 07:0x の読み」（B の極低 2、C の極低 3） | 82 行に入っています。LXV の D の中 1 は前からあった落としを含むので、読みは当てはまります | 一致 |
+| 「もう一度試す」の後注 | 照らした結果（B の低 1） | 83 行：「鉤括弧の文面「もう一度試す」は原文と同じ」 | 入っている。原文との一致そのものは確かめられない |
+| LXIV の行の後注 | D の極低 3 | 84 行に入っています。中身（模型 1 組、実の χ 2 つと複素の軌道 1 つ）は LXVI の D の極低 3 と LXV の A の低 1 と合います | 一致（置き場所は極低 2） |
+| 引き継ぎメモの LXVI の行 | 和、読み、「第 2 版 rev 169〜170、写しは v32」 | 85 行。和と読みは上と同じ。§3 の見出し「v32 は rev 170 の写し」、Docs は rev 170 | 一致 |
+| §1 の L111 の写し | 台帳の + 行 | §1 の 5〜21 行と §2.1 の 115〜131 行は、全行が同じです（機械で比べました） | 一致 |
+| 第 2 版の現物と v32 | 下付き・記号・括弧 | ・Docs rev 170 と v32 の + 行は、変わったノードの文面が同じです<br>・α_{χ̄}、α_χ、e^{iα_χ}、D_U、−W、χ ↦ χ̄、(n+, n−) も消えていません<br>・v32 の括弧の数は（62 と ）62、( 6 と ) 6、「 10 と 」10、{ 3 と } 3 で対応しています。（すべて +）の 1 組が消えた分、LXVI の C が数えた 63 から 1 減っています<br>・CLAUDE.md の括弧も対応しています（日本語は（101 と ）101、( 9 と ) 9。英語は ( 107 と ) 107） | 一致 |
+| rev の範囲 | 「第 2 版（rev 169〜170）」 | Docs の最新は rev 170。rev 168 より後のノード id（.35793・.35835・.35897・.35898 など）だけが新しくなっています | 範囲としては一致。rev 169 と rev 170 それぞれの中身は確かめられない |
+| 記録で代えた項目の出所 | A の極低 1、C の極低 1・B の役割の外 1、C・A・D の役割の外、D の G2、役 6 の h = −1 | LXVI の各出力にそれぞれあります（A の役割の外 2・3、C の役割の外 1〜3、D の役割の外 2・3、D の G2 の表の最終行） | 一致（B の役割の外 3 だけは極低 1） |
+
+## 2. 指摘
+
+**低 1：L111 と L110 の扱い、閉じた L109 の扱いの時刻「18:0x」が、それを含むと見られるコミットより後になっている**
+- **対象の語句**：
+  - 台帳 L111 の見出し「（2026-12-16 18:0x）」
+  - L110 の「扱い（2026-12-16 18:0x）」（161 行）
+  - 閉じた L109 の「扱い（2026-12-16 18:0x）」（186 行）
+- **実物の語句**：
+  - §3.2 の最新のコミットは「469ff0b 12-16 17:58:57 … 統合照合 LXVI の出力と直し（台帳 L111）：L109 を閉じた」です。
+  - v32 の写しのファイル時刻は 17:58:31 です（§3 の diff の見出し）。
+- **所見**：
+  - コミットの説明は、L111 を作って L109 を閉じたことを書いています。したがって、この 3 か所は 469ff0b（17:58:57）で入ったと読めます。そうなら、時刻は 17:5x です。
+  - LXV の C の低 1（「17:3x」が、それを含むコミットより後）と同じ型です。
+  - ただし、git を使わない指示なので、469ff0b の中身そのものは確かめていません。§2.1 は「af24bf3 → 現在」なので、コミットしていない作業ツリーの変更を含む可能性も残ります。
+- **直し案**：3 か所を「17:5x」にします。旧文の所在（469ff0b の台帳）を後注に書きます。
+
+**極低 1：L111 の「記録で代える」に、LXVI の B の役割の外 3 が挙がっていない**
+- **対象の語句**：L111 の「記録で代える」は、B については「C の極低 1・B の役割の外 1」だけを挙げています。
+- **実物の語句**：LXVI の B の役割の外 3：「英語版は "fixed uniformly over all real χ" で、日本語版の「実の χ の核の上の」の「実の χ の」に当たる語が主語の側から落ちています（意味は保たれています）」。
+- **所見**：
+  - この指摘は、直しにも記録にも出てきません。英語版の該当句は今も "fixed uniformly over all real χ" のままです。
+  - B の役割の外 2（引き継ぎメモの LXIV の行）は、D の極低 3 として直っています。ただ、L111 はその出所に B の役割の外 2 を挙げていません。
+- **直し案**：「記録で代える」の書き方の記録の列に、「B の役割の外 3（英語版の主語の語）」を足します。直し済みの側の出所に「B の役割の外 2」も足します。
+
+**極低 2：「LXIV の行に後注」と書いたが、実物は LXV の行の下にある（前からあった置き方）**
+- **対象の語句**：L111「引き継ぎメモ：…LXIV の行に後注」。
+- **実物の語句**：§2.1 の 82〜84 行では、2 つの後注（「もう一度試す」と D の極低 3）が、どちらも「統合照合 LXV」の行の下の字下げの項になっています。本文は「上の LXIV の行の…」です。
+- **所見**：本文で対象を名指ししているので、取り違えは起きにくいです。置き場所は L110 の後注から同じです。
+- **直し案**：台帳を「LXIV の行についての後注を、LXV の行の下に」とするか、そのままにして記録に書きます。
+
+## 3. LXVI（と LXV）の指摘の直り方（役割 C の範囲）
+
+- **LXVI の C の極低 1**：記録で代えてあります（L111）。
+- **C の極低 2・3**：直っています。
+- **C の極低 4**：直っています。
+- **C の役割の外 1〜3**：書き方の記録に挙がっています。
+- **LXVI の B の低 1・極低 1〜3、D の極低 1〜3、A の低 1**：表のとおり、指定された所在で直っています。A の極低 1 は記録で代えてあります。
+- **L110 の直し**（LXV の C の低 1 の 17:2x、L108 の扱いの 2 つ、L107 の見出し）：§2.1 の文脈行で、そのまま残っています（187〜193 行）。
+
+## 4. 確かめられなかったこと
+
+- **469ff0b の中身と、作業ツリーにコミットしていない変更があるか**：git を使わない指示のためです（低 1 の前提）。
+- **rev 169 と rev 170 それぞれの中身**：Docs はブロックごとの最新の rev しか返しません。
+- **「もう一度試す」が原文と同じか、自由入力だったか、17:22 の送信**：入力に出所がありません。
+- **§4・§4.2 の写しが原本どおりか**：確かめていません。
+- **入力のうち読んでいない部分**：§4.2（LXV の出力）、§5・§6・§7 の本文。L111 は §5〜§7 を新しく引いておらず、関門 TQ の出力を引く文も変えていないためです。§8・§9 は差分の + 行との機械的な照合と、語の数え上げだけです。
+- **草稿 1**：理由は上のとおりです。
+
+## 役割の外
+
+- ノート §3 の「−W でそろえた場合の α = π の補いは、LXVI の役割 D の小さい模型の数え上げによる」には、「模型の範囲で」の語がありません（「数え上げによる」で根拠の種類は分かります）。
+- LXVI の D の模型（(c, r) の 11 組）は、LXIV の A の模型（実の χ 2 つと複素の軌道 1 つ）とは別のものです。どちらも「小さい模型」と書かれていて、区別がつきません。
+
+---
+
+**ツール**：計 18 回
+- Read 9 回：依頼文 1 回、input_LXVII.md 8 回（うち 2 回は大きさの超過で失敗）
+- Bash 7 回：date 2 回、見出しと語の検索 1 回、照合と差分と括弧の数え上げ 3 回（`/tmp/indep_ledger_LXVII_C/cmp.py` ほか）、その他 1 回
+- ToolSearch 1 回
+- mcp__Claude_Docs__read 1 回：第 2 版タブ、sinceRev 163。返りは rev 170、complete
+
+**読んだ範囲**（input_LXVII.md の行）
+- 1〜780 行は全文を読みました（§1、§2.1、§3、§3.2、§4 の LXVI の A・B・C・D と meta）。
+- §8（2195〜2246 行）と §9（2247 行〜）は、機械的な照合と語の数え上げだけです。
+- §4.2、§5、§6、§7 は読んでいません。
+
+**時刻**（date の値）：開始 2026-12-16 18:00:05 JST、終了 2026-12-16 18:01:48 JST（報告を書いた時間は含みません）
+
+### 役割 D
+
+# 統合照合 LXVII・役割 D（円環：注入→回収）の報告
+
+## 結論
+
+指摘は高 0、中 0、低 1、極低 1 です。
+
+- L111 の 2 つの直しは、LXVI の役割 D・A の指摘を正しく写しています。根拠より強いことを言う文はありません。
+  - 1 つめ：r の補いは「そろえた固定に依り」とし、一様な − では「向きが逆になり、そのときも補えることは LXVI の役割 D の小さい模型の数え上げによる」とした直しです。
+  - 2 つめ：「模型の (n+, n−) の入れ替えによる論証のみ」とした直しです。
+- 4 か所の文面はそろっています。CLAUDE.md（日本語・英語）、第 2 版 rev 170、ノート §3 です。
+- L110（この照合がもう 1 回）の直しは、直ったままです。
+- 低 1 は L110 で入った文の依存です。全体の符号の取り替えによる帰着が、模型では R1 が符号を見ない作りであることに依っていて、そのことが書かれていません。この依存は、L111 で「模型の…論証」と書いたことで見えるようになりました。強める直しではありません。
+- 前からあった落としは見つかりませんでした。
+
+**文脈の申告**
+- システムは私の文脈に CLAUDE.md の全文とユーザーの記憶を入れていました。
+- 根拠は入力と Docs に置きました。記憶は使っていません。
+- CLAUDE.md の今の文面は、§2.1 の差分（67/68 行目）を文字単位で比べて確かめました。§9 の本文は読んでいません。
+
+**Docs**
+- 第 2 版タブを sinceRev 163 で読みました。返りは rev 170 で、complete でした。170 より進んだ版はありません。
+- 返ったのは「開いている問い」の項の 1 ブロックだけです。
+- 文面は §3 の v32 の + 行と一致しました。L111 の 2 つの語句を含みます。
+  - LXVI の「LXVI」は、内部で「LXV」と「I」の 2 つの text に分かれていますが、表示上は「LXVI」です。
+- 草稿 1 本文タブは読んでいません。範囲の直しに、草稿 1 から写した文がないためです。
+
+## 1. 依存表
+
+| # | 主張（所在） | 入力・借りた前提 | 目標の内容が入力の側にあるか |
+|---|---|---|---|
+| G1 | 「R1 が R0 に内容を足す構成は見つからなかった」。ε を注入と見る読みか、W を固定する読み（役 6）の場合に限る | ① A1 をふるいに使う ② 添字を保つ同値（崩れの後に採った読み） ③ setting の W「(Wf)_χ(u) = f_{χ̄}(L − u)」 ④ 役 2〜6 に H を渡した ⑤ 6 役とも文脈に CLAUDE.md | ある。条件は文面にある |
+| G2 | 「崩れない」と LX の役割 D の論証。成り立つのは「すべての実の χ でそろえて固定した場合（setting では符号のない W で +1）」 | ③。実の χ の核（定数）の上で W は一様に +1 | ある。一様性が条件として文面にある |
+| G2a | 「−W でそろえて固定した場合も…小さい模型の数え上げでは崩れなかった」 | LXIV の A の模型（実の χ 2 つと複素の軌道 1 つ）。前提は、複素の軌道の核で W の固有値が ±1 | 範囲・前提とも文面にある |
+| G2b | 「全体の符号の取り替えで W の場合に帰着する（…模型の (n+, n−) の入れ替えによる論証のみ）」 | G2 と、模型の R0 が (n+, n−) を入れ替えても対称であること。**模型の R1 が「（型, α）の多重集合」で、符号を含まないこと** | 一部はある。R1 が符号を見ないことは書かれていない（低 1） |
+| G2c | 実の χ ごとに符号を混ぜると α = 0 でも崩れうる | LXII の D の低 1（打ち切った模型の数値） | 存在の文で、根拠の種類が添えてある |
+| G2′ | α = π を r で補う。「そろえた固定に依り」、一様な − では向きが逆で、そのときも補えるのは LXVI の D の模型による | ③（α = 0 の数え上げを通して）、r（添字の側）、有限の水準での切断、LXVI の D の模型 | ある。文面にある |
+| G3 | H2 は添字を保つ同値で恒真 | ②、役 2 の C3 | ある（「恒真」と明記） |
+| G4 | H1′ | setting が 𝔀 と「実の χ では 𝔀(χ) = 1」を与えた | ある（「設定から予期される」と明記） |
+| G5 | H4 | setting の算術の入力は A1 の値だけ | ある（同上） |
+| G6 | ノート §3 の「人工物」 | ③、G2・G2′ | ある。L111 で −W の α = π の出所が入った |
+| G7 | ノート §4 の「残余は空と見る」 | 対照群、G1 の ε の読み | ある（二つの読みとも名指し） |
+| G8 | 併用：降下データの存在は W との両立の言い換え | σ = W は、構築側が役 6 の依頼文で与えた実現 (ii) | ある（断りあり） |
+| G9 | 平坦な類は位相を覚えるが、R0 から決まる | R0 の境界条件をホロノミーとして読み替えること | ある（断りあり） |
+
+**目標の内容が入力の側にある主張**：G1〜G9 のすべてです。G2b を除き、依存の断りが文面にあります。
+
+## 2. 除去テスト
+
+`/tmp/indep_ledger_LXVII_D/m.py` で、組合せの模型を作り直して数えました。証明ではありません。
+- 模型の中身：c は 0〜4、r は 0〜6、α ∈ {0, π}。
+  - R0 は (2c0 + r0, 2cπ + rπ, n+, n−) です。複素の軌道の核は、W が成分を入れ替えるので (1, 1) になります（setting の W から出ます）。
+
+- **G2′（L111）**：
+  - 一様な + では r0 = n+ − n−、一様な − では r0 = n− − n+ とすると、全配置で (c0, r0) が復元できました（True、True）。
+  - 符号を配置ごとに一様だが未知とした場合も、同じ (c, r) の中で衝突は 0 でした。
+  - 「そのときも補える」は根拠どおりです。「そろえた固定に依り」は十分条件の側で、狭い書き方です。
+  - 一様性を外すと（混ぜた符号）、補いは成り立ちません（LXV の D の G2′）。文面の条件と合います。
+- **G2b（L111）**：
+  - 模型の R1 は「（型, α）の多重集合」で、σ の符号を含みません。そのため符号の取り替えで変わるのは R0 の (n+, n−) だけです。
+  - 「入れ替え」が全単射になるのはこの作りのためです。R1 が符号を見るなら、帰着は R1 の側の対称性も要ります。
+  - LXVI の D も「R1 も σ に関手的なら」と推論の形で書いています。
+  - この入力を外すと、帰着の論証は模型の中でも閉じません（低 1）。
+- **G2・G2a・G2c**：LXVI の D の結果と同じです。外して結論が消えるのは一様性で、文面の条件と合います。
+- **G3〜G9**：LXVI の D と変わりません。② を外すと G3 は文字どおり崩れ、setting の値と形を外すと G4・G5 は空になり、σ = W を外すと G8 の一致は立ちません。どれも断りが文面にあります。
+- **範囲の注記**：setting の A1 では、実の χ の 𝔀 は 1、つまり α = 0 です。α = π の実の χ の議論は、A1 の値の外にある U の選び方（H2 の比較）についてのものです。文面の「α = π の軌道（核がない場合）はこの論証の外」と矛盾はしません。
+
+## 3. 指摘
+
+### 低 1（L110 で入った文。L111 の直しで見えるようになった依存）：符号の取り替えによる帰着は、模型の R1 が符号を見ないことに依る
+
+- **対象の語句**（4 か所。第 2 版 rev 170 も同じ）：「全体の符号の取り替えで W の場合に帰着する（LXV の役割 D の極低 1、模型の (n+, n−) の入れ替えによる論証のみ。LXVI の役割 D の極低 1）」
+- **根拠の語句**
+  - LXVI の D：「R1 は、（型, α）の多重集合です」
+  - LXVI の D：「(D_U, W) と (D_U, −W) のユニタリ同値の関係は符号を取り替えても保たれます。R1 も σ に関手的なら、帰着は一般にも立つ見込みです」（模型の外の推論）
+  - LXV の D の極低 1：「全体を −W に替えると (n+, n−) が (n−, n+) に入れ替わるだけで、全単射なので衝突の数は W の場合と同じです」
+- **所見**
+  - この帰着が成り立つのは、模型の R1 が σ の符号を含まない作りだからです。
+  - 一般の R1（同変トポスの商）では、σ を W から −W に替えると、同変構造（降下データ）が符号の指標の分だけ変わります。それは固定点の符号 ε の問題そのものです。
+  - したがって、模型の外で帰着が立つかは G1 の条件（ε を注入と見る読み）に依ります。−W は W ではないので、「W を固定する読み（役 6）」はここには使えません。
+  - 文面の「論証のみ」「模型の」から読める範囲ですが、「帰着する」が R1 の側でも符号によらないことを示したように読める余地があります。
+- **地位**
+  - 範囲を広げる強めではありません。L111 は LXVI の D の直し案をそのまま写しています。
+  - 直すなら、括弧に「模型の R1 は符号を含まない。一般の R1 で立つかは ε の読み（下の G1 の条件）に依る」を足す案があります。
+
+### 極低 1（引き継ぎメモの LXIV の行の後注）：「論証のみ」の範囲が L111 の直しに追いついていない
+
+- **対象の語句**：「全体の符号の取り替えによる論証（論証のみ）に分けた」
+- **根拠の語句**：L111「括弧を「模型の (n+, n−) の入れ替えによる論証のみ」に」
+- **所見**：この後注は L110 の状態を述べたもので、誤りではありません。LXVI の行には「対称性の論証の範囲を「模型の (n+, n−) の入れ替え」に限った」とあるので、読み手は補えます。
+
+## 4. 依頼の重点への答え
+
+- **「r の補いはそろえた固定に依る（一様な − でも補えることは LXVI の役割 D の模型の数え上げ）」**：LXVI の D の極低 2 と A の低 1 を正しく写しています。
+  - LXVI の D の G2′「「すべて −」では r0 = n− − n+…復元できました」とも、私の模型とも合います。
+  - 模型の前提（複素の軌道の核は (1, 1)）は LXVI の D の模型の引用には書かれていません。ただしこれは setting の W から出る事実で、注入ではありません。
+- **「模型の (n+, n−) の入れ替えによる論証のみ」**：LXVI の D の極低 1 の直し案と同じ文面です。残る依存は低 1 のとおりです。
+- **ノート §3 の「人工物」**：「−W でそろえた場合の α = π の補いは、LXVI の役割 D の小さい模型の数え上げによる」が入りました。
+  - LXVI の A の低 1（支える文が入力にない）に答えています。
+  - α = π では r を使うこと（添字の側の情報）の断りも残っています。
+- **「崩れない」**：残る依存は一様性で、文面に条件として入っています。L111 で弱まった所はありません。
+  - 「配置ごとに一様なら崩れない」が十分条件の側の書き方である点は、L111 の「記録で代える」のとおりです。
+- **H2**：「恒真」は添字を保つ同値についての文のままです。
+- **H4**：「設定から予期される」は残っています。
+- **「見つからなかった」**：第 2 版 rev 170 とノート §3 に「ないことの証明ではなく、試していない実現が残る」「「見つからなかった」は「ない」ではない」が残っています。
+
+## 5. 確かめられなかったこと
+
+- LXVI の D の m.py と f.py、LXIV の A の k.py の中身。入力の外なので、自分で模型を作り直しました（証明ではありません）。
+- 一般の R1 で符号の取り替えが同型を保つかは計算していません。低 1 は推論です。
+- 第 2 版 rev 164〜169 の個々の中身。返りはブロックごとの最新の rev だけです。
+- 入力のうち読んでいない部分：
+  - §4 の LXVI の B・C
+  - §4.2 の LXV の A・B・C と meta
+  - §5 の依頼文 6 つと meta
+  - §6、§7、§9 の本文
+
+## 役割の外
+
+- 第 2 版の r の補いの主語は今も「役割 D」で、「LXI の」がありません（L111 で記録で代えたもの）。
+- 役 6 の「h = −1 のときはユニタリ同値」と一様な −W の関係は、照らしていない問いのまま残っています。低 1 と同じ論点（R1 が符号を見るか）にかかわります。
+
+---
+
+**ツールの回数**：計 17 回
+- Read 3 回：依頼文 1 回、input_LXVII.md 2 回（うち 1 回は大きさの超過で失敗）
+- Bash 12 回：
+  - date 3 回（うち 1 回は見出しの一覧と同時、1 回は引き継ぎメモの抜き出しと同時）
+  - 行の長さの一覧、文字単位の差分
+  - 節の書き出し 5 回（LXVI の D、LXVI の A、§8 のノート、LXV の D、§5）
+  - 後ろの見出しの一覧、模型 1 回
+- ToolSearch 1 回
+- mcp__Claude_Docs__read 1 回：第 2 版タブ、sinceRev 163。返りは rev 170、complete
+
+**読んだ範囲**（input_LXVII.md の行）
+- 1〜42 行（§1）
+- 43〜232 行は行の先頭と長さで見て、長い行（54/55、67/68、102/103、210/211、80/82、81/83、194/195）は文字単位の差分で比べました。79 行、82〜85 行、118〜131 行は全文を読みました。
+- 235〜363 行（LXVI の A）、599〜780 行（LXVI の D と meta）、1121〜1260 行（LXV の D）
+- 1310〜1381 行（§5 の事前登録と setting）、2195〜2246 行（§8 のノート全文）
+
+**計算**：`/tmp/indep_ledger_LXVII_D/d.py`（差分）、`/tmp/indep_ledger_LXVII_D/m.py`（模型）
+
+**時刻**（date の値）：開始 2026-12-16 18:00:05 JST、終了 2026-12-16 18:01:54 JST（報告を書いた時間は含みません）
+
+### meta
+
+統合照合 LXVII（台帳 L110・L111、役割 A・B・C・D、並行、入力は同じ input_LXVII.md）
+起動：2026-12-16 17:59:55（start.txt）。依頼は「依頼文の全文は request_LXVII_{A,B,C,D}.md にある。最初に Read で読み、書かれているとおりに作業する（このファイルを読むことは例外）」という短い指示で渡した。
+各役割の時刻（照合者の date の申告）：
+  A 18:00:05〜18:01:24（申告 11 回、通知 18、117,212 ms）
+  B 18:00:05〜18:01:45（申告 12 回、通知 16、143,663 ms）
+  C 18:00:05〜18:01:48（申告 18 回、通知 17、152,274 ms）
+  D 18:00:05〜18:01:54（申告 17 回、通知 18、155,682 ms）
+中断：なし
+出力は通知の本文を一字も変えずに保存した（integrated_LXVII_{A,B,C,D}_output.md）。
+
+件数（各役割の申告）：
+  A 高 0・中 0・低 0・極低 2
+  B 高 0・中 0・低 2・極低 3
+  C 高 0・中 0・低 1・極低 2
+  D 高 0・中 0・低 1・極低 1
+  和：高 0・中 0・低 4・極低 8（重なり：A 極低 2 = D 極低 1 = B 役割の外 1（引き継ぎメモの LXIV の行の後注の「論証のみ」）。B 極低 3 = C 極低 1（B の役割の外 3 が記録にない））
+
+停止規則の当てはめ（構築側の読み）：
+  L110：LXVII は LXVI の後の「もう 1 回」。2026-12-02 と 2026-12-11 07:0x の読みにより閉じる（D 低 1 は L110 で入った文の依存で、L110 にとっては前からあった落としではないが、もう 1 回の照合なので閉じ、直しは L112 に回す）。
+  L111：LXVII が最初の照合。中以上はなく、L111 の直しが主張を強めたという指摘もない（A・D）。D 低 1 は L111 の直しではなく L110 で入った文の依存で、L111 にとっては前からあった落としに当たると読む。したがって 2026-12-11 06:0x の読みにより L111 ももう 1 回照合する。L111 は閉じず、L112（LXVII の直し）と合わせて LXVIII で照らす。
+
+## §5 records/gate_TQ/preregistration.md（全文）
+
+# 関門 TQ：同変トポスの商の読みについての 6 役の仮説検証（2026-12-11 20:1x、構築側）
+
+出所：著者の指示（2026-12-11 20:09）「複数(6体？)での仮説検証」と、続く選択（20:1x）。構築側の問い「検証する仮説は」に「同変トポスの商の読み」、「6 体の使い方は」に「角度を分けて 6 体」（選択肢の文面と説明は構築側）。
+
+この文書は、照合者を走らせる前に書いた。照合者には渡さない。
+
+## 検証する仮説（構築側の文面）
+
+R0（いまの読み）：無限素点の「重なり」は、赤道の上の作用素 D = −i d/du の自己共役拡張の境界条件 U = (e^{iα_χ})_χ として運ぶ。U は反転 W と両立する（α_{χ̄} = −α_χ）。A1 は e^{iα_χ} = 𝔀(χ) と置く公準。
+
+R1（保留中の読み）：重なりを、位数 2 の作用による同変トポス（スタック）の商として読む（Connes–Consani arXiv:2609.00299 の商の型）。
+
+仮説 H：R1 を R0 に加えても、重なりの内容は増えない。分けて書くと：
+- H1：R1 のどの自然な実現も、α_χ に α_{χ̄} = −α_χ を超える制約を課さない（とくに A1 の値を決めない）。
+- H2：R1 の水準で (α_χ) の選び方を区別する不変量は、どれも R0 の不変量（(D_U, W) のユニタリ同値類、スペクトル）から決まる。
+- H3：R1 の同型類の水準の不変量（束の同型類、指数、η 不変量の類）は、複素の χ で α_χ を忘れる。実の χ では ±1 の 1 ビットだけが残る。
+- H4：H1〜H3 は算術の内容を持たない形式の文で、ℚ を F_q(t) に替えても同じ形で成り立つ。ただし実の指標の 1 ビットが ε_∞ と結びつく点は ℚ に固有かもしれない（関門 S の対照群の答え）。
+
+H の否定として探すもの：R1 の自然な構成で、(a) A1 の値または ε_∞ を出すもの、(b) 実の χ で α ∈ {0, π} のどちらかを選ぶもの、(c) R0 にない幾何のデータ（R0 のユニタリ同値類で決まらない不変量）を運ぶもの。
+
+## 構築側の見込み（照合者には渡さない）
+
+- H1〜H3 は成り立つ（確信度：中〜高）。根拠は関門 F2（Q1〜Q4）と関門 TD（Q1〜Q5）の答え。ただし両関門には独立性の留保がある。F2・TD の照合者の文脈に CLAUDE.md が入っていたか、申告がなかった。依頼文に構築側の読み（α を χ ↦ χ̄ と組む読み、候補の構造の列挙、D がねじった束の切断として降りるという前提）が入っていた。
+- (b) について：R1 で実の χ の 1 ビットを選ぶ構成があるとすれば、それは固定点での符号の選択で、ガウスの符号の定理と同じ情報の注入になる見込み（関門 TD の Q4、中〜高）。
+- H4 は、実の指標の 1 ビットと ε_∞ の結びつきを除いて成り立つ見込み（確信度：中）。
+
+今回の設計で前の関門の留保に答えるもの：
+- 役 1（盲検）の依頼文に、α を χ ↦ χ̄ と組む読みも、候補の構造の列挙も、D が降りる形の前提も入れない。R1 の実現のしかたは照合者に挙げさせる。
+- 役 2（反例）は H の否定を探す役として、H を崩す方向だけに働かせる。
+- 役 4（数値）は文献でなく計算で、H2・H3 を小さい法で確かめる。
+
+## 6 役
+
+1. 盲検：中立な設定と R1 の一般の定義だけを渡し、R1 の自然な実現を挙げさせ、それぞれが R0 に何を足すか（足さないか）を答えさせる。
+2. 反例探索：H を渡し、H を崩す構成（上の (a)〜(c)）を探させる。崩せなかったら、どこで詰まったかを書かせる。
+3. 対照群：F_q(t) と Beurling の一般化素数で、H1〜H3 と実の 1 ビットの結びつきがどうなるかを調べさせる。
+4. 数値：法 N ≤ 30 程度で、R0 の (D_U, W) のスペクトル・核と、R1 の同型類の水準の量（束の類、次数つきの指数、η の類）を計算させ、A1・自明な U・実の指標で ±1 を入れ替えた U を比べさせる。
+5. 文献：Connes–Consani arXiv:2609.00299 の商の構成が、ε（符号）や境界条件の位相とどう結びついているかを、公開の要旨・本文（WebFetch で読める範囲）で確かめ、H にかかわる点を要約させる。本文を長く引かせない。
+6. 円環・除去テスト：H の否定に当たる候補の構成ごとに、入力（A1、ガウス和、χ ↦ χ̄、固定点の符号）を列挙させ、1 つずつ外したとき結論が残るかを調べさせる。
+
+## 判定のしかた（構築側が事前に決めたもの）
+
+- 6 役の答えを、H1〜H4 ごとに「支持／崩す／判定なし」で表にする。照合者の確信度はそのまま写す。
+- どれか 1 役が H の否定（(a)〜(c)）を、注入でないと示せる形で出したら、H は崩れたとして著者に返す。
+- 崩れなければ「6 役の範囲では H を崩す構成は見つからなかった」と書く。「H は正しい」とは書かない。
+- 保留を閉じるかどうかは著者が決める。構築側は推薦案を 1 つに絞って出す。
+- 新しいパートは始めない。
+- 照合者の文脈に CLAUDE.md が入ること（システムによる）は、各出力の申告に従って断る。
+
+
+## §5 records/gate_TQ/setting.md（全文）
+
+# 設定（中立な定義だけ）
+
+記号
+- N ≥ 1。K̂_N は法 N の原始ディリクレ指標 χ の集合、K̂ = ⊔_N K̂_N。χ の偶奇 a(χ) ∈ {0, 1}（χ(−1) = (−1)^a）。χ̄ は複素共役の指標。χ = χ̄ のとき χ を実の指標と呼ぶ。
+- τ(χ) = Σ_{x mod N} χ(x) e^{2πi x/N}（ガウス和）。𝔀(χ) := τ(χ) / (i^{a(χ)} √N)。|𝔀(χ)| = 1。
+- L > 0。ヒルベルト空間 H = ⊕_{χ ∈ K̂} L²([0, L])。元を f = (f_χ)_χ と書く。
+
+作用素
+- D = −i d/du を各成分に働かせる。各 χ に位相 α_χ ∈ ℝ/2πℤ を選び、境界条件 f_χ(L) = e^{iα_χ} f_χ(0) で定義域を決めると、D は自己共役になる。この作用素を D_U と書き、U = (e^{iα_χ})_χ を境界ユニタリと呼ぶ。
+- 反転 W：(Wf)_χ(u) = f_{χ̄}(L − u)。W² = 1、W D W⁻¹ = −D（形式的に）。W が D_U の定義域を保つ ⇔ すべての χ で α_{χ̄} = −α_χ（mod 2π）。
+
+公準 A1
+- e^{iα_χ} = 𝔀(χ) と置く。A1 は W との両立の条件を満たす（𝔀(χ̄) = 𝔀(χ) の共役）。実の χ では 𝔀(χ) = 1（ガウスの符号の定理）。
+- 𝔀(χ) は χ のルート数（L(s, χ) の関数等式の定数）に当たる（この同定は形式化の外）。加法指標の規約 T（ψ_∞(x) = e^{−2πix}、ψ_p(x) = e^{2πi{x}_p}）と、不分岐な q で ω_q(q) = χ(q) とする正規化のもとで、𝔀(χ) = ε_∞(χ) · ∏_p ε_p(χ_p) と分かれ、ε_∞(χ) = (−i)^a（無限素点の局所定数）、∏_p ε_p = τ(χ)/√N（有限素点の局所定数の積）になる。
+
+二つの読み（「重なり」をどう運ぶか）
+- R0：無限素点で両端（u = 0 と u = L）が重なり合うことを、境界ユニタリ U（定義域の条件）として運ぶ。重なりの「内容」は (α_χ)_χ で、A1 で 𝔀(χ) と置く。重なりのうち素点の寄与を差し引いた残りは ε_∞(χ) の側に残る位相データとする。
+- R1：両端の重なりを、位数 2 の群 ⟨σ⟩ の作用による同変トポス（スタック）の商 [X/⟨σ⟩] として読む。ここで X は上の設定から作る空間、σ は位数 2 の作用で、商の上の対象は σ-同変な対象（降下データ φ: σ*F ≅ F で、φ ∘ σ*φ = id を満たすもの）。どの X、どの σ、どの対象を取るかは決めていない。
+
+
+## §5 records/gate_TQ/prompt_role1.md（全文）
+
+# 依頼文（関門 TQ、役 1：盲検）
+
+あなたは、数学の問いに答える独立の照合者です。前の照合の答えや、問いを出した側の見込みは渡していません。
+
+入力：ファイル `/home/claude/ardel-projective-geometry/records/gate_TQ/setting.md`（設定）と `/home/claude/ardel-projective-geometry/records/gate_TQ/common_rules.md`（共通の決まり）だけ。決まりに従ってください。
+
+問い：
+Q1. 設定の R1 を、この設定で自然に実現するしかたを、できるだけ挙げてください（X・σ・対象の選び方）。それぞれについて、D_U・W・(α_χ) がその商の上でどう見えるか（降りるか、どんな対象として降りるか）を書いてください。
+Q2. Q1 の各実現は、R0 に何を足しますか（足しませんか）。とくに：(a) α_χ に α_{χ̄} = −α_χ を超える制約を課すか、A1 の値を決めるか。(b) 実の χ で α ∈ {0, π} のどちらかを選ぶか。(c) R0 のユニタリ同値類で決まらない不変量を運ぶか。
+Q3. Q1 の各実現の同型類の水準の不変量は、(α_χ) のどれだけを覚えていますか。
+Q4. 既存の数学で、この組み合わせの答えを持っている文献・概念はありますか（記憶か確認かを書き分ける）。
+Q5. 「重なり」を R0 で運ぶか、R1 で運ぶか、両方かについて、それぞれを採る理由と退ける理由を、数学の理由に限って書いてください。
+
+
+## §5 records/gate_TQ/prompt_role2.md（全文）
+
+# 依頼文（関門 TQ、役 2：反例探索）
+
+あなたは、仮説を崩す役の独立の照合者です。下の仮説 H を崩す方向だけに働いてください。
+
+入力：ファイル `/home/claude/ardel-projective-geometry/records/gate_TQ/setting.md`（設定）と `/home/claude/ardel-projective-geometry/records/gate_TQ/common_rules.md`（共通の決まり）だけ。決まりに従ってください。
+
+仮説 H（構築側の文面）：R1 を R0 に加えても、重なりの内容は増えない。分けて書くと：
+- H1：R1 のどの自然な実現も、α_χ に α_{χ̄} = −α_χ を超える制約を課さない（とくに A1 の値を決めない）。
+- H2：R1 の水準で (α_χ) の選び方を区別する不変量は、どれも R0 の不変量（(D_U, W) のユニタリ同値類、スペクトル）から決まる。
+- H3：R1 の同型類の水準の不変量（束の同型類、指数、η 不変量の類）は、複素の χ で α_χ を忘れる。実の χ では ±1 の 1 ビットだけが残る。
+- H4：H1〜H3 は算術の内容を持たない形式の文で、ℚ を関数体 F_q(t) に替えても同じ形で成り立つ。
+
+課題：H の否定に当たる構成を探してください。とくに次のどれかを出す R1 の自然な構成を探す。
+(a) A1 の値、または ε_∞(χ) = (−i)^a を（それを入力に入れずに）出すもの。
+(b) 実の χ で α ∈ {0, π} のどちらかを、ガウスの符号の定理を入力に入れずに選ぶもの。
+(c) R0 の (D_U, W) のユニタリ同値類で決まらない不変量を運び、(α_χ) の選び方を区別するもの。
+成果物：候補ごとに、構成、何を入力に使ったか、H のどれを崩すか（崩せないか）、崩せなかったならどこで詰まったか。崩す候補が見つからなかったら、試した構成の一覧と、それぞれの詰まりを書いてください。「H は正しい」とは書かず、「試した範囲では崩せなかった」と書いてください。
+
+
+## §5 records/gate_TQ/prompt_role3.md（全文）
+
+# 依頼文（関門 TQ、役 3：対照群）
+
+あなたは、算術の内容を確かめる独立の照合者です。
+
+入力：ファイル `/home/claude/ardel-projective-geometry/records/gate_TQ/setting.md`（設定）と `/home/claude/ardel-projective-geometry/records/gate_TQ/common_rules.md`（共通の決まり）だけ。決まりに従ってください。
+
+仮説 H（構築側の文面）：R1 を R0 に加えても、重なりの内容は増えない。分けて書くと：
+- H1：R1 のどの自然な実現も、α_χ に α_{χ̄} = −α_χ を超える制約を課さない（とくに A1 の値を決めない）。
+- H2：R1 の水準で (α_χ) の選び方を区別する不変量は、どれも R0 の不変量（(D_U, W) のユニタリ同値類、スペクトル）から決まる。
+- H3：R1 の同型類の水準の不変量（束の同型類、指数、η 不変量の類）は、複素の χ で α_χ を忘れる。実の χ では ±1 の 1 ビットだけが残る。
+- H4：H1〜H3 は算術の内容を持たない形式の文で、ℚ を関数体 F_q(t) に替えても同じ形で成り立つ。
+
+課題：設定の ℚ を、(i) 関数体 F_q(t)（q は素数冪。∞ の素点は 1/t。指標は F_q[t] の法 m の原始ディリクレ指標）と、(ii) Beurling の一般化素数（素数の列を 1 < p_1 < p_2 < … の実数列に替えたもの）に替えたとき、設定のどの部分が意味を持ち、H1〜H3 がどうなるかを調べてください。とくに：
+- F_q(t) で 𝔀(χ) と ε_∞(χ) に当たる量（∞ の局所定数）はどうなるか。実の指標で ε_∞ と「反転の固定点の有無」に当たる 1 ビットが結びつくか切り離されるか（q mod 4 で場合分け）。
+- R1 の同型類の水準の不変量が覚える情報は、ℚ と F_q(t) で同じ形か。
+- Beurling の場合、ガウス和や関数等式が定義できない部分はどこか。H のどれが「形式と稠密性だけの文」になり、どれが意味を失うか。
+成果物：場合ごとの答えと、小さい q（3, 5, 7, 9, 13）での具体例（計算するなら /tmp/tq_role3/ で）。結論として、H1〜H4 のうち ℚ に固有の算術の内容を持つ部分があるかを書いてください。
+
+
+## §5 records/gate_TQ/prompt_role4.md（全文）
+
+# 依頼文（関門 TQ、役 4：数値）
+
+あなたは、数値で確かめる独立の照合者です。計算は /tmp/tq_role4/ の中で、Python（numpy・scipy）で行ってください。数値は証明ではないと書いてください。
+
+入力：ファイル `/home/claude/ardel-projective-geometry/records/gate_TQ/setting.md`（設定）と `/home/claude/ardel-projective-geometry/records/gate_TQ/common_rules.md`（共通の決まり）だけ。決まりに従ってください。
+
+仮説 H（構築側の文面）：R1 を R0 に加えても、重なりの内容は増えない。分けて書くと：
+- H1：R1 のどの自然な実現も、α_χ に α_{χ̄} = −α_χ を超える制約を課さない（とくに A1 の値を決めない）。
+- H2：R1 の水準で (α_χ) の選び方を区別する不変量は、どれも R0 の不変量（(D_U, W) のユニタリ同値類、スペクトル）から決まる。
+- H3：R1 の同型類の水準の不変量（束の同型類、指数、η 不変量の類）は、複素の χ で α_χ を忘れる。実の χ では ±1 の 1 ビットだけが残る。
+- H4：H1〜H3 は算術の内容を持たない形式の文で、ℚ を関数体 F_q(t) に替えても同じ形で成り立つ。
+
+課題：法 N ≤ 30 の原始指標すべてについて、次の 4 つの境界ユニタリを比べてください。
+U_A1（e^{iα_χ} = 𝔀(χ)）、U_1（すべて 1）、U_flip（U_A1 のうち実の χ の値だけを −1 に替えたもの）、U_rand（α_{χ̄} = −α_χ を満たす乱数の位相）。
+計算するもの：
+1. 𝔀(χ) の値と、W との両立（α_{χ̄} = −α_χ）、実の χ で 𝔀 = 1 の確認。退化の場合（N = 1、N = 2 に原始指標がないこと、N = 4、最小の法）を必ず入れる。
+2. R0 の量：L = 2π として、各 χ の D_U のスペクトル {(α_χ + 2πk)/L}、核の有無、|D_U| の最小値。W との組 (D_U, W) を、各 {χ, χ̄} の軌道ごとに、ユニタリ同値類を区別する量（スペクトル、W の固有空間への分かれ方）で記述する。
+3. R1 の同型類の水準の量：位数 2 の作用 W に対する同変な線束（各軌道で）の同型類、次数つきの指数（W を次数として、D_U の核の偶・奇の次元の差、軌道ごと）、η 不変量の mod の類（各 χ の D_U の η(0) = 1 − 2{α_χ/2π} の型の量。規約を明記）。
+4. 1〜3 の量のうち、4 つの U を区別するものと区別しないものの表。
+成果物：表、使ったコード（短く要点だけ）、誤差の見積もり、そこから読める H2・H3 についての所見（支持／崩す／判定なし）。
+
+
+## §5 records/gate_TQ/prompt_role5.md（全文）
+
+# 依頼文（関門 TQ、役 5：文献）
+
+あなたは、文献を確かめる独立の照合者です。この役だけ、ウェブ（WebSearch・WebFetch）を使ってかまいません。論文の本文を長く引用しないでください（引用は 1 か所 15 語未満まで、ほかは自分の言葉で要約する）。
+
+入力：ファイル `/home/claude/ardel-projective-geometry/records/gate_TQ/setting.md`（設定）と `/home/claude/ardel-projective-geometry/records/gate_TQ/common_rules.md`（共通の決まり）だけ。決まりに従ってください。
+
+仮説 H（構築側の文面）：R1 を R0 に加えても、重なりの内容は増えない。分けて書くと：
+- H1：R1 のどの自然な実現も、α_χ に α_{χ̄} = −α_χ を超える制約を課さない（とくに A1 の値を決めない）。
+- H2：R1 の水準で (α_χ) の選び方を区別する不変量は、どれも R0 の不変量（(D_U, W) のユニタリ同値類、スペクトル）から決まる。
+- H3：R1 の同型類の水準の不変量（束の同型類、指数、η 不変量の類）は、複素の χ で α_χ を忘れる。実の χ では ±1 の 1 ビットだけが残る。
+- H4：H1〜H3 は算術の内容を持たない形式の文で、ℚ を関数体 F_q(t) に替えても同じ形で成り立つ。
+
+課題：
+1. Connes–Consani, arXiv:2609.00299 を、arXiv の要旨と、WebFetch で読める範囲の本文で確かめ、次を要約してください。商（位数 2 の作用による同変トポス・スタックの商）を何に対して取っているか。符号 ε（±1）がどこに入り、何を決めるか。境界条件の位相、ルート数、ガウス和、局所定数（ε 因子）に当たるものが構成に現れるか。読めた範囲（要旨だけか、どの節まで読めたか）を必ず書く。
+2. 位数 2 の作用による同変層・降下データ・H¹(ℤ/2, U(1))・Real 直線束（KR 理論）・自己共役拡張の対称性（反ユニタリな対称性と境界条件、Ibort–Lledó–Pérez-Pardo など）について、H1〜H3 に答えを持つ標準的な結果を挙げてください（記憶か確認かを書き分ける）。
+3. 1・2 から、H1〜H4 のそれぞれについて、文献が支持するか、崩すか、何も言わないかを書いてください。とくに、論文の構成の中に、R0 にない内容（A1 の値や ε_∞ を決めるもの、実の χ の 1 ビットを選ぶもの）があるかどうか。
+成果物：要約（自分の言葉）、出典の URL と読んだ範囲、H1〜H4 の判定表。
+
+
+## §5 records/gate_TQ/prompt_role6.md（全文）
+
+# 依頼文（関門 TQ、役 6：円環・除去テスト）
+
+あなたは、論証の依存関係を調べる独立の照合者です。
+
+入力：ファイル `/home/claude/ardel-projective-geometry/records/gate_TQ/setting.md`（設定）と `/home/claude/ardel-projective-geometry/records/gate_TQ/common_rules.md`（共通の決まり）だけ。決まりに従ってください。
+
+仮説 H（構築側の文面）：R1 を R0 に加えても、重なりの内容は増えない。分けて書くと：
+- H1：R1 のどの自然な実現も、α_χ に α_{χ̄} = −α_χ を超える制約を課さない（とくに A1 の値を決めない）。
+- H2：R1 の水準で (α_χ) の選び方を区別する不変量は、どれも R0 の不変量（(D_U, W) のユニタリ同値類、スペクトル）から決まる。
+- H3：R1 の同型類の水準の不変量（束の同型類、指数、η 不変量の類）は、複素の χ で α_χ を忘れる。実の χ では ±1 の 1 ビットだけが残る。
+- H4：H1〜H3 は算術の内容を持たない形式の文で、ℚ を関数体 F_q(t) に替えても同じ形で成り立つ。
+
+課題：
+1. 依存表：R1 の実現として考えられる構成（少なくとも次の 3 つ。(i) σ が空間 [0, L] だけに u ↦ L − u と働く。(ii) σ が W と同じく χ ↦ χ̄ と u ↦ L − u を同時に動かす。(iii) あなたが自然と考える別の実現）について、「R1 は A1 の値（または ε_∞、または実の χ の 1 ビット）を決める／決めない」という主張ごとに、入力（A1、ガウス和、χ ↦ χ̄ の同一視、χ と χ̄ のファイバーの同一視、固定点での符号の選び方、加法指標の規約）を列挙する。
+2. 除去テスト：入力を 1 つずつ外したとき、その結論が残るかを確かめる。外すと結論が消えるなら「導いた」でなく「入れて読み替えた（注入→回収）」と判定する。
+3. 同値性：R1 で課される条件が、R0 の両立の条件 α_{χ̄} = −α_χ と同値（言い換え）にすぎないかを確かめる。
+4. 結論：H1〜H3 について、「R1 が R0 を超える内容を運ぶ」という主張が、注入を除いても残る形で一つでもあるか。
+成果物：依存表、除去テストの結果、同値性の判定、結論（試した範囲での判定として）。
+
+
+## §5 records/gate_TQ/outputs/meta.txt（全文）
+
+役 5（文献）：通知の所要 121.4 秒、ツール 11 回
+役 1（盲検）：通知の所要 172.8 秒、ツール 7 回
+役 2（反例）：通知の所要 168.8 秒、ツール 6 回
+役 3（対照群）：通知の所要 192.9 秒、ツール 8 回
+役 4（数値）：通知の所要 186.2 秒、ツール 11 回
+役 6（円環）：通知の所要 174.3 秒、ツール 7 回
+起動：2026-12-11 20:11:41（start.txt）、6 役を同時に起動。出力はどれも通知の本文から構築側が写した全文。6 役とも、文脈に CLAUDE.md（関門 F2 の結論を含む）が入っていたと申告した。
+
+
+## §6 records/gate_TQ/outputs/role1_blind.md（全文）
+
+（構築側が通知の本文から写した。語句は通知の本文に従う。表の中の縦棒 | は \| と書いた。）
+
+# 関門 TQ・役 1（盲検）の報告
+
+## 0. 申告（共通の決まりによる）
+- この依頼を受けた時点で、システムが私の文脈に **CLAUDE.md の全文とユーザーの記憶を入れていました**。答えを左右しうる内容も読んでいます。
+  - CLAUDE.md §1 の後注には「関門 F2」の結論があり、次の 4 点が書かれていました。
+    - 同変トポスの商で α が空間だけに働く場合、ねじれは ±1（メビウス型）に限られる。
+    - α を χ ↦ χ̄ と組むと W による商に当たる。
+    - D は反同変で降りないが、符号の指標でねじった束の切断としては降りる。
+    - その同型類は複素の指標の位相を忘れる。
+  - 下の Q1 の実現 (c) と Q3 はこれと重なる内容です。完全な盲検ではありません。
+  - 下の導出と計算は自分で行いました。そのうえで §1 の結論との違いが一つあります。私の計算では、同型類は位相を全部は忘れず、cos α_χ を覚えています（Q3）。
+- 記憶の内容は答えに使っていません。
+- 読んだファイルは prompt_role1.md、setting.md、common_rules.md の 3 つだけです（CLAUDE.md はシステムが入れたもの）。
+
+## Q1. R1 の自然な実現と、D_U・W・(α_χ) の見え方
+
+以下では、境界条件 f_χ(L) = e^{iα_χ} f_χ(0) の D_U を、各成分について「周 L の円周 S_χ の上で、ホロノミーが e^{iα_χ} の平坦な線束 E_χ に働く −i∇」と読み替えます（確信度：高、証明。定義域が一致するのは標準的な事実です）。
+
+**(a) X = 周 2L の円周（χ ごと）、σ = L だけ平行移動（自由な作用、被覆変換）、対象 = 平坦な線束**
+- X/σ は周 L の円周で、σ は d/du と可換なので D はそのまま降ります。W は使いません。
+- 上の束が自明な場合、条件 φ∘σ*φ = id から降下データは φ = ±1 に限られ、商のホロノミーは ±1（メビウス型）になります。
+- 上の束がホロノミー h̃ を持つ場合、商のホロノミーは h̃ の平方根のどちらか一方です。位相は上の束にすでに入っていて、商が足すのは ±1 の選択だけです。
+- 確信度：高（証明）。
+
+**(b) X = ⊔_χ S_χ、σ: u ↦ L − u（χ は変えない）、対象 = 線束**
+- 持ち上げ g(u) = f(−u) が擬周期性を保つ条件は e^{−iα} = e^{iα}、つまり α_χ ∈ {0, π} がすべての χ で要ります。
+- A1 の非実の値（例：法 5 の 4 次の指標で 𝔀 ≈ 0.851 + 0.526i）とは両立しません。
+- D は反同変（σDσ⁻¹ = −D）で降りません。D² は降ります。
+- 確信度：高（証明）。
+
+**(c) X = ⊔_χ S_χ、σ:(χ, u) ↦ (χ̄, L − u)（W の点の作用そのもの）、対象 = σ が持ち上がる平坦な線束**
+- 持ち上がる条件は、S_χ̄ を引き戻した束のホロノミー e^{−iα_χ̄} が e^{iα_χ} に等しいこと、つまり α_χ̄ = −α_χ（W の条件と同じ）です。
+- χ ≠ χ̄ の組は自由に入れ替わります。同変構造は同型を除いて一意で、商は 1 本の円周、降りた束は E_χ です。
+- 実の χ では σ は S_χ の上の鏡映で、固定点は u = L/2 と u = 0 ≡ L の 2 つです。同変構造は固定点での等方表現の符号 ε_{L/2} と ε_0 で決まり、計算すると ε_0 = ε, ε_{L/2} = ε·e^{iα}（α ∈ {0, π}）になります（証明）。
+  - 不変部分（W = +1）は [0, L/2] の上で、α = 0 なら両端ともノイマン、α = π なら u = 0 でディリクレ・u = L/2 でノイマンです。
+  - 数値の確認：格子 n = 400、W = +1 の部分の固有値 /π² は、α = 0 で 0, 4, 16, 36, …、α = π で 1, 9, 25, 49, … でした（証明ではありません）。
+- D は W と反可換なので、ねじらない自己準同型としては降りません。W = +1 の切断を W = −1 の切断（符号の指標でねじった束の切断）へ送る写像としては降ります。D² は降ります。
+- 確信度：高（証明）。
+
+**(d) 反線形の σ（Real 構造、Atiyah の KR の型）**
+- C: f_χ(u) ↦ \overline{f_χ̄(u)} は CDC⁻¹ = −D を満たし、定義域を保つ条件は α_χ̄ = −α_χ です（W と同じ条件）。
+- W′: f_χ(u) ↦ \overline{f_χ̄(L − u)} は D と可換で（計算で確かめました）、D は降ります。ただし定義域を保つ条件は α_χ̄ = +α_χ です。
+  - W の条件と合わせると α ∈ {0, π} になります。
+  - A1 では 𝔀(χ̄) = \overline{𝔀(χ)} なので、𝔀 が非実の指標では成り立ちません（法 5・7・9・11・13 に例があります）。
+- 確信度：高（証明と数値）。
+
+**(e) 端点だけに働く σ（∂X = {0, L} の入れ替え。群の作用というより、同値関係の亜群による貼り合わせ）**
+- 降下データ φ: F_L → F_0 は任意の U(1) の元で、条件 φ∘σ*φ = id は φ_{(L)} = φ_{(0)}⁻¹ を言うだけです。
+- 端点の 2 点の上だけで見ると線束はすべて同型で、位相は不変量になりません。内部の平行移動と合わせて円周に貼ったとき、初めてホロノミー e^{iα} が不変量になります。
+- これは R0 そのもの（境界ユニタリ U）を言い換えたものです。
+- 確信度：高（証明）。
+
+## Q2. R0 に足すもの
+
+| 実現 | (a) α_χ̄ = −α_χ を超える制約／A1 の値の決定 | (b) 実の χ で {0, π} から選ぶか | (c) R0 のユニタリ同値類の外の不変量 |
+|---|---|---|---|
+| (a) 平行移動 | 上の束が自明なら ±1 に限る（強い制約。A1 と両立しない）。A1 の値は決めない | ±1 を許すだけで、選ばない | 同変構造の符号 |
+| (b) 鏡映 | すべての χ で {0, π}（強すぎて A1 と両立しない） | 選ばない | 固定点での等方表現の符号 |
+| (c) W の点の作用 | 超えない（条件は W と同値）。A1 の値は決めない | {0, π} に絞るのは W の条件で、選ばない（A1 は 0 を選ぶ。𝔀 = 1） | 実の χ で ε（W の固有値の部分の選択）。ε_0 と ε_{L/2} の比 = e^{iα} は α から決まる |
+| (d) W′ | {0, π} に強制。A1 と両立しない | 選ばない | KR 型の構造 |
+| (e) 端点 | 何も足さない（R0 と同じ） | 選ばない | なし |
+
+- 補足（c）について：D_U 単独のユニタリ同値類は、重複度つきの多重集合 {α_χ} しか覚えていません。どの χ がどの α を持つかは覚えていないので、χ の名札は R0 の側でもすでに外からの入力です。
+- 確信度：高（証明）。**どの実現も A1 の値 𝔀(χ) を出しません。**
+
+## Q3. 同型類の水準の不変量が (α_χ) をどれだけ覚えているか
+
+**実現 (c)**
+- χ ≠ χ̄ の組では、商の円周に向きを固定するもの（χ と χ̄ のどちらを代表に取るか）がありません。同型類の不変量は、向きのない円周の上のホロノミー {e^{iα_χ}, e^{−iα_χ}}、つまり **cos α_χ = Re 𝔀(χ)** です。sin α_χ の符号（𝔀 か \overline{𝔀} か）は忘れます。
+  - 証明：鏡映 u ↦ L − u は α の定義域を −α の定義域へ移し、D を −D に、D² を D² に移します。数値でも α = ±0.7 で D² の固有値が一致し、鏡映との交換の残差は 0 でした。
+  - これは「何も覚えていない」とは違います。cos α は指標の組ごとに違う値を取ります（例：法 11 で 0.958, 0.795, −0.643, 0.624。数値）。
+- 実の χ では、α ∈ {0, π} は覚えています（ノイマンかディリクレかの違い）。
+- 例外：χ の値の作用（(ℤ/N)^× が χ で働くこと）を σ でねじった同変構造として商に残すと、向きが決まって α_χ をすべて覚えます。どの圏で同型を取るかによって答えが変わります。
+- 確信度：高（証明）。
+
+**ほかの実現**
+- (a) は上の束の情報と符号、(b) と (d) は {0, π} の値、(e) は α_χ のすべて（R0 と同じ）を覚えます。確信度：高。
+
+## Q4. 文献・概念（すべて記憶によるもので、確かめていません）
+- −i d/dx の区間上の自己共役拡張が U(1) 族になること：von Neumann の理論、Reed–Simon 第 II 巻（記憶、確信度：高）。
+- 対称性と境界ユニタリの両立：Ibort–Lledó–Pérez-Pardo（Ann. Henri Poincaré 2015 頃、記憶、確信度：中）。
+- 円周上の平坦束のホロノミー、鏡映に同変な束と固定点での等方表現の符号：オービフォールドの標準的な事実、Atiyah「K-theory and Reality」（1966、記憶、確信度：中〜高）。
+- 𝔀 の同定と実の指標で 𝔀 = 1 になること：ガウス和の符号、Tate の学位論文、Deligne の局所定数（記憶、確信度：高）。
+- 3 次のガウス和の偏角は簡単な不変量で決まらないこと（Kummer の問題、Heath-Brown–Patterson）：これは「cos α だけ覚えても 𝔀 は出ない」ことの背景です（記憶、確信度：中）。
+- この 5 つの実現を並べて比べた文献は、記憶にありません（確かめていません）。CLAUDE.md にあった Connes–Consani arXiv:2609.00299 は私には確かめられず、照合していません。
+
+## Q5. 「重なり」をどこで運ぶか（数学の理由に限る）
+
+**R0 で運ぶ**
+- 採る理由：(e) が示すとおり、端点の重なりは貼り合わせの同値関係そのもので、ホロノミーの α_χ をすべて保ちます。D は降り、自己共役性も保たれます。
+- 退ける理由：位相は入力（A1）で、構造からは出ません。R0 そのものに W に由来する制約はありません。
+
+**R1（ℤ/2 の同変商）で運ぶ**
+- 採る理由：W との両立の条件を、降下データが存在する条件として幾何の形で書けます（(c)）。実の χ の {0, π} は、固定点での局所的な等方表現の符号として読めます。
+- 退ける理由：
+  - 端と端を貼る操作は ℤ による商（または亜群）であり、ℤ/2 ではありません。
+  - D は反同変で、W の商には自己準同型として降りません。
+  - 同型類は sin α_χ の符号を忘れます。
+  - (a)・(b)・(d) は位相を ±1 か {0, π} に縛ってしまい、A1 と両立しません。
+
+**両方で運ぶ**
+- 採る理由：R0（円周への貼り合わせ）の上に R1（W による商）を重ねると (c) になり、両立の条件と実の指標の符号を同時に運べます。
+- 退ける理由：R1 が足すのは W の条件と ε だけです。A1 の値は依然として入力で、商の同型類は位相の情報を cos まで落とします。
+
+- 確信度：中（推測を含みます。とくに「自然な実現はこの 5 つでほぼ尽きる」ことは確かめていません）。
+
+## 成果物
+- /tmp/tq_role1/w.py：法 3〜13 の原始指標の 𝔀 を計算。実の指標で 1、組 {χ, χ̄} で互いに共役、|𝔀| = 1 を確かめました（数値）。
+- /tmp/tq_role1/iso.py：ねじった周期境界条件のラプラシアンの W = +1 の部分の固有値と、α ↔ −α のユニタリ同値を確かめました（数値）。
+
+## 記録
+- ツール：Read 3 回、Bash 5 回（date 2 回を含む）。
+- 読んだ範囲：上の 3 つのファイル。ウェブと git は使っていません。
+- 開始 2026-12-11 20:13:36、終了 2026-12-11 20:13:59（date の値どおり。所要時間は実際にはこれより長く、時計の値が実時間を反映していない可能性があります）。
+
+
+## §6 records/gate_TQ/outputs/role2_counterexample.md（全文）
+
+（構築側が通知の本文から写した。語句は通知の本文に従う。）
+
+# 関門 TQ 役 2（反例探索）の報告
+
+## 申告
+- 文脈について：システムがこの文脈に CLAUDE.md（プロジェクトの指示、§1 の A1・規約 T・ε_∞・関門 F2 の後注を含む）とユーザーの記憶の要約を入れていました。私はそれを読んでいます。その中には、答えに影響しうる内容があります。具体的には、関門 F2 の盲検の要旨（同変トポスの商の読み：α が空間だけに働けばねじれは ±1、χ ↦ χ̄ と組めば W による商に当たり、複素の位相を忘れる）と、規約で符号の置き場が変わるという記録です。ですから、この報告は H から独立した照合ではありません。
+- 読んだファイル：依頼文、`setting.md`、`common_rules.md` の 3 つだけです。計算は /tmp/tq_role2/ の中で行いました。
+
+## 結論
+試した範囲では、H を実質的に崩す構成は見つかりませんでした。ただし次の 3 つの弱点が見つかりました。
+
+1. **H2 の文面**：「(D_U, W) のユニタリ同値類」が χ の添字を保つ同値かどうかで、H2 の真偽が変わります（候補 C3）。
+2. **H1 の文面**：「どの自然な実現も」は、対象を 1 つ選ぶ実現（単位対象など）で文字どおりには崩れます。ただしこれは、選び方を入力に入れたからです（候補 C2）。
+3. **H3 の η 不変量**：η は α を忘れません。忘れるのは、軌道 {χ, χ̄} で和を取ったときだけです（候補 C4）。
+
+## 候補ごとの結果
+
+### C1. 反転 [S¹/σ] と同変平坦直線束（σ は鏡映と χ ↦ χ̄ を組んだもの）
+- 構成：成分 χ ごとに、[0, L] の両端を e^{iα_χ} で貼った平坦束を置き、σ は u ↦ L − u と χ ↦ χ̄ の組で働かせます。
+- 入力：設定の W だけです。
+- 結果：鏡映で引き戻すとホロノミーは共役になります。このため、同変構造があることは e^{iα_χ̄} = e^{−iα_χ} と同値で、W の条件そのものです。複素の χ では、{χ, χ̄} の上の同変束は片方の成分の束と同じものになり、α_χ は自由に残ります。
+- 確信度：高（証明）。
+- 判定：H1 を崩せません。それを超える制約は出ませんでした。
+
+### C2. 実の χ でのオービフォルドの符号（課題 (b) を狙ったもの）
+- 構成：実の χ では σ は 1 つの円の鏡映になり、固定点は u = 0（貼り合わせの点）と u = L/2 の 2 つです。基本群は無限二面体群 ℤ/2 * ℤ/2 になります。平坦な同変直線束は、2 つの固定点での符号 (ε₀, ε₁) で決まり、e^{iα} = ε₀ε₁ です。4 通りとも存在し、α = 0 と α = π のどちらも実現します。
+- 試した「自然な」選び方は 3 つです。
+  - (i) 単位対象 O_X に標準の同変構造を付ける（ε₀ = ε₁ = 1）：α = 0 になり、実の χ では A1 と一致します。しかし同じ規則は複素の χ でも α = 0 を与え、A1 と食い違います。実の χ での一致は、A1 の値がたまたま 1 だからです。
+  - (ii) 両方の固定点に同じ χ(−1) を置く：α = 0 になります。
+  - (iii) 貼り合わせの点だけに χ(−1) を置く（ε₀ = (−1)^a、ε₁ = 1）：e^{iα} = (−1)^a になり、奇の実の χ では A1（𝔀 = 1）と食い違います。
+- 入力：符号の選び方そのものです。これは選ばれる 1 ビットと同じ情報です。
+- 結果：R1 の構造だけでは 2 つの固定点が区別されず、ビットは決まりません。どの自然な選び方も「入れて読み替えた」ものになります。
+- 確信度：高（証明）。
+- 判定：(b) は成り立ちません。H1 は文字どおりには (i) で崩れます（W を超える制約 α ≡ 0 が出る）。ただし原因は、R1 が「どの対象か」を決めていないところに対象を入力として入れたことです。H1 の文面を「同変構造それ自体が課す制約」に絞ることを勧めます。
+
+### C3. χ の添字つきの不変量（課題 (c) を狙ったもの）
+- 構成：R1 の商の成分 {χ, χ̄} ごとに、D² のスペクトル {((α_χ + 2πn)/L)²}_n を取ります。D² は W と可換なので商に降ります。この不変量は cos α_χ を保ち、軌道ごとの非順序対 {α_χ, −α_χ} を運びます。
+- 結果は、「ユニタリ同値類」の読み方で分かれます。
+  - 添字を忘れたユニタリ同値（(D_U, W) の抽象的な同値）の場合：軌道どうしで α を入れ替えると、(D_U, W) はユニタリ同値のままですが、この不変量では区別されます。つまり、H2 は文字どおりには崩れます。
+  - χ の分解を保つ同値の場合：R0 は成分ごとのスペクトルで α_χ を完全に決めるので、H2 は恒真になり、崩せません。
+- 確信度：高（証明）。
+- 判定：実質的な反例ではありませんが、H2 の文面を「χ の分解を保つ同値」と明記しないと偽になります。
+
+### C4. η 不変量（H3 の検査）
+- 計算：1 つの成分では、D_U のスペクトルは (α + 2πn)/L です。フルヴィッツのゼータ ζ(0, q) = 1/2 − q を使うと、α ∈ (0, 2π) で η(α) = 1 − α/π となり、α に連続に依存します。軌道 {χ, χ̄} で和を取ると η(α) + η(−α) = 0 で、W の反交換と合います。
+- 確信度：高（解析計算。数値では確かめていません。mpmath が入っていなかったため）。
+- 判定：同変束の位相的な同型類としては α を忘れます。しかし平坦束の η や、成分ごとの η は α を保ちます。H3 の「η 不変量の類」が「軌道の和」か「平坦でない同型類」を指すと明記しないと、H3 は崩れます。どちらの量も R0 のスペクトルから決まるので、H2 は崩れません。
+
+### C5. 無限素点の符号の商 [ℝ^×/⟨−1⟩] とフーリエ変換（課題 (a) を狙ったもの）
+- 構成：σ を x ↦ −x とします。χ の成分の同変対象は偶奇 a の関数の部分空間です。加法のフーリエ変換 F（規約 T で ψ_∞(x) = e^{−2πix}）は F² = σ を満たし、最低次のエルミート関数 x^a e^{−πx²} に (−i)^a で働きます。
+- 入力：
+  - 加法の構造とフーリエ変換：設定の X にはないもので、外から足したものです。
+  - 規約 T：逆の規約では値が i^a になります。
+  - 最低次の試験関数：s = 1/2 での評価の選び方に当たります。
+- 詰まり：
+  - Z/2 の同変性が決めるのは F の固有値の 2 乗 (−1)^a = χ(−1) だけです。固有値そのものは ±(−i)^a のどちらでもよく、h_a と h_{a+2} で符号が逆になります。値を (−i)^a に絞るのは、最低次の試験関数を選ぶという入力です。
+  - 出るのは ε_∞ だけで、𝔀 = ε_∞ ∏ ε_p ではありません。α_χ との結びつけ（「重なり ＝ フーリエの固有値の位相」）も規則として足すことになります。
+- 確信度：高（証明と既知の計算。エルミート関数の固有値は数値でも確かめました）。
+- 判定：(a) は条件つきで、ε_∞ についてだけ成り立ちます。H1 は崩せません（α_χ に制約が及ばないため）。
+
+### C6. 大域のフーリエ変換 F から作る対合（課題 (a) の本命）
+- 構成：F は χ の成分を χ̄ の成分へ送り、標準ベクトルについて c_χ = τ(χ)/√N を掛けます（規約 T のもとで）。F² は χ の成分に c_χ c_χ̄ = χ(−1) で働くので、奇の χ では対合になりません。W² = 1 にする正規化 W' = λF の条件は λ_χ λ_χ̄ = χ(−1) だけです。λ = i^{−a} で A1 の 𝔀 になり、λ = i^{a} でも条件は満たされます。
+- 計算（数値。証明ではありません）：法 3〜60 の原始指標 661 個で、|τ(χ)τ(χ̄) − χ(−1)N| の最大は 1.9e-12 でした。2 通りの λ の両方で、全指標が対合の条件を満たしました（1322/1322）。実の指標 39 個すべてで τ/√N = i^a でした。
+- 詰まり：
+  - λ_χ λ_χ̄ = χ(−1) が許す自由は、α_{χ̄} = −α_χ の自由と同じ大きさです。このため、A1 の値（λ = i^{−a}）は選択になります。
+  - 実の χ では、λ² = (−1)^a から e^{iα} = λ · i^a ∈ {±1} となり、1 ビットは選ばれません。しかもこの計算は c_χ = i^a、つまりガウスの符号の定理を入力に使っています。
+- 確信度：高（証明。数値は確認）。
+- 判定：H1・H3 と合い、崩せません。むしろ A1 の因子 i^{−a} は「W² = 1」と「規約」の選択だ、という見方を裏づけます。
+
+### C7. 関数体 F_q(t)（H4）
+- 記憶による結果：
+  - q が偶数なら −1 = 1 で、C5 の符号の商は自明になります。
+  - ∞ が分岐する指標では、ε_∞ は F_q の上のガウス和になり、4 乗根ではありません。
+  - C1〜C4、C6 の議論は算術を使わない形式の議論なので、同じ形で通ります。
+- 確信度：中（記憶と推測。計算はしていません）。
+- 判定：H4 は崩せません。ただし C5 の出力（ε_∞ の形）は ℚ と F_q(t) で違います。これは H1〜H3 の外の話です。
+
+## 確かめられなかったこと
+- η の数値は計算していません（mpmath が入っていなかったため。解析の式だけです）。
+- 関数体の主張は記憶によるもので、計算していません。
+- 文献照合はしていません（役 2 ではウェブを使えません）。
+
+## 実施の記録
+- ツールの使用：Read 3 回、Bash 4 回。
+- 読んだ範囲：上の 3 ファイルの全文。
+- 時刻：開始 2026-12-11 20:13:39 JST、終了 20:14:03 JST（date で取得）。この間隔は、計算を走らせた区間だけを表しています。考察には、これより前と後の時間も使いました。
+- スクリプト：/tmp/tq_role2/chk.py
+
+
+## §6 records/gate_TQ/outputs/role3_control.md（全文）
+
+（構築側が通知の本文から写した。語句は通知の本文に従う。表の中の縦棒 | は \| と書いた。）
+
+# 関門 TQ 役 3（対照群）の報告
+
+結論から書きます。H1〜H3 は、ℚ でも F_q(t) でも Beurling でも同じ形で成り立つか、同じ形で崩れるかのどちらかです。どれも ℚ に固有の算術の内容を持ちません。ℚ に固有なのは H の外にある量で、無限素点の局所定数 ε_∞ が偶奇 a だけで決まる 2 値 (−i)^a になること（Hartley の因子）だけです。
+
+## 申告
+- システムが私の文脈に CLAUDE.md の全文とユーザーの記憶を入れていました。CLAUDE.md には、答えに影響しうる内容があり、それを見ています。
+  - 「ε_∞ = Hartley の因子」は ℚ に固有だという先行の結論（q ≤ 27 の範囲で全指標が一致するのは q = 3 だけ）。
+  - 関数体では U_N = I ⇒ N ∣ 24 が成り立たないという記述。
+  - 同変トポスの商の読みについての先行の整理（関門 F2）。
+
+  以下の計算と判断は、依頼文・setting.md・common_rules.md に沿って自分で行いました。ただし、先の内容を知った上での作業なので、完全な盲検ではありません。
+
+## 1. F_q(t) の場合（計算ファイル：/tmp/tq_role3/ff.py、/tmp/tq_role3/summ.py、/tmp/tq_role3/summ.log）
+
+**実装した内容**
+- 法 m は F_q[t] のモニック多項式（次数 d ≤ 3、q^d ≤ 400）です。各 q と d について t^d、既約多項式、平方因子のない積を取りました。
+- 原始指標は全部列挙しました。
+- ガウス和は τ(χ) = Σ_a χ(a) ψ(res_∞(a/m)) と定めました。ψ は F_q のトレースを通した加法指標です。
+- L(u, χ) は、モニック多項式についての和から係数を直接計算しました。
+  - 偶の指標（F_q^* の上で自明）では (1−u) を除きます。
+  - 関数等式 P(u) = ε (√q u)^deg P̄(1/(qu)) は全係数で照合しました。ε は大域のルート数です。
+
+**結果**（数値で、証明ではありません）
+
+| q | q mod 4 | 原始指標の数 | ε_∞ の相異なる値の数 |
+|---|---|---|---|
+| 3 | 3 | 58 | 2 |
+| 5 | 1 | 284 | 3 |
+| 7 | 3 | 946 | 6 |
+| 9 | 1 | 206 | 4 |
+| 13 | 1 | 454 | 11 |
+
+- (a) 次の分解が全例で成り立ちました。
+  - 奇の指標：ε(χ) = ε_∞(χ) · τ(χ)/q^{d/2}、ε_∞ = conj(g(χ|_{F_q^*}))/√q。g は F_q のガウス和です。
+  - 偶の指標：ε_∞ = 1。
+
+  ℚ の 𝔀 = (−i)^a · τ/√N に当たるのは大域のルート数 ε です。確信度：高（数値、これらの規約のもとで）。規約を変えたときの形は確かめていません。
+- (b) ε(χ̄) = conj ε(χ) が成り立ちます。L(u, χ̄) の係数は L(u, χ) の係数の共役で、ε はその最高次の係数を q^{deg/2} で割ったものなので、ここから直ちに出ます。A1 の類似が W との両立の条件を満たすことは、ℚ と同じです。確信度：高（証明）。
+- (c) ε_∞ は偶奇の 1 ビットでは決まりません。決めるのは、χ を定数 F_q^* に制限した指標（q−1 通り）で、値は F_q のガウス和です（上の表）。χ(−1) では決まりません。q ≡ 1 (mod 4) では、∞ で分岐する実の χ でも χ(−1) = +1 になります。ℚ で「a（χ(−1)）が ∞ の分岐を決め、ε_∞ が 2 値」となるのは、ℚ（ℝ^* の符号）に固有です。確信度：高（数値と構造）。
+- (d) 実の指標（2 次の指標）と 1 ビット：
+  - 大域のルート数は、試した全例で +1 でした。一般には超楕円曲線のゼータの関数等式（Weil）から出ます。これは記憶によるもので、確信度は高です。ℚ のガウスの符号 𝔀 = 1 と並行しています。
+  - q ≡ 3 (mod 4)（q = 3, 7）：奇の実の χ で ε_∞ = −i、有限素点の積 = i でした。ℚ の (−i, i) と同じ型です。1 ビット（大域 +1）は ε_∞ から切り離されています。
+  - q ≡ 1 (mod 4)（q = 5, 9, 13）：実の χ ではすべて ε_∞ = 1、有限素点の積 = 1 でした。ε_∞ も ±1 の中に入りますが、ビットは自明に +1 で、内容のある結びつきではありません。
+  - どちらの場合も、反転の固定点のビット（α ∈ {0, π}）は A1 の類似で一律に +1（α = 0）になり、ε_∞ を運びません。確信度：中〜高（数値と記憶）。
+- (e) R1 の同型類の水準の不変量が覚える情報は、ℚ と F_q(t) で同じ形です。不変量は添字集合とその上の対合 χ ↦ χ̄ だけで決まり、算術は位相 α_χ の値を通してしか入りません。確信度：高（構造からの推論）。
+
+## 2. Beurling の一般化素数の場合（推論、確信度：高）
+- 加法の構造と剰余環 ℤ/N がないので、次のものがどれも定義できません。
+  - 法 N の指標、原始性、導手
+  - 加法指標とガウス和 τ
+  - 𝔀、ε_∞、ε_p
+  - 関数等式（一般化ゼータは、一般には解析接続も関数等式も持ちません）
+- A1 と R0 の「残り = ε_∞ の側」という文は意味を失います。
+- 意味が残るのは、指標を生成元 p_i の自由アーベル群のユニタリ指標（またはその有限位数のもの）に替え、対合を複素共役にした場合です。このとき H、D、W、U、W との両立の条件 α_{χ̄} = −α_χ、R0、R1 はそのまま立ちます。実の指標（±1 値）も存在します。
+- H1〜H3 は「対合つきの添字集合の上の文」としてそのまま成り立ちます。H1 は、決めるべき A1 の値がないので空虚に真です。
+- log p_i の稠密性は、どの文にも使われていません。H1〜H3 は「稠密性」の文ですらなく、形式だけの文です。
+
+## 3. H1〜H3 そのものについての注意（3 つの場合に共通、ℚ に固有ではない）
+- **H3 は「同型類」の意味しだいです。** 平坦束（局所系）の同型類なら、複素の χ でもホロノミー e^{iα_χ} を覚えます。忘れるのは位相的な束の類だけです。確信度：高（証明）。
+- **η 不変量も同様です。** 1 つの円周の上の D（境界条件 e^{iα}）では、Hurwitz の ζ(0, a) = 1/2 − a から η = 1 − α/π（0 < α < 2π）で、α を覚えます。確信度：高（標準の計算）。一方、W と両立する全体では W D W⁻¹ = −D からスペクトルが対称になり、η = 0 です。商の側で数えるか全体で数えるかで答えが変わります。
+- これらの注意は算術を含まないので、F_q(t) でも Beurling でも同じ形で効きます。
+
+## 結論
+- **H4 は成り立ちます。** H1〜H3 は ℚ、F_q(t)、Beurling で同じ形の文です。Beurling では A1 が意味を失い、H1 は空虚に真になります。H1〜H3 に ℚ に固有の算術の内容はありません。確信度：高。
+- **ℚ に固有なのは H の外にある部分です。** ε_∞ = (−i)^a が偶奇 a だけで決まる 2 値になることです。F_q(t) では、ε_∞ は定数への制限の F_q ガウス和で、q = 13 では 11 通りの値を取りました。
+- **実の指標の大域符号 +1 は ℚ に固有ではありません。** F_q(t) でも成り立ちます（ℚ ではガウス、F_q(t) では Weil）。
+- **ε_∞ と 1 ビットの関係：** q ≡ 3 (mod 4) は ℚ と同じく切り離されていて、q ≡ 1 (mod 4) では両方とも自明に 1 です。
+- **H3 の主張そのものは、同型類の取り方しだいで偽になりえます**（平坦束と η 不変量の扱い）。これは 3 つの場合に共通です。
+
+## 確かめられなかったこと
+- q^d > 400 の法（q = 9, 13 では d ≤ 2 まで）。
+- ψ の符号の規約を変えたときの ε_∞ の形。
+- Beurling の系での実際の数値計算（定義できないため行っていません）。
+- 文献は照合していません。言及はすべて記憶によります。
+
+## 記録
+- ツールの呼び出し：Read 3 回、Write 1 回、Bash 5 回。
+- 読んだ範囲：prompt_role3.md、setting.md、common_rules.md の全文。これ以外は読んでいません（文脈に入っていた CLAUDE.md は申告のとおり）。
+- 開始 2026-12-11 20:12:59、終了 2026-12-11 20:14:32（date コマンドの値）。
+
+
+## §6 records/gate_TQ/outputs/role4_numerics.md（全文）
+
+（構築側が通知の本文から写した。語句は通知の本文に従う。表の中の縦棒 | は \| と書いた。）
+
+# 関門 TQ・役 4（数値）の報告
+
+## 0. 申告
+- システムが私の文脈に CLAUDE.md（このプロジェクトのもの）とユーザーの記憶を入れていました。中には、A1、規約 T、𝔀 の因数分解、同変トポスの商の読みの経緯（関門 F2・TD、「保留」の決定）など、答えに影響しうる内容があります。私はこれを見ています。計算は依頼文と setting.md・common_rules.md の定義だけで組みました。ただし、問いの背景（R1 の読みが保留中であること）を知ったうえで計算しているので、完全な盲検ではありません。
+- **数値の確認は証明ではありません。** 以下の「計算」は、浮動小数点の数値か、閉じた式の評価です。
+
+## 1. 𝔀(χ) と W との両立（計算）
+- 法 N ≤ 30 の原始指標は 168 個で、そのうち実の指標は 20 個です。{χ, χ̄} の軌道は 94 個で、うち複素の軌道が 74 個です。N ごとの個数は 1:1, 3:1, 4:1, 5:3, 7:5, 8:2, 9:4, 11:9, 12:1, 13:11, 15:3, 16:4, 17:15, 19:17, 20:3, 21:5, 23:21, 24:2, 25:16, 27:12, 28:5, 29:27 です。N ≡ 2 (mod 4)（N = 2, 6, 10, …, 30）では 0 個です。
+- 退化の場合：
+  - N = 1：自明な指標は原始的です。τ = 1、𝔀 = 1。
+  - N = 2：原始指標はありません。
+  - N = 4：奇の実の指標が 1 つで、τ = 2i、𝔀 = 1。
+  - 最小の素数法 N = 3：奇の実の指標で、𝔀 = 1。
+- 168 個すべてで次を確かめました（確信度：高、数値）。
+  - ||𝔀| − 1| ≤ 1.0e−14
+  - |𝔀(χ̄) − 𝔀(χ)の共役| ≤ 1.3e−14（A1 は W と両立する）
+  - 実の 20 個で |𝔀 − 1| ≤ 3.4e−15
+- 複素の χ では、𝔀 は ±1 にどれも近づきません。min |𝔀 − 1| = 0.092、min |𝔀 + 1| = 0.066 です。したがって **U_A1 では、複素の軌道に D_U の核がありません。**
+
+## 2. 4 つの U の設定
+- U_A1 = 𝔀(χ)
+- U_1 = 1
+- U_flip：U_A1 のうち実の χ の値だけを −1 にしたもの
+- U_rand：複素の軌道では α 一様乱数と −α の組。実の χ では ±1 の乱数（seed 20261211）で、20 個中 7 個が −1 になった
+- 4 つとも α_{χ̄} = −α_χ を満たします。
+
+## 3. 量の定義（規約）
+L = 2π と置き、θ_χ = {α_χ/2π} ∈ [0, 1) とします。
+
+**R0 の量**
+- spec：P_χ 上の spec D_U = θ_χ + ℤ。χ のラベルを保つ場合は χ ごとに、ラベルを保たない場合は軌道ごとに min(θ, 1−θ) を取ります。
+- 核：θ = 0 のときだけ核があります。
+- |D_U| の最小値：min(θ, 1−θ)。
+- ラベルを入れ替えるユニタリ V（(Vf)_χ = f_χ̄）は W と可換で、θ を −θ に移します。そのため、ラベルを保たない同値類では θ は ±θ までしか決まりません（証明、確信度：高）。
+
+**R1 の同型類の水準の量**（X, σ は設定で決まっていないので、私が選んだ模型です）
+- X は軌道ごとの円、σ は u ↦ L−u と χ ↔ χ̄ の組です。
+- 位相的な同変線束：
+  - 複素の軌道では作用が自由で、商は円 1 つになり、線束は自明です。
+  - 実の χ では固定点が u = L/2 と u = 0~L の 2 つあり、そこでの σ の符号は (+1, e^{iα}) です。
+- 平坦な同変束：向きを定めない商の円のホロノミーで、θ は ±θ まで決まります。
+- 次数つきの指数：W を次数として dim ker(W=+1) − dim ker(W=−1) を軌道ごとに取ります。
+  - 複素の軌道：常に 0（核があるときは W が 2 成分を入れ替えるので固有値は ±1）。
+  - 実の χ：θ = 0 なら 1、θ = 1/2 なら 0。
+- η(0)：核を除いた η(0) で、θ ∈ (0, 1) なら 1 − 2θ、θ = 0 なら 0。ξ = (η + dim ker)/2 とし、mod 1 で取ります。
+
+## 4. 区別の表
+D は区別する、= は区別しない、の意味です。
+
+| 量 | A1/1 | A1/flip | A1/rand | 1/flip | 1/rand | flip/rand |
+|---|---|---|---|---|---|---|
+| R0：χ ごとの spec（ラベルあり） | D | D | D | D | D | D |
+| R0：核（ラベルあり） | D | D | D | D | D | D |
+| R0：\|D_U\| の最小値 | D | D | D | D | D | D |
+| R0：軌道ごとの spec（ラベルなし、±θ） | D | D | D | D | D | D |
+| R1：平坦な同変束（ホロノミー、±θ まで） | D | D | D | D | D | D |
+| R1：位相的な同変線束 | **=** | D | D | D | D | D |
+| R1：次数つきの指数 | **=** | D | D | D | D | D |
+| R1：χ ごとの ξ mod 1（ラベルあり） | D | D | D | D | D | D |
+| R1：軌道の η の和 | = | = | = | = | = | = |
+| R1：軌道の ξ mod 1 | **=** | D | D | D | D | D |
+
+複素の軌道と実の χ に分けて、4 つの U の間に何通りの類があるかを数えました。
+
+| 量 | 複素の軌道 74 個 | 実の χ 20 個 |
+|---|---|---|
+| 位相的な同変線束 | 1 類 | 3 類 |
+| 次数つきの指数 | 1 類 | 3 類 |
+| 軌道の ξ mod 1 | 1 類 | 3 類 |
+| 軌道の η の和 | 1 類 | 1 類 |
+| 平坦なホロノミー・軌道の spec | 3 類 | 3 類 |
+
+- 実の χ で 3 類になるのは、A1 = 1、flip、rand の 3 通りだからです。複素の軌道で 3 類になるのは、A1 = flip、1、rand の 3 通りだからです。
+- 「同型類の水準」の 3 つの量で区別されるのは、実の ±1 のビットが違う組だけでした。U_A1 と U_1 は実の χ でともに 1 なので、この 3 つの量では一致します。
+
+## 5. コードの要点（/tmp/tq_role4/）
+- tq.py：指標を素冪ごとに作り、CRT で合成します。
+  - 奇素冪は原始根、2^e は −1 と 5 で生成します。
+  - 原始性は、各真の約数 d について、x ≡ 1 (mod d) で χ(x) ≠ 1 となる x があるかで判定します。
+  - τ と 𝔀 は定義どおりに計算します。
+- inv.py：上の各量を閉じた式で計算します。
+- grid2.py・grid4.py：独立の確かめです。
+  - 中心差分の D に、ねじれた周期境界をつけて離散化しました。W は格子の反転で、端の点にねじれを掛けます。
+  - 格子の点数 M は、θ = 1/2 のとき 100、それ以外は 101 にしました。偶奇を間違えると、二重化（doubler）の偽の零固有値が出ます。最初の試行では M = 101 に固定したため、26 件の不一致が出ました。原因は偽の零固有値なので、これは反例ではありません。
+  - 結果：|W D W⁻¹ + D|, |W² − 1| ≤ 1.6e−13。次数つきの指数は 376 件すべてで、閉じた式と一致しました。予測した低い固有値 sin(h(θ+k))/h との差は 5.8e−15 以下でした。
+- η の確かめ：exp(−t|λ|) で正則化し（t = 1e−3、2×10⁵ 項）、閉じた式 1 − 2θ との差は 1.4e−8 以下でした。差はほぼ O(t²) の打ち切りから来ます。
+
+## 6. 誤差の見積もり
+- 𝔀 は O(N·ε_mach) で、1e−14 程度です。θ = 0 の判定の閾値 1e−12 に対して、複素の χ の 𝔀 は 1 から 0.09 以上離れています。したがって、核の有無の判定が丸めで変わる余地はありません（確信度：高）。
+
+## 7. 所見
+
+**H2：支持（私の模型の範囲で。確信度：中、計算と初等的な議論）**
+- 計算した R1 の量は、どれも R0 の (D_U, W) から決まる関数でした。spec、核、核の上の W の符号、spectral な η がこれに当たります。
+- χ のラベルを保つ R0 の同値類は、α_χ をすべて決めます。そのため、H2 の主張はこの模型ではほぼ自明に成り立ちます。
+- ラベルを保たない同値類では、R0 は ±α までしか決めません。平坦な R1 の量も同じく ±α までです。
+- 別の X や σ を取った場合は確かめていません。
+
+**H3：条件つきで支持（確信度：中）**
+- 位相的な同変線束の類、次数つきの指数、軌道の ξ mod 1 は、複素の χ で α_χ を忘れます。実の χ では ±1 の 1 ビットだけが残ります。とくにこの 3 つの量は、U_A1 と U_1 を区別しません。
+- ただし、**平坦な（接続つきの）同変束の同型類は ±α_χ を保ちます。** これは H3 の「束の同型類」を平坦な束と読めば、H3 を崩す例になります。H3 が成り立つのは、位相的・K 理論的な類と指数の水準に限ってです。
+- η についても同様です。χ ごとのラベルつきの ξ mod 1 は θ を決めますが、軌道で和を取ると忘れます。
+- 実の χ の 1 ビットは、R0 の spec でも見えます（θ = 0 か 1/2 か）。
+
+**H1・H4：判定なし**
+- この役では計算していません。対照群（F_q(t)）も確かめていません。
+
+**A1 の値について（確信度：高、数値）**
+- 4 つの U は、R1 の同型類の水準の量で次のように分かれました：{A1, 1}、{flip}、{rand}。
+- これらの量は、A1 の複素の値に触れていません。A1 の実の値（すべて 1）は、R0 と R1 のどちらでも見えます。
+
+## 8. 記録
+- ツールの使用：Read 3 回、Bash 8 回。
+- 読んだ範囲：依頼文 prompt_role4.md、setting.md、common_rules.md の全文。
+- 開始 2026-12-11 20:12:35 JST、終了 20:14:22 JST。
+
+
+## §6 records/gate_TQ/outputs/role5_literature.md（全文）
+
+（構築側が通知の本文から写した。語句は通知の本文に従う。表の中の縦棒 | は \| と書いた。）
+
+# 関門 TQ・役 5（文献）報告
+
+## 0. 申告（共通の決まりによる）
+- 私の文脈には、システムが入れた CLAUDE.md とユーザーの記憶が入っていました。読み取った内容のうち、答えに影響しうるものは次のとおりです。
+  - CLAUDE.md §1 の後注に、関門 F2 の盲検の結論がありました。要旨は「同変トポスの商の読みでは、α が空間だけに働けばねじれは ±1 に限られる。χ ↦ χ̄ と組めば W による商になり、同型類は複素の位相を忘れる」です。
+  - §2 に、Connes–Consani arXiv:2609.00299 との照合の経緯がありました。
+- この結論は H1〜H3 とほぼ同じ内容です。下の判定は文献と自分の計算から書きましたが、この文脈から独立しているとは言えません。
+- 入力として読んだのは、依頼文、`setting.md`、`common_rules.md` の 3 ファイルだけです。ほかのローカルファイルと git は使っていません。
+
+## 1. Connes–Consani, arXiv:2609.00299 の要約
+
+- 題：The Absolute Twistor Line and the Geometry of Spec Z̄（A. Connes, C. Consani）
+- 出典：[arXiv PDF](https://arxiv.org/pdf/2609.00299)。WebSearch で見つけ、WebFetch で 2 回読みました。
+
+**読めた範囲**
+- 読んだのは WebFetch が保存していた写し（取得日 2026-09-23）で、要旨、第 1〜7 節（2.1、2.2、7.1、7.2 を含む）、参考文献 [1]〜[13] です。欠けている節はないと WebFetch は報告しました。
+- ただし本文は WebFetch の小さいモデルを通して読んだもので、私が原文を一行ずつ読んだわけではありません。確信度は「中」です。
+- arXiv の abs ページは許可リストの外にあり、取得できませんでした。
+
+**(a) 商は何に対して取るか**
+- 商は同変トポス [X/⟨α⟩] です（定義 4.1、式 (13)）。
+- X は F_{1²} の上の射影直線 P¹_{F_{1²}} に、虚数単位 J を加えて豊かにした構造層を載せたものです（第 3 節）。
+- α は閉点 + と − を入れ替え、生成点 η を固定します。生成点の座標の上では α*(T) = εT⁻¹、α*(J) = εJ と働きます。
+- 生成点の安定化群は ℤ/2 で、商は orbifold 型になります。
+- 複素点の上では、P¹(ℂ) の 2 つの写しの和を α で割ります（第 5 節）。
+- 確かめられなかったこと：α² = id を明示的に確かめた箇所は見つかりませんでした。
+- Dirichlet 指標の空間や L²([0, L]) の直和、つまり今回の設定の X に当たるものの上で商を取ってはいません。
+
+**(b) 符号 ε はどこに入り、何を決めるか**
+- ε は F_{1²} = F_1[{0, 1, ε : ε² = 1}] の標準の符号です（式 (4)）。可換環に写すときは ε ↦ −1 と固定されます。
+- ε が決めるものは次のとおりです。
+  - J² = ε
+  - ねじれた貼り合わせ J₋ = εJ と、α*(T) = εT⁻¹
+  - 点の数（命題 3.2：ℝ 上には点がなく、√−1 を含む体では 2 つの写し、標数 2 では 1 つ）
+  - 定理 5.1 の実構造 z ↦ −1/z̄（固定点のない反正則の対合）の符号
+  - 第 7.2 節で Frobenius を奇数の n に制限すること
+- ε は指標ごとに選ぶ量ではありません。構成全体で 1 つの普遍的な符号です。
+- 降下データとして、ε の外に U(1) に値を取る位相や余輪体を選ぶ箇所はありませんでした（確信度：中。読めた範囲で）。
+
+**(c) 境界条件の位相・ルート数・ガウス和・局所定数は出てくるか**
+- 境界条件・位相、自己共役拡張、ルート数、ガウス和は出てきません。
+- Deligne・Langlands の意味の ε 因子も出てきません。記号 ε は F_{1²} の符号だけを指しています。
+- 局所因子については、序論の末尾と文献 [8] で、pericyclic 圏と λ 演算を幾何的 L 関数の局所因子に結びつけると述べているだけで、計算はしていません。
+- Dirichlet 指標は、第 7.2 節で法 4 の非自明な指標に触れているだけです（命題 7.5：z^n と −1/z^n の分かれ方が n mod 4 で決まる）。著者はこれを類比として書いています。
+- 第 3〜5 節には算術の入力がありません。ℂ、複素共役、Gal(ℂ/ℝ) だけで組み立てられています。
+- 関数体での類似は論じていません。
+
+## 2. 標準的な結果（H1〜H3 に答えを持つもの）
+
+| 結果 | 内容 | 記憶／確認 | 確信度 |
+|---|---|---|---|
+| 群コホモロジー | H¹(ℤ/2, U(1)) は、自明な作用なら Hom(ℤ/2, U(1)) = {±1}、複素共役で働くなら U(1)/{z·z̄ … } の計算で ℤ/2 になる。どちらでも離散で、連続な位相は残らない。 | 記憶 | 高 |
+| 同変直線束 | 不動点での繊維には安定化群 ℤ/2 の指標（±1）が乗り、これが同変 Pic の離散不変量になる。自由な軌道の上の降下データは、ゲージを取り直すと自明にできる。 | 記憶 | 高 |
+| Real／Quaternionic 束 | Atiyah の KR 理論（1966）、Dupont の Quaternionic K、Kahn による Real 直線束の分類 H²_{ℤ/2}(X; ℤ(1))。点の上では Real 直線束は 1 つだけで、Quaternionic な直線束はない（Quaternionic は偶数の階数が要る）。(ℂP¹, 対蹠写像) の上では、ℂ² の Quaternionic 構造 j（j² = −1）から入る。CC の z ↦ −1/z̄ はこの型。 | 記憶。CC 側の定理 5.1 の記述だけは確認 | 高（記憶の部分） |
+| 自己共役拡張と対称性 | Ibort–Lledó–Pérez-Pardo, *On self-adjoint extensions and symmetries in QM*（[arXiv:1402.5537](https://www.arxiv.org/abs/1402.5537)）。G 不変な拡張になる条件は、境界のユニタリ U と境界の表現 V が交換すること（V が traceable のとき）。課されるのは交換の条件だけで、U の値を一つに決めはしない。 | 要旨は確認。反ユニタリの場合と、条件が必要条件かどうかは未確認 | 中 |
+| 円の上の D の η・ρ 不変量 | 境界条件 f(L) = e^{iα} f(0) の D = −i d/du では、固有値は (α + 2πk)/L、η(0) = 1 − α/π（0 < α < 2π）。APS の ρ 不変量（mod ℤ）は平らな束のホロノミー α/2π を見分ける。スペクトル流は α が一周すると 1。 | 記憶。固有値と η は自分で手計算 | 高 |
+| 位相的な束の同型類 | 円や区間の上の U(1) 束は位相的には自明（c₁ = 0）で、ホロノミーを忘れる。平らな束の同型類はホロノミー U(1) を保つ。 | 記憶 | 高 |
+
+**補足の計算（自分の証明。文献ではない）**
+
+実現の一例として、X = ⊔_χ [0, L]、σ(χ, u) = (χ̄, L − u) と置き、自明な直線束の σ 同変構造を見ます。
+- χ ≠ χ̄ の組では、余輪体の条件 φ ∘ σ*φ = id は、χ̄ 側の位相を χ 側の位相の逆に縛るだけです。積の形の条件は α_{χ̄} = −α_χ と同じ形になります。α_χ そのものはゲージで消せるので、同型類は α_χ を忘れます。
+- 実の χ では、u = L/2 が不動点で、その繊維に ±1 の 1 ビットが残ります。
+- 一方、R0 の側で直接計算すると、実の χ では α = −α から α ∈ {0, π} になります。この 1 ビットはスペクトルで見分けられます。α = 0 なら 0 が固有値になり、α = π ならなりません。
+- 確信度：高（証明）。ただし、降下データの位相を境界条件の位相と同一視するのは私の読みで、この同一視は設定には書かれていません。
+
+## 3. H1〜H4 の判定表
+
+| 仮説 | 文献の判定 | 根拠と確信度 |
+|---|---|---|
+| **H1** | 支持（間接） | 同変構造・降下データの標準論（記憶、高）と ILP（要旨確認、中）が課すのは両立・交換の条件だけで、α の値を決めない。CC の構成に A1 の値、𝔀(χ)、ε_∞ を決める入力はない（読めた範囲で、中）。CC の ε は普遍の符号で、指標ごとの位相ではない。 |
+| **H2** | 支持（ただし半分は自明） | 実の χ の ±1 は R0 のスペクトルで見える（計算、高）。複素の χ の α_χ は η・ρ 不変量とスペクトルで見えるが、これらは D_U のスペクトル不変量で R0 の側に属する（記憶、高）。R1 の不変量で R0 から決まらないものは、文献でも計算でも見つからなかった。「見つからなかった」は不存在の証明ではない。 |
+| **H3** | 一部を崩す | 束の位相的な同型類と、同変 Pic の離散部分は α_χ を忘れ、実の χ に ±1 だけが残る（記憶・計算、高）。指数も、自己共役な D では 0 で α によらない（記憶、高）。しかし **η 不変量（とその mod ℤ の類である APS の ρ 不変量）は α を連続に覚えている**（η = 1 − α/π、ρ ≡ α/2π mod ℤ。記憶・計算、高）。したがって H3 の「η 不変量の類も α_χ を忘れる」は、そのままでは偽。H3 が正しいのは、η を除くか、「類」を位相的・離散的な同型類に限った場合だけ。η は R0 のスペクトル不変量なので、H2 には反しない。 |
+| **H4** | 何も言わない（形式上は支持） | H1〜H3 の文は、添字集合と対合 χ ↦ χ̄ だけで成り立つ形式の文である（計算、高）。一方、CC の構成は Spec ℤ̄ に 1 つだけある無限素点と F_{1²} の上に立ち、関数体での類似を論じていない（読めた範囲で、中）。F_q(t) には無限素点に ℝ や ℂ の成分がないので、R1 を CC の形で実現したものは関数体にそのまま移らない。文献はどちらとも言っていない。 |
+
+**R0 にない内容が CC の構成にあるか**
+
+- 読めた範囲では、ありません（確信度：中）。A1 の値、ε_∞ = (−i)^a、実の χ の 1 ビットを指標ごとに選ぶものは出てきません。
+- CC にある「1 ビット」は、ε ↦ −1 で固定される普遍の符号です。具体的には実構造の型（固定点のない z ↦ −1/z̄ で、Quaternionic 型）で、指標ごとの選択ではありません。
+- J² = −1（J は i に当たる）と ε_∞ = (−i)^a の間に関係があると思わせる形の類比はあります。ただし論文の中にその計算はなく、これは推測です（確信度：低）。
+
+## 4. 記録
+- ツールの使用回数：Read 3、Bash 2（date）、WebSearch 2、WebFetch 4（うち 1 回は arXiv の abs ページが許可リストの外で失敗）。計 11 回。
+- 読んだ範囲：arXiv:2609.00299 の PDF の全節（WebFetch の要約を通して、保存の写し）と、arXiv:1402.5537 の要旨だけ。ILP の本文、Atiyah、Dupont、Kahn、APS は読んでおらず、記憶によるものです。
+- 開始：Fri Dec 11 20:11:58 JST 2026（最初のファイルを読んだ直後に取った時刻）
+- 終了：Fri Dec 11 20:13:09 JST 2026。この後に報告を書きました。
+
+検索結果の出典：[arXiv:2609.00299 PDF](https://arxiv.org/pdf/2609.00299)、[arXiv:1402.5537](https://www.arxiv.org/abs/1402.5537)、[ILP の PDF](https://pdf.arxiv.org/pdf/1402.5537)、[Springer の DOI ページ](https://link.springer.com/doi/10.1007/s00023-014-0379-4)、[ar5iv 1308.0527](https://ar5iv.labs.arxiv.org/html/1308.0527)
+
+
+## §6 records/gate_TQ/outputs/role6_circularity.md（全文）
+
+（構築側が通知の本文から写した。語句は通知の本文に従う。表の中の縦棒 | は \| と書いた。）
+
+## 0. 申告（文脈の汚染）
+
+- 文脈に CLAUDE.md の全文が入っていて、読みました。答えに影響しうる内容を含んでいます。具体的には §1 の後注にある関門 F2 の結論です。「同変トポスの商は、α が空間だけに働けば ±1（メビウス型）に限られる。χ ↦ χ̄ と組めば W による商に当たり、同型類は複素の位相を忘れる。D は反同変で降りない」という趣旨が書かれていました。以下の論証は自分で組み直しましたが、この結論を見たうえでの照合なので、独立の照合ではありません。
+- ユーザーの記憶（報告の書き方の好み：否定的な結果も正直に書く、確信度を明示する）も文脈にありました。数学の内容には影響していません。
+- 入力として読んだのは、依頼文、`setting.md`、`common_rules.md` だけです。
+
+## 1. 基本の計算（以下すべての土台）
+
+**補題 0**（証明、確信度：高）。σ を (σf)_χ(u) = c_χ·m(u)·f_{π(χ)}(L − u) の形とします（π は χ ↦ χ または χ ↦ χ̄、c_χ は定数、m は成分ごとの関数）。境界での値を代入すると次が出ます。
+- π = id のとき：
+  - m が定数なら、σ が D_U の定義域を保つ ⇔ e^{2iα_χ} = 1。
+  - m が定数でなければ、σ² = 1 から m(u)m(L − u) = 1、定義域を保つことから m(L)² = e^{2iα}。ただしこのとき σDσ⁻¹ = −D − i m′/m となり、σ は D と反可換になりません。
+- π = (χ ↦ χ̄) のとき：σ² = 1 なら c_χ c_{χ̄} = 1。定義域を保つ ⇔ α_χ + α_{χ̄} ≡ 0。定数 c_χ はこの条件に現れません。
+
+**数値**（確信度：高。数値で確かめたもので、証明ではありません）。法 3〜60 の原始指標 661 個を調べました。
+- 実の指標は 𝔀 = 1 で、例外はありませんでした。
+- 複素の指標 622 個は、すべて 𝔀 ∉ {±1} でした。
+- 1 成分の η 不変量は η = 1 − α/π（0 < α < 2π）です。熱核による切断 Σ sign(λ)e^{−t|λ|} で、5 つの α について 4 桁まで一致しました。
+- χ と χ̄ の組で足すと η = 0 になります（α ≠ 0 のとき）。
+
+## 2. 依存表
+
+| 実現 | 主張 | 入力 |
+|---|---|---|
+| (i) σ が空間だけに u ↦ L − u と働く | (i-a) α_χ ∈ {0, π} に制限する。これは R0 の条件より強く、別の制約です。複素の χ では A1 と両立しません。 | 「σ が D_U の定義域を保ち、D と反可換」を要請すること、m を定数とすること。A1 とガウス和は使わない。 |
+| | (i-b) 実の χ の 1 ビット（𝔀 = 1 か −1 か）は決めない。 | なし。1 ビットを決めているのは A1 とガウスの符号の定理。 |
+| | (i-c) 同変の同型類に残る ±1 | 固定点 L/2 での符号 c の選び方。これは W の符号であって α ではない（区間の実現の場合）。 |
+| (ii) σ = W（χ ↦ χ̄ と u ↦ L − u を同時に動かす） | (ii-a) 課される条件は α_{χ̄} = −α_χ だけ。A1 の値は決めない。 | 「χ ↦ χ̄ が同じ空間に働く」という同一視、χ と χ̄ のファイバーの同一視、定義域を保つ要請。 |
+| | (ii-b) 複素の χ について：平坦束（接続つき）の同型類は α_χ を保つ。位相的な束の同型類は α_χ を忘れる。 | 接続を数えるかどうかの選択。 |
+| | (ii-c) 実の χ は (i) に帰着する。区間の実現では残る ±1 は W の符号。円の実現では、2 つの固定点の符号 (ε₀, ε_{L/2}) について、平坦なら ε₀·ε_{L/2} = e^{iα}。 | 固定点での符号の選び方、X を区間とするか円とするか。 |
+| (iii) 端点の降下：X = K̂ × {0, L}、σ が 0 と L を入れ替え、境界条件を降下データ φ(L) = e^{iα}, φ(0) = e^{−iα} とする（筆者が自然と考える実現） | (iii-a) コサイクル条件は任意の α で成り立つ。条件は何も課さない（W との両立さえ課さない）。 | 境界条件を降下データと同一視すること。 |
+| | (iii-b) 各点ごとに U(1) のゲージを許すと同型類は α を忘れ、実の χ でもビットは残らない（固定点がないため）。D に平行なゲージ（g₀ = g_L）に制限すると α を保つが、それは R0 のデータそのもの。 | ゲージ群の選択。 |
+| (iii′) (ii) または (iii) に、ガウス和を降下の定数として入れる（フーリエ/Hartley の絡み作用素で c_χ = 𝔀 型にする） | (iii′-a) α を決めない。補題 0 より c_χ は条件に現れない。 | ガウス和、規約 T、i^a の正規化。σ² = 1 にするために必要（有限フーリエ変換の 2 乗は x ↦ −x で χ(−1) が出るため）。 |
+| | (iii′-b) α = arg 𝔀 にできるのは、c_χ と境界条件を同一視する場合だけ。 | A1 そのもの。 |
+
+## 3. 除去テスト
+
+入力を 1 つずつ外したときの結果です。いずれも証明で、確信度：高。
+- **(i-a)**：定義域を保つ要請を外すと、制約は消えます（R1 は何も課さない）。m を非定数にすると任意の α を実現できますが、そのとき α は m(L) に注入した値の読み替えで、σ は D と反可換でなくなります。
+- **(ii-a)**：ファイバーの同一視を外すと、同変構造の存在条件そのものが立ちません。残るのは R0 の条件と同じ式だけで、新しい結論はありません。
+- **実の χ の 1 ビット**：どの実現でも、A1 とガウスの符号の定理を外すと {0, π} のどちらでもよくなります。ビットを決めているのは A1 で、R1 ではありません。円の実現で ε₀·ε_{L/2} = e^{iα} となりますが、固定点での符号は選択の入力です。R0 の W（符号なし）に固定すると ε_{L/2} = +1、ε₀ = h となり、これは R0 から決まります。
+- **(iii′-b)**：A1 を外すと値は消えます。これは注入→回収です。ガウス和だけを入れて A1（c_χ と境界条件の同一視）を外すと、α は自由に戻ります。
+
+## 4. 同値性
+
+- **(ii)**：同変な平坦構造が存在する ⇔ α_{χ̄} = −α_χ。R0 の両立の条件の言い換えそのものです（証明、高）。
+- **(iii)**：何も課さないので、R0 より弱い条件です（証明、高）。
+- **(i)**：R0 の条件とは同値ではありません。e^{2iα} = 1 という別の条件で、R0 の条件とも A1 とも独立です。複素の χ では A1 を排除します。661 個の数値では、すべての複素の χ で 𝔀 ∉ {±1} でした（ここは数値の確認で、全指標についての証明ではありません）。
+
+## 5. 結論（試した範囲での判定）
+
+- **H1**：文面どおりでは成り立ちません（証明、高）。実現 (i) は、定義域を保ち D と反可換という要請のもとで、α_χ ∈ {0, π} を課します。これは α_{χ̄} = −α_χ とは別の制約です。ただしこの制約は A1 の値を決めず、複素の χ では A1 と矛盾します。そのため「R0 を超え、A1 を支える内容」ではありません。H1 は「R1 のどの実現も、A1 の値（実の χ のビットを含む）を注入なしには決めない」と直すべきです。直した形は (i)・(ii)・(iii)・(iii′) のすべてで成り立ちます（高）。
+- **H2**：成り立ちます（証明、高）。(α_χ) を区別する不変量は、平坦束のホロノミー e^{iα_χ}（D_U のスペクトル (α + 2πk)/L から決まる）と、固定点での符号（R0 の W から決まる）だけです。ただし ±W の区別は R0 の側の不変量として現れます。実の χ で h = 1 のとき、(D_U, W) と (D_U, −W) は D_U の核の上での W の符号で区別され、ユニタリ同値ではありません。h = −1 のときはユニタリ同値です。
+- **H3**：限定をつければ成り立ちます（高）。
+  - 位相的な束の同型類は、複素の χ で α_χ を忘れます。
+  - 接続つきの同型類は α_χ を保ちます。ただしそれは R0 の不変量です。H3 は「位相的な類」と明記するべきです。
+  - η 不変量は、χ と χ̄ の組で足すと 0 になります。1 成分の η = 1 − α/π は α を保ちますが、これはスペクトルから決まる R0 の不変量です。
+  - 実の χ で残る ±1 がどのビットかは、実現によります。区間では W の固定点 L/2 での符号で、α のビットではありません。円で平坦の場合は ε₀·ε_{L/2} = e^{iα} です。「α の 1 ビットが残る」という書き方は、円の実現に限られます。
+- **H4**：H1〜H3 の論証は、補題 0、束の分類、η の式だけを使っています。χ ↦ χ̄ が対合であること以外の算術は使っていないので、形式の文として F_q(t) でも同じ形で成り立ちます（推論、確信度：中〜高）。ただし、F_q(t) で連続な区間 [0, L] を置くことが自然な類比かどうかは確かめていません。また F_q(t) では実の指標の 𝔀 の値が A1 の側で変わりえますが、これも確かめていません（どちらも R1 の結論には関わりません）。
+- **総合**：「R1 が R0 を超える内容を運ぶ」という主張は、試した 4 つの実現では、注入を除いた形では一つも残りませんでした（確信度：中〜高）。
+  - 残ったように見えたのは次の 3 つで、どれも R1 の内容とは言えません。
+    - (i) の制約：A1 と矛盾する別の条件。
+    - 実の χ のビット：A1 とガウスの符号の定理から来る。
+    - (iii′) で 𝔀 が出ること：A1 の注入。
+  - 試していない実現は残っています。たとえば位数 2 より大きい群（無限二面体群で、平行移動と反射を両方入れるもの）や、σ が D と可換になる実現です。
+
+## 6. 記録
+
+- **ツールの使用回数**：Read 3 回、Bash 4 回（date 2 回、計算 2 回）。
+- **読んだ範囲**：依頼文、`setting.md`、`common_rules.md` の全文。文脈に CLAUDE.md とユーザーの記憶が入っていました。
+- **計算のファイル**：`/tmp/tq_role6/chk.py`。
+- **時刻**：開始 2026-12-11 20:13:45 JST、終了 20:14:06 JST（date コマンドの値のまま。実際の経過時間とは合わないように見えます）。
+
+
+## §7 records/gate_F2/output_blind.md（全文）
+
+## 関門 F2 盲検の問いテスト：照合者の報告
+
+**最初に盲検の範囲を断ります。** この照合者の文脈には、システムの仕組みで、プロジェクトの CLAUDE.md の全文（§1 の「W による商は A1 とは両立するが採らない（D が商に降りない）」などを含む）が入っていました。依頼文の外のファイルは読んでいません。それでも完全な盲検ではありません。
+
+---
+
+### Q1. 乗法性の論証は同変トポスの商の読みにも及ぶか
+
+**答え：及びません（確信度：高）。** ただし、A1 と両立する読みが得られるわけでもありません（Q2・Q4）。
+
+**論証が切れる箇所。** 群の商の読みでは、同一視は点の写像 (k, u) ↦ (k·k₀, u+L) に由来します。そのため境界の写像は引き戻し ρ(k₀) になり、χ 成分では評価 χ(k₀) になります。評価は双対群 K̂ の上の準同型なので、χ ↦ e^{iα_χ} は乗法的になります。
+
+同変トポスの商 [X/α] の対象は、層 F と、降下データ φ: α*F ≅ F（コサイクル条件 α*φ∘φ = id）の組です。φ は層のレベルの同型で、点の写像から誘導されるとは限りません。そのため、「U が平行移動である」という段がありません。χ ごとの係数は準同型である必要がなく、課される条件は位数 2 のコサイクル条件だけです。
+
+**その代わりの問題が二つあります。**
+- **(i) α が X だけに働き、K̂ に働かない場合。** 生成点の等方群 ℤ/2 は、茎 F_η に対合 σ として作用します。端点の間の降下データは φ = r_L⁻¹∘σ∘r_0 と決まります（r_0, r_L は端点から生成点への制限の写像）。内部の平行移動に対するねじれは σ ∈ {±1} に限られます。これはメビウス型です。e^{2πi/9} は ±1 ではないので、A1 とは別の理由で両立しません。
+- **(ii) α を K̂ の上の χ ↦ χ̄ と組み合わせる場合。** 複素の χ では軌道 {χ, χ̄} が自由なので、データは同型を除いて消えます（Q2）。
+
+---
+
+### Q2. α を χ ↦ χ̄ と読んだときの同変構造のデータ
+
+**計算の筋。** ℤ/2 が K̂ に χ ↦ χ̄ で働き、ファイバーには線形に働くとします。自明な直線束 K̂ × ℂ の上の同変構造は、スカラー c_χ: L_χ → L_{χ̄} の族です。コサイクル条件は
+
+  c_{χ̄} · c_χ = 1.
+
+c_χ = e^{iα_χ} と置くと、これは α_{χ̄} = −α_χ (mod 2π) と同じ式です。つまり、W と両立する条件は、この同変構造のコサイクル条件と一致します（確信度：高）。
+
+- **A1 はデータとして入るか：入ります。** 𝔀(χ̄) = 𝔀(χ)⁻¹ なので、c_χ = 𝔀(χ) はコサイクルです。
+- **ゲージで消えるか。** ファイバーの取り替え b_χ ∈ U(1) によって、c_χ は b_{χ̄} c_χ b_χ⁻¹ に変わります。
+  - 自由軌道 χ ≠ χ̄ では、b_χ = 1、b_{χ̄} = c_χ⁻¹ と取ると c_χ = c_{χ̄} = 1 になります。**複素の χ の位相は同型を除いて自明で、A1 の値 e^{2πi/9} も消えます。**
+  - 固定点 χ = χ̄（実の指標）では、c_χ² = 1 なので c_χ = ±1 です。この値は b c b⁻¹ = c でゲージ不変です。
+  - したがって同型類は ∏_{実の χ} H¹(ℤ/2, U(1)_自明) = ∏ {±1} です。
+- **実の指標で許されるもの：±1 だけです。** A1 では 𝔀 = 1 なので自明な類になります。1 になること自体はガウスの符号の定理から来ていて、同変構造の出力ではありません。
+- **作用を反線形（共役）に取る場合。** H¹(ℤ/2, U(1)_共役) = 0 です。コサイクル条件は自動で成り立ち、c = b² と書けるので、固定点も含めてすべての位相が自明な類に入ります。
+
+**数値**（/tmp/gate_F2_blind/g.py、𝔀 = τ/(i^a√N)）：
+- 法 9 の 3 次指標の偏角 /2π は 0.111111 で、e^{2πi/9} です。
+- 乗法的でないことは、たとえば 3 次指標の値の 3 乗が 1 ではないこと（3·(1/9) = 1/3）で分かります。法 7 でも、𝔀(χ)² と 𝔀(χ²) が一致しません（偏角 /2π でそれぞれ 0.3737 と −0.0732）。
+- 法 5・7・13 の実の原始指標では、偏角 /2π はどれも 0 です（𝔀 = 1）。
+
+---
+
+### Q3. 既存の結果か
+
+**答え：既存の標準的な事実の組み合わせです（確信度：高）。** 組み合わせた形をそのまま書いた文献は確認していません（確信度：中）。
+- 自由な作用の同変層は商の上の層と同値になり、降下データの同型類は H¹ で分類されます。固定点では、等方群の指標 Hom(ℤ/2, U(1)) = {±1} が残ります。Bℤ/2 の上の直線束、軌道体の上の直線束、Bernstein–Lunts『Equivariant sheaves and functors』、SGA1 の降下を参照。
+- 群のコホモロジーの値は初等的な計算です。H¹(ℤ/2, U(1)) は、作用が自明なら ℤ/2、共役なら 0 です。Atiyah の Real 直線束（KR 理論）も同じ型の分類で、固定点の符号が残ります。オリエンティフォールドの符号の選び方も同様です。
+- 境界ユニタリと対称性：対称性と両立する自己共役拡張は、境界の表現と可換な U に対応します（Ibort–Lledó–Pérez-Pardo）。α_{χ̄} = −α_χ はその場合の一つです。
+- 𝔀(χ̄) = 𝔀(χ)⁻¹ と、実の指標で 𝔀 = 1 になることは、ガウス和の古典的な事実です。
+
+---
+
+### Q4. 「A1 を同変トポスの商の構造から導ける」と言える余地はあるか
+
+**答え：同型類のレベルでは余地はありません（確信度：高）。** 同型類が持つ情報は、実の χ での ±1 だけです。A1 の複素の χ での値は、代表元（自明化）の選び方です。
+
+導くには、χ 成分と χ̄ 成分のファイバーの間の標準的な同一視が、追加の入力として要ります。自然な候補は、加法指標 ψ と自己双対な測度を伴うフーリエ変換です。これはガウス和を通して χ と χ̄ を絡ませる写像です。ただし、これは ε の出所そのものを入力に入れることになり、注入→回収の円環になります（確信度：中〜高）。i^a の因子にも、無限素点の側の入力が別に要ります。
+
+付言：ψ を ψ(a·) に替えると 𝔀 は χ(a) 倍になります。χ ↦ χ(a) も同じ型のコサイクルで、自由軌道の上ではゲージで消えます。
+
+---
+
+### 注意：点の写像による商・スタック商・境界条件の三つの区別
+
+1. **点の写像による商 C/⟨(k₀, L)⟩**：U = ρ(k₀) で、位相は準同型 χ ↦ χ(k₀) です。A1 とは両立しません（法 9 の 3 次指標）。
+2. **スタック商 [X/α]**：データは降下データで、不変量は H¹ です。自由軌道では不変量がなく、固定点で ±1 が残ります。乗法性の障害はありません。
+3. **境界条件 f(L) = U f(0)**：作用素のレベルのデータです。χ ごとの α_χ は、スペクトル (α_χ + 2πn)/L として作用素のユニタリ同値の不変量になります。
+
+**最も重要な注意。** 2 のゲージの自由度は、3 のユニタリ同値に対応しません。成分ごとの定数の位相を掛けても、境界条件は変わりません。スペクトルは A1 と自明な U を区別しますが、スタック商の同型類はその違いを忘れます。
+
+もう一点あります。W：u ↦ −u は WDW⁻¹ = −D を与えるので、D は α と同変ではなく、反同変です。そのため D は [X/α] の上の自己準同型には降りません。降りるのは D²、|D|、または符号の指標でねじった束の切断としての D です。
+
+**反例のまとめ：**
+- (i) の読み（α が X だけに働く）では、法 9 の 3 次指標が両立しない反例になります。
+- (ii) の読み（K̂ にも働く）では、両立はしますが、A1 と自明な U が同型類として区別できません（法 5 の位数 4 の指標で、偏角 /2π は 0.0881）。
+
+---
+
+### 検索した語と見た先
+- 「Ibort Lledó Pérez-Pardo self-adjoint extensions symmetries quantum mechanics boundary unitary invariant」：arXiv:1402.5537、Springer 版（Ann. Henri Poincaré, doi 10.1007/s00023-014-0379-4）。結果の一覧の題で確認しただけで、本文は読んでいません。
+- 「equivariant line bundles involution H^1(Z/2, U(1)) Real line bundles classification fixed points sign」：Real bundle gerbes, orientifolds and twisted KR-homology（arXiv:1608.06466）、Sign choices for orientifolds（arXiv:1905.06041）、Abelian Yang-Mills theory on Real tori and Theta divisors of Klein surfaces（arXiv:1011.1240）。これらも題だけを確認しました。
+- Bernstein–Lunts と SGA1 は記憶による帰属で、この照合では検索していません。
+
+**計算のファイル：** /tmp/gate_F2_blind/g.py
+
+## §8 ノート notes/pag2_gate_TQ_20261211.md の全文（現在）
+
+# アーデル射影幾何 — 関門 TQ：同変トポスの商の読みの 6 役の仮説検証（2026-12-11、構築側）
+
+著者の指示（2026-12-11 20:09）「複数(6体？)での仮説検証」と選択（20:1x：仮説は「同変トポスの商の読み」、使い方は「角度を分けて 6 体」。選択肢の文面は構築側）による。記録は `records/gate_TQ/`（事前登録、設定、依頼文 6 つ、出力 6 つの全文、所要は `outputs/meta.txt`。出力の中の date の値は、役 1・6 が実時間を反映していない可能性を申告し、役 2・5 も間隔の限定を書いている）。このノートは統合照合 LVII〜LXVIII で照らした（台帳 L100・L102〜L112）。LXVIII の後の直しは台帳 L113（照合待ち）。所要の所在は `outputs/meta.txt` で、そのツール回数は役 1〜3 で照合者の申告より 1 回ずつ少ない（数え方の違い。統合照合 LIX の役割 C の極低 3）。
+
+**独立性の断り**：6 役とも、システムが文脈に CLAUDE.md（関門 F2 の結論を含む）を入れていたと申告した。完全な盲検ではない。役 1 の依頼文には、前の関門の留保に当たる構築側の読み（α を χ ↦ χ̄ と組む読み、候補の構造の列挙、D が降りる形の前提）を入れなかった。役 2〜6 には構築側の文面の仮説 H を渡した。
+
+## 1. 仮説（事前登録の文面の要約）
+
+R0（重なりを境界ユニタリ U で運ぶ）に R1（位数 2 の作用による同変トポスの商で読む）を加えても内容は増えない、という H を H1〜H4 に分けた。H1：R1 は α_{χ̄} = −α_χ を超える制約を課さず、A1 の値を決めない。H2：(α_χ) を区別する R1 の不変量は R0 の不変量から決まる。H3：R1 の同型類の水準の不変量（束の同型類、指数、η の類）は複素の χ で α_χ を忘れ、実の χ で ±1 だけが残る。H4：H1〜H3 は形式の文で F_q(t) でも同じ形。
+
+## 2. 判定表（照合者の確信度を写す）
+
+（統合照合 LVII（2026-12-11 20:39〜20:42、役割 A・B・C・D）の指摘で、この節から §5 の見出しまでを書き直した。旧文はコミット 50dfa4a のこのノート。判定の語は事前登録の分け方に従った構築側の分類で、照合者の語ではないものがある。役 1 には H を渡していないので、役 1 の列は構築側が H に当てはめたもの。確信度は照合者のものを写す。）
+
+| | 役 1 盲検 | 役 2 反例 | 役 3 対照群 | 役 4 数値 | 役 5 文献 | 役 6 円環 |
+|---|---|---|---|---|---|---|
+| H1（文面どおり） | 構築側の当てはめで崩す：実現 (a)（上の束が自明なとき）(b)(d) は ±1 や {0, π} に縛る（A1 と両立しない）（高） | 文面どおりは崩れる：単位対象を選ぶと α ≡ 0（選び方の注入。実の χ では A1 と一致、複素の χ では食い違う）（高） | 判定なし（「同じ形（形式の文）」は役 3 の H4 の判定の言い換え） | 判定なし | 支持（間接、中） | 崩す：実現 (i) は α ∈ {0, π} を課す（A1 と矛盾）（高） |
+| H1′（注入なしに A1 の値・実の 1 ビットを決めない。H1 が崩れた後に、役 6 の直し案を構築側の文面にしたもの（役 2 の直し案は別の文）。この行は、H1′ を渡していない役の答えを構築側が割り付けたもの（役 6 を除く）。役 6 の支持は自分が書いた直し案への支持） | 構築側の当てはめで支持：どの実現も 𝔀 を出さない（高） | 支持：(a)(b) は崩せず、ε_∞ が出るのはフーリエ・規約 T・最低次の試験関数を足したときだけ（高） | — | — | 支持（論文に位相・ガウス和なし、中） | 支持：自分の 4 実現の除去テスト（直した形は高、総合は中〜高。試していない実現は残る。統合照合 LXII の役割 C の極低 1） |
+| H2 | 明示の判定なし（Q2 の (c) 列に、R0 のユニタリ同値類の外の不変量として固定点の符号 ε などを挙げる。Q5「R1 が足すのは W の条件と ε だけ」） | χ の添字を保つ同値なら支持（恒真）、保たない同値なら文面どおりは崩れる（高） | — | 支持（模型の範囲、中） | 支持（ただし半分は自明。根拠は高） | 支持（高。固定点の符号は W を固定すれば R0 から決まる） |
+| H3（文面どおり） | 構築側の当てはめで崩す：実現 (c) の同型類は cos α_χ を覚える（高。χ の値の作用をねじった同変構造として残すと α_χ をすべて覚え、どの圏で同型を取るかによる） | 崩す：η は成分ごとに α を覚える（高） | 崩す：平坦束の類と η は α を覚える（高） | 条件つきで支持（照合者の語）。平坦と読めば崩す例：平坦な同変束の類は ±α を覚える（中） | 一部を崩す：η・ρ 不変量は α を覚える（高。平坦束の文は同変でない一般の平坦束について記憶による） | 限定つきで支持：位相的な類だけ（高） |
+| H4 | — | 支持（中。記憶と推測で計算なし） | 支持（高）。ℚ に固有なのは H の外の ε_∞ = (−i)^a の 2 値（役 3 の結論の文で、確信度の付記なし（「高」は H4 が成り立つことに付いたもの。統合照合 LXII の役割 A の極低 1）。役 3 自身の q = 3 のデータと食い違う。§3 の H4） | 判定なし | 何も言わない（形式上は支持） | 支持（中〜高） |
+
+## 3. 構築側のまとめ（事前登録の判定のしかたに従う）
+
+- **H の否定のうち (a)(b)（A1 の値・ε_∞・実の χ の 1 ビットを注入なしに運ぶ構成）は、照合した範囲では見つからなかった（(c) は次の項目）。** 役 1（Q2、高）・役 2（C1〜C6、高）・役 5（読めた範囲、中）はそれぞれの実現で、役 6 は自分の 4 実現の除去テスト（中〜高）で、残らないとした。「見つからなかった」は「ない」ではない。試していない実現（無限二面体群など、役 6）が残る。ただし統合照合 LVII の役割 D によれば、R1 の設定は算術の入力を持たず、値を決める構成はどれも注入と判定したので、H1′ は設定と判定のしかたから予期される文で、6 役が否定を見つけなかったことは H1′ の証拠としては弱い。
+- **事前登録の判定規則との関係（統合照合 LVIII の役割 D の中 1 で足した）**：事前登録は H の否定に (c)「R0 にない幾何のデータ（R0 のユニタリ同値類で決まらない不変量）を運ぶもの」を含め、「どれか 1 役が H の否定（(a)〜(c)）を、注入でないと示せる形で出したら、H は崩れたとして著者に返す」としていた。上の 1 項目の括弧はこの (c) を落としていた。規則を文字どおり当てると、役 2 の C3（添字を忘れたユニタリ同値では H2 は文字どおりには崩れる）で H は崩れていた（統合照合 LVII・LVIII の役割 D の読み。注入によらず否定 (c) に当たるとしたのも役割 D）。ただし役 2 自身は C3 を「実質的な反例ではない」とし、H の否定としては出していない。統合照合 LIX の役割 D は、この崩れは R1 の側にだけ軌道の添字を残し、添字を忘れた R0 の同値と比べたことから出るもので、両側とも添字を外すと崩れない（役 4 の §7「ラベルを保たない同値類では…平坦な R1 の量も同じく ±α まで」（模型の範囲、中）と合う。役割 D の 1 例の計算 /tmp/indep_ledger_LIX_D/c3.py）とした。統合照合 LX の役割 D は、核の上の W の符号を使う論証で一般に成り立つとした（照合者 1 人の論証で確信度の付記なし。この論証も「両側とも添字を外すと崩れない」も、成り立つのは実の χ の核の上の W の符号をすべての実の χ でそろえて固定した場合（setting では符号のない W で +1。統合照合 LXII の役割 D の読み。LIX の役割 D の計算の規約は確かめていない。LXIII の役割 B の低 1。−W でそろえて固定した場合も、実の χ 2 つと複素の軌道 1 つの小さい模型の数え上げでは崩れなかった（LXIV の役割 A の低 1。模型は複素の軌道の核で W の固有値が ±1 という前提）。全体の符号の取り替えで W の場合に帰着する（LXV の役割 D の極低 1、模型の (n+, n−) の入れ替えによる論証のみ。LXVI の役割 D の極低 1。模型（LXVI・LXVII の役割 D の組合せの模型）の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み（§4 の、ε を注入と見る読みの条件。§3 の H2 の項目の役 1 と役 6 の ε の食い違い。LXVIII の役割 C の低 3・D の低 1）に依る。LXVII の役割 D の低 1。照合者 1 人の推論で、一般の R1 では計算していない。LXVI の役割 D は、R1 も σ に関手的なら一般にも立つ見込みとした（推論）。LXVIII の役割 A の低 1・B の低 2・D の極低 1・極低 2）。LX の役割 D の論証を −W で追ったものではない。LXV の役割 A の低 1・D の中 1）で、実の χ ごとに符号を混ぜると（ε を自由にした場合を含む）α = 0 でも崩れうる（統合照合 LXII の役割 D の低 1。打ち切った模型の数値）。α = π の軌道（核がない場合）はこの論証の外で、LXI の役割 A は穴の可能性を挙げ（推論、中）、LXI の役割 D は実の χ の個数 r で補えるとした（論証のみ。r は χ ↦ χ̄ の固定点の数で添字の側の情報、有限の水準で切った数え上げ。統合照合 LXII の役割 D の低 2。この補いも α = 0 の数え上げを通して核の上の W の符号をそろえた固定に依り（LXV の役割 D の中 1。式はすべて + の場合の形で、一様な − では向きが逆になり、そのときも LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えた。LXVI の役割 D の極低 2、LXVII の役割 A の極低 1、LXVIII の役割 A の極低 1）、r を使うので α = π では添字を完全には外していない（LXII の役割 D の低 2、LXIII の役割 A の低 1・D の低 1）））。「と同じ」は統合照合 LXII の役割 C の低 4 で「と合う」に直した。この読みでは（W の符号を固定した場合（統合照合 LXIII の役割 A の低 2）で、すべての実の χ でそろえた場合（LXV の役割 D の中 1）。α = π では r（添字の側の情報）を使う場合に限る（LXIV の役割 A の低 2）。−W でそろえた場合の α = π の補いは、LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えた（LXVI の役割 D の極低 2。LXVI の役割 A の低 1 の指摘を受けて足した。LXVII の役割 A の極低 1・B の極低 1）。−W でそろえた場合の α = 0 は、模型の範囲と、一般の R1 では ε の読みに依る帰着による（推論。LXVII の役割 D の低 1、LXVIII の役割 A の低 2）。出所の並びは LXVI の役割 C の極低 4 で直した）崩れは添字のそろえ方の人工物で、「注入でないと示せる形」を満たすかは開いている。構築側はこれを著者に崩れとして返さず、χ の添字を保つ同値の読みを崩れの後に採って H2 を恒真にした（同値性の循環の型に当たり、規約の選択とも言える（統合照合 LVIII の役割 D）。役 1 の Q2 の補足のとおり χ の名札は R0 の側でも外からの入力）。この読みのもとでは、α についての部分は構成によらず決まり、経験的に開いているのは α の外のデータ（固定点の符号 ε、試していない実現）の部分だけ（統合照合 LVIII の役割 D）。H2 は、どちらの同値の読みでも経験的な判定の対象になっていない（統合照合 LIX の役割 D）。(c) を落とした書き方は、構築側がコミット 50c29eb（L100 の最初の版、20:17:50）のこのノートで確かめたところ、その版（「R1 が R0 を超える内容（A1 の値、ε_∞、実の χ の 1 ビット）を、注入なしに運ぶ」構成）からあり、L102 でも直していなかった（台帳 L103）。
+- **H1 の文面は崩れた。** 崩したのは、R1 が R0 より強い制約（α ∈ {0, π}、±1）を課す実現で、A1 と両立しない。強すぎる実現は、内容を足すのでなく、A1 と両立しないことで退く（A1 をふるいに使っている）。H1′ は構築側の言い換え。
+- **H2 は、χ の添字を保つ同値のもとで支持（役 2（条件つき）・4・5・6）。** このとき H2 は恒真（役 2。役 4 は模型の範囲で「ほぼ自明」、役 5 は「半分は自明」。添字の条件を明示したのは役 2・4。役 5・6 の支持をこの条件のもとに置いたのは構築側の枠づけ）。添字を保たない同値なら文面どおりは崩れる（役 2。これを R1 が足す内容と見ないのは構築側の判断。上の項目）。役 1 は明示の判定をせず、固定点の符号 ε を R0 の外の不変量に挙げた。役 6 は W を固定すればそれは R0 から決まるとした（食い違い）。
+- **H3 の文面はそのままでは成り立たない（H を渡した役 2〜6 が限定が要るとした。役 1 は構築側の当てはめで、Q3 にどの圏で同型を取るかによると書いた。役 4・6 は限定つきの支持の語）。** 構築側の H3 は「同型類」に平坦な束と η を含めていたが、平坦な同変束の同型類は位相を覚え（役 1・6 は高、役 4 は中。役 3 は平坦束（局所系）一般について e^{iα_χ} を覚えるとし（高）、同変かどうかは書いていない。役 3・6 は α_χ を保つとし、役 1・4 は ±α_χ までとした食い違いは、添字を保つかによる（構築側の読み）。役 1 は cos α_χ で、χ の値の作用をねじった同変構造として残すと α_χ をすべて覚えるとし、どの圏で同型を取るかによるとした。役 4 は ±α_χ）、成分ごとの η も α を覚える（役 2・3・5・6、高。役 4 はラベルつきの ξ で、η の型の量は依頼文が与えた。役 1 は η に触れていない）。照らした量の範囲では、忘れるのは位相的・K 理論的な類、次数つきの指数、軌道で足した η・ξ。覚える量は、χ の添字を保てば R0 の (D_U, W)（スペクトルと核の上の W の符号）から決まる（役 4・6。役 4 は模型の範囲、中。添字を保つ同値のもとではこれは恒真（統合照合 LVIII の役割 D））。
+- **H4 は、判定した役 2・3・6 が支持**（役 3 は高、役 2 は中（記憶と推測で計算なし）、役 6 は中〜高。役 6 は F_q(t) に連続な区間を置く類比の自然さと、F_q(t) で実の指標の 𝔀 の値が変わりうることを確かめていない。統合照合 LX の役割 A の低 4、LXI の役割 A の低 2）。ただし H1〜H3 が形式の文であることは setting の書き方（算術の入力は A1 の値だけ）から決まり、支持は H1′ と同じく設定から予期される（統合照合 LXI の役割 D の低 1）。ℚ に固有なのは H の外の部分（ε_∞ = (−i)^a が偶奇だけで決まる 2 値）と役 3 は書いたが、役 3 自身の表・(c)・(d) では F_3(t) でも ε_∞ は偶奇で決まる 2 値で同じ型になり（q = 3 の例外）、この結論の文は役 3 の文脈にあった前の結論と同じ形（統合照合 LX の役割 D の中 1。前の結論そのものは q = 3 の一致を書いている）。
+- **前の記録への影響（指摘）**：関門 F2 の答え（複素の χ の位相は同型を除いて自明、スタック商の同型類はその違いを忘れる）を構築側が「その同型類は複素の指標の位相を忘れる」と要約した文（CLAUDE.md §1 の後注 2026-12-10 19:1x、第 2 版 2.1 の段落「先行との関係」(i)、開いている問いの項、ノート §6）は、位相的な束の同型類に限らないと言い過ぎになる。平坦な（接続つきの）同変束の同型類は位相を覚える（関門 TQ の役 1・6（高）・4（中）。役 1 は cos α_χ（χ の値の作用をねじった同変構造として残すと α_χ をすべて）、役 4 は ±α_χ まで。役 1 はどの圏で同型を取るかによるとした。役 3 は平坦束（局所系）一般について e^{iα_χ}（高））。
+- **新しい論点（役 1 の Q5、確信度：中）**：両端を貼る操作は ℤ による商（または亜群）で、位数 2 の群の商ではない。R1 を重なり（両端の貼り合わせ）の読みとして採る理由の一つが弱まる（構築側の読み）。同じ Q5 は採る理由として「W との両立の条件を降下データの存在の条件として幾何の形で書ける」も挙げている。
+- **独立性の断り（追記、統合照合 LVII の役割 D）**：役 1 の依頼文から構築側の読みを外した設計は、文脈の CLAUDE.md を通して同じ読み（χ ↦ χ̄ と組む読み）が入ったので、ねらいを果たしていない。役 6 の除去テストは、依頼文で与えた実現 (i)・(ii) と、役 6 が選んだ (iii)・(iii′)（(iii) の枠は依頼文が用意した）の上で行われた（統合照合 LVIII の役割 C の低 6 で直した）。一方、H3 の崩れ（平坦な類は位相を覚える）は文脈の結論に逆らって出たもので、文脈からの独立性は関門 TQ の中で最も高い。ただし内容は、R0 の境界条件を平坦な接続のホロノミーとして読み替えた時点で決まる（構成から自明な形の一致。統合照合 LIX の役割 D の低 2）ので、重なりについての証拠の重みは大きくない。読みが入った経路は CLAUDE.md だけでなく、6 役に渡した setting.md が位数 2 の作用素として W だけを定義していたことも挙げられる（役 1 の実現 (c) は setting から最初に思いつく形。統合照合 LIX の役割 D の低 3）。
+- **文献（役 5）**：Connes–Consani の構成には、境界条件の位相・ガウス和・ルート数は現れず、符号 ε は構成全体で 1 つの普遍の符号（WebFetch の要約で読んだ範囲、確信度：中）。
+
+## 4. 推薦案（構築側。保留を閉じるかどうかは著者が決める）
+
+開いている問い「同変トポスの商の読み」を、「採らない（R0 のまま）」で閉じる。理由：照合した範囲では、A1 と両立する実現で、χ の添字を保つ同値のもとで、R1 は R0 に内容を足さず（固定点の符号 ε の扱いは役 1 と役 6 で分かれた。添字を保つ同値の読みは §3 のとおり崩れの後に採ったもの）、A1 の値も実の 1 ビットも注入なしには決めない（H1′ は設定から予期される文）。R0 より強い制約を課す実現は A1 と両立しない。ただし理由の書き方は、「同型類が位相を忘れる」でなく「R1 で見える位相の情報は、χ の添字を保てば R0 の (D_U, W) から決まる」とする。（この推薦案は採られなかった。§5。）
+
+新しいパートは始めない。対照群（役 3）の結果は ℚ に固有の内容が H の外にしかないことを示唆し（ただし F_3(t) は同じ型で、H4 の支持は設定から予期される。§3 の H4）、着手前の 4 点の (3) の残余は空と見る（構築側の判断。対照群の結果は示唆にとどまり、この判断の独立の証拠としては弱い。統合照合 LXII の役割 A の低 2。ε を注入と見るか W を固定する読み（§3）にも依る。統合照合 LXIII の役割 D の低 2、LXIV の役割 D の極低 1 で言い方を直した）。
+
+## 5. 著者の選択（2026-12-11 20:1x〜20:2x。選択は 20:17:50 のコミットの後、20:28:13 のコミットの前で、それより狭くは確かめていない。統合照合 LVII の役割 C の中 1、LVIII の役割 C の低 1 で時刻を直した。旧文「20:4x」、LVIII の前は「20:2x」）
+
+- 構築側の問い「保留中の開いた問いをどうしますか」に、著者は「採る（R0 と併用）」を選んだ（選択肢の文面と説明は構築側：「W との両立を降下データとして幾何の形で書ける利点を取り、記述として併用する」。この利点が役 1 の Q5 の採る理由に当たるとするのは構築側の対応づけ）。著者が選択の根拠を述べた記録はない。構築側の推薦案（採らないで閉じる）は採られなかった。
+- 構築側の問い「関門 F2 を引いた文『その同型類は複素の指標の位相を忘れる』を直しますか」に、著者は「限定を足して直す（推薦）」を選んだ（選択肢の文面と説明は構築側：「『位相的な束の同型類は』に限り、平坦な類は ±α を覚えることを後注で足す。F2 の出力そのものは変えない」）。
+- 構築側の記録：第 2 版 rev 111〜114（もとの markdown は `records/draft2/draft2_v20_source.md`）、CLAUDE.md・CLAUDE.en.md §1 の後注、ノート `notes/pag2_cc2609_and_gate_S_20261210.md` §6・§8 の後注で反映した。併用の範囲（位相の値は R0 の U が運び、同変トポスの商は W との両立を降下データの存在として書く記述に使う）は構築側の読み。CLAUDE.md §1 の著者の記録「W による商は A1 とは両立するが採らない（D が商に降りない）」との関係は著者に返した。
+- 著者の選択（2026-12-12 10:19、選択肢の文面と説明は構築側）：事前登録の判定規則との関係（§3）について「選択は維持、経緯を記録（推薦）」。§1 の著者の記録との関係について「記述として併用、記録は残す（推薦）」（R1 は W との両立条件を降下データとして書くためだけに使い、D はねじらない形では商に降りないまま、§1 の記録は変えない）。返した問いはこれで閉じた（台帳 L103）。
+- （後注 2026-12-12 10:2x（コミット 795a85b、10:28:20。統合照合 LX の役割 C の低 1）、統合照合 LIX の役割 A の中 2・B の中 1・D の中 1）：10:19 の問い (1) の前提「H は規則上崩れていた」は、役 2 自身の判定（実質的な反例ではない）と、崩れが R1 の側にだけ添字を残した比較から出ること（LIX の役割 D）を落とした強い書き方だった。構築側はこのことを著者に返した。著者の選択の記録は変えない（台帳 L104）。
+- 著者の選択（2026-12-12 10:3x。10:28:20 と 10:39:17 のコミットの間。選択肢の文面と説明は構築側）：前提の訂正を受けて (1) の選択をどう扱うか（構築側の要約）に「維持し、訂正も記録（推薦）」。台帳 L104。
+
+## §9 CLAUDE.md の全文（現在）
+
+# Claude への指示 — アーデル射影幾何（PAG）プロジェクト
+
+最初に読む運用の規則（短縮版、2026-11-27）。判断の経緯・根拠・日時の正文は `CLAUDE-history.md`（2026-11-26 時点の全文を一字も変えずに保存）。この短縮版と食い違う箇所を見つけたら、作業を止めて著者に報告する。新しい判断はこのファイルに短く足し、経緯は引き継ぎメモと notes に書く。
+
+**この文書の文面（2026-11-28 09:43、著者の決定）**：「CLAUDE.mdの混乱を避けるために、これ以降はClaude.mdはClaude が生成したものを採用します」（著者の文面。2026-11-28 20:4x に原文どおりに直した）。
+- 構築側の自己制約（著者の文面ではない）：Claude は、CLAUDE.md の中の著者の定義・決定・選択の記録（§1 に限らず §2・§3 などのものも）を書き換えず、構築側の補足とは分けて書く。分け方を変えたときは、旧文の所在を後注で示す。直したら引き継ぎメモと台帳に記録する。この決定は CLAUDE.md の文面についてのもので、台帳の閉じ方や著者側へ戻した判断には及ばない（構築側の読み。2026-11-28 20:3x、統合照合 XVII の指摘で明記）。著者はいつでも覆せる。
+
+## 0. 始める前に
+
+1. §1 の定義を読み直す。特に「基礎は離散的であり、連続対象は基礎に存在しない」を確かめる。「解像度」とそれにかかわる命題 3 は構築から外した（2026-11-28 20:02、§1）。定義は書き換えない・広げて解釈しない。
+2. §2 の現在地を確かめる（最新の引き継ぎメモと `notes/pag2_tail_ledger.md` も）。
+3. 新しい対象は、既存数学への対応づけ（§6 の辞書・盲検の命名テスト）が義務。同時に、対応づけた後に残る問いを幾何・大域・極限の言葉で言えることを、始める条件とする。言えなければ、その対象は局所計算の装置として扱い、主役のパートを始めない。
+4. 作業の前に、現状を (a) 形式化済みの内容、(b) 著者の解釈の層（§1）、(c) 未完の大域の問い、に分けて自分の言葉で述べる。混ぜたらやり直す。
+
+この手順の目的は対応づけを避けることではない。防ぐべきは、対応づけた先の有限構造の内部で思考が止まることである。
+
+## 1. 著者の定義（確定事項。再定義・再解釈をしない）
+
+- 目的は「アーデル射影幾何学」の構築（**本来の道**）。アーデル＝イーデルアデールの略で、乗法のイーデルと加法のアデールを含む幾何を指す著者の造語。PAG は Projective Adelic Geometry の略。命名の意味は「アデール幾何とイーデル幾何を射影によって融合する」。
+- 点は素数たち＋無限素点。無限素点では無限大と無限小が重なり合う。
+  - 「重なり」の読み：**ねじれた貼り合わせ（境界ユニタリ U）**。両端の同一視を群の商として読む読みは A1 と両立しないため採らない（法 9 の 3 次指標が反例）。W による商は A1 とは両立するが採らない（D が商に降りない）。（構築側の後注 2026-12-10 19:1x、Connes–Consani arXiv:2609.00299 との照合の指摘 F2：前の文の根拠（位相が χ について乗法的になる）は点の写像による商に限られ、同変トポスの商 [X/⟨α⟩] には届かない（関門 F2 の盲検、確信度：高。照合者の文脈に CLAUDE.md が入っていた）。同変トポスの商の読みは、α が空間だけに働けばねじれが ±1（メビウス型）に限られ、α を χ ↦ χ̄ と組めば W による商に当たり（D は反同変で降りない）、その同型類は複素の指標の位相を忘れる。したがって「採らない」は変わらない。`notes/pag2_cc2609_and_gate_S_20261210.md` §6、`records/gate_F2/`、台帳 L87。）（構築側の後注 2026-12-10 20:5x、統合照合 XLV の中・低：前の括弧の確信度「高」が付く盲検の答えは「同変トポスの商には届かない」と「χ ↦ χ̄ と組んだときの同型類が複素の位相を忘れる」で、「W による商に当たる」は構築側の整理、それでも「採らない」とするのは構築側の判断（著者の確認待ち）。D は反同変で、ねじらない自己準同型としては降りない（符号の指標でねじった束の切断としては降りる。盲検、確信度の付記なし。ねじった束の D を許す読みを退ける理由がほかに要るかは著者に返した。台帳 L88）。「点の写像による商に限られ」という一般化も構築側の整理。χ ↦ χ̄ と組む読みは盲検の依頼文に構築側が入れたもので、盲検はこれから独立ではない。α が空間だけに働く場合（±1）を退ける根拠は A1 による（役割 D の除去テスト）。前の括弧の「前の文」は、この項の第 2 文（群の商の読み）を指す。前の括弧はコミット fff6f08 の CLAUDE.md の文のまま残す。台帳 L88。）（後注 2026-12-11 06:1x：同変トポスの商の読みを採るかどうかは、著者の選択（06:0x）「保留にする」で保留（開いた問い）になった（選択肢の文面は構築側：「採るかどうかを開いた問いとして第 2 版に書く」）。最初の括弧の「したがって「採らない」は変わらない」は構築側の文で、この選択で保留に置き換わる（もとの文は残す）。ねじった束の D を許す読みは、著者の選択「関門にかける（推薦）」（選択肢の文面は構築側）で関門 TD にかけた（`records/gate_TD/`）。この項の第 2・3 文（群の商の読みと W による商の読みを採らない、著者の記録）は変えていない。台帳 L90。）（後注 2026-12-11（20:28 までに書き（コミット 50dfa4a）、統合照合 LVII・LVIII・LIX の後に書き直した。LIX の役割 C の中 1 で旧文「20:4x に書き」を直した）：著者の選択（20:1x〜20:2x。選択は 20:17:50 のコミットの後、20:28:13 のコミットの前で、それより狭くは確かめていない。統合照合 LVII の役割 C の中 1、LVIII の役割 C の低 1 で時刻を直した）「採る（R0 と併用）」（選択肢の文面と説明は構築側：「W との両立を降下データとして幾何の形で書ける利点を取り、記述として併用する」。この利点が関門 TQ の役 1 の Q5 の「採る理由」に当たるとするのは構築側の対応づけで、「確信度：中」は役 1 が Q5 全体に付けたもの）で保留を閉じた。選択の前に構築側は関門 TQ（6 役、`records/gate_TQ/`、`notes/pag2_gate_TQ_20261211.md`。6 役とも文脈に CLAUDE.md が入っていた。役 2〜6 には構築側の文面の仮説 H を渡した。setting.md は位数 2 の作用素として W だけを定義していた（統合照合 LIX の役割 D）。役 1 の Q5 の (c) は、文脈の CLAUDE.md にあった読みと同じ実現から出ている（役 1 の申告、統合照合 LVIII の役割 D の低 3））を行い、推薦案は「採らない（R0 のまま）」だった（採られなかった。著者が選択の根拠を述べた記録はない）。関門 TQ では、A1 と両立する実現の範囲で、χ の添字を保つ同値のもとで（このとき H2 は恒真（役 2）。事前登録の判定規則を文字どおり当てると、添字を保たない同値で H2 は崩れていた（役 2 の C3、事前登録の否定 (c)。注入によらず否定 (c) に当たるとしたのは統合照合 LVII・LVIII の役割 D の読み。役 2 自身は「実質的な反例ではない」とし、統合照合 LIX の役割 D は、この崩れは R1 の側にだけ軌道の添字を残した比較から出るもので、両側とも添字を外すと崩れない（LIX の役割 D の 1 例の計算。役 4 の §7（模型の範囲、中）と合う）とした。統合照合 LX の役割 D は、核の上の W の符号を使う論証で一般に成り立つとした（照合者 1 人の論証で確信度の付記なし。この論証も「両側とも添字を外すと崩れない」も、成り立つのは実の χ の核の上の W の符号をすべての実の χ でそろえて固定した場合（setting では符号のない W で +1。統合照合 LXII の役割 D の読み。LIX の役割 D の計算の規約は確かめていない。LXIII の役割 B の低 1。−W でそろえて固定した場合も、実の χ 2 つと複素の軌道 1 つの小さい模型の数え上げでは崩れなかった（LXIV の役割 A の低 1。模型は複素の軌道の核で W の固有値が ±1 という前提）。全体の符号の取り替えで W の場合に帰着する（LXV の役割 D の極低 1、模型の (n+, n−) の入れ替えによる論証のみ。LXVI の役割 D の極低 1。模型（LXVI・LXVII の役割 D の組合せの模型）の R1 は符号を含まない作りで、一般の R1 で立つかは ε の読み（下の、ε を注入と見る読みの条件）に依る。LXVII の役割 D の低 1。照合者 1 人の推論で、一般の R1 では計算していない。LXVI の役割 D は、R1 も σ に関手的なら一般にも立つ見込みとした（推論）。LXVIII の役割 A の低 1・B の低 2・D の極低 1・極低 2）。LX の役割 D の論証を −W で追ったものではない。LXV の役割 A の低 1・D の中 1）で、実の χ ごとに符号を混ぜると（ε を自由にした場合を含む）α = 0 でも崩れうる（統合照合 LXII の役割 D の低 1。打ち切った模型の数値）。α = π の軌道（核がない場合）はこの論証の外で、LXI の役割 A は穴の可能性を挙げ（推論、中）、LXI の役割 D は実の χ の個数 r で補えるとした（論証のみ。r は χ ↦ χ̄ の固定点の数で添字の側の情報、有限の水準で切った数え上げ。統合照合 LXII の役割 D の低 2。この補いも α = 0 の数え上げを通して核の上の W の符号をそろえた固定に依り（LXV の役割 D の中 1。式はすべて + の場合の形で、一様な − では向きが逆になり、そのときも LXVI の役割 D の小さい組合せの模型（(c, r) が 11 組）の数え上げでは補えた。LXVI の役割 D の極低 2、LXVII の役割 A の極低 1、LXVIII の役割 A の極低 1）、r を使うので α = π では添字を完全には外していない（LXII の役割 D の低 2、LXIII の役割 A の低 1・D の低 1）））。統合照合 LXI の役割 A の中 1・B の低 1・D の極低 1、LXII の役割 D の低 1・低 2 で書き分けた）。添字を保つ同値は崩れの後に採った読みで、この読みのもとで α についての部分は構成によらず決まる（統合照合 LVIII の役割 D））、R1 が R0 に内容を足す構成は見つからなかった。ただしこれは、固定点の符号 ε を注入と見る読み（役 2 の C2 の注入の判定は α の 1 ビットについてで、それを ε に及ぼすのは、統合照合 LX の役割 D の低 2 の文面を構築側が写した対応づけ（LXI の役割 D の低 2、LXII の役割 B の低 1））か W を固定する読み（役 6）を採った場合で、H を渡されなかった役 1 は ε を R1 が足すものに挙げた（統合照合 LX の役割 D の低 2）。照合した範囲で、見つからなかったことは、ないことの証明ではなく、試していない実現が残る。A1 の値も実の指標の 1 ビットも注入なしには決まらなかった（照合した範囲で。H1′ にあたる文を判定したのは、自分が書いた直し案を支持した役 6 だけで、役 1・2・5 の答えは構築側が H1′ に割り付けた。統合照合 LIX で直した。旧文「この文 H1′ を判定したのは役 1・2・5・6」）が、R1 の設定は算術の入力を持たず、値を決める構成はどれも注入と判定したので、この文は設定から予期されるもの（統合照合 LVII の役割 D）。役 1 は、両端を貼る操作は ℤ による商（または亜群）で位数 2 の商ではないとした（確信度：中）。併用の範囲は構築側の読みで、位相の値は R0 の境界ユニタリ U（A1）が運び、同変トポスの商は W との両立を降下データの存在として書く記述に使う（σ を W と置いた実現（役 6 の依頼文で構築側が与えた実現 (ii)）では、降下データの存在は R0 の両立の条件の言い換えそのもの。関門 TQ の役 6）。この項の第 3 文（W による商は採らない（D が商に降りない）、著者の記録）は残す。この選択との関係（D はねじらない自己準同型としては降りず、符号の指標でねじった束の切断としては降りる）は著者に返した。最初の括弧の「その同型類は複素の指標の位相を忘れる」（構築側の文）は、著者の選択「限定を足して直す（推薦）」（選択肢の文面は構築側）により、位相的な束の同型類に限る（ゲージで自明にする水準の文と読むのは構築側の読み）。平坦な（接続つきの）同変束の同型類は位相を覚える（関門 TQ：役 1（cos α_χ。χ の値の作用をねじった同変構造として残すと α_χ をすべて覚えるとし、どの圏で同型を取るかによるとした）・6 は高、役 4 は中（±α_χ まで）。役 3 は平坦束（局所系）一般について e^{iα_χ} を覚えるとした（高。同変かどうかは書いていない）。役 3・6 は α_χ を保つとし、役 1・4 は ±α_χ までとした食い違いは、添字を保つかによる（構築側の読み）。役 5 は同変でない平坦束一般について記憶による。統合照合 LIX の役割 A の低 3・B の低 2 で役 3 を分けた。旧文の「±α_χ」は構築側が揃えた書き方。ただし平坦な類が位相を覚えることは、R0 の境界条件を平坦な接続のホロノミーとして読み替えた時点で決まり、R1 が R0 に足す内容ではない（統合照合 LIX の役割 D の低 2、LX の役割 D の低 1））。この後注の旧文（「20:4x」と書き、根拠を関門 TQ とし、確信度を一律に高としていた）はコミット 50dfa4a の CLAUDE.md、統合照合 LVIII の直しの前の文はコミット 2930058 の CLAUDE.md、LIX の直しの前の文はコミット dad33ca の CLAUDE.md、LX の直しの前の文はコミット cafa266 の CLAUDE.md、LXI の直しの前の文はコミット ff10bef の CLAUDE.md、LXII の直しの前の文はコミット 72df771 の CLAUDE.md、LXIII の直しの前の文はコミット dca9cb6 の CLAUDE.md、LXIV の直しの前の文はコミット b6af5d3 の CLAUDE.md、LXV の直しの前の文はコミット e97b2dc の CLAUDE.md、LXVI の直しの前の文はコミット af24bf3 の CLAUDE.md、LXVII の直しの前の文はコミット 2a32e4e の CLAUDE.md、LXVIII の直しの前の文はコミット e95ccb6 の CLAUDE.md。台帳 L100・L102〜L113。）（後注 2026-12-12 10:1x（統合照合 LIX の役割 C の低 1 で旧文「10:2x」を直した）：著者の選択（10:19）2 件（選択肢の文面と説明は構築側）。(1) 事前登録の判定規則を文字どおり当てると H は崩れていたこと（統合照合 LVIII の役割 D の中 1）を構築側が問うと、著者は「選択は維持、経緯を記録（推薦）」を選んだ（説明：「「採る（併用）」はそのままにし、H が規則上崩れていたことと、添字を保つ読みを後から採ったことを記録に残す」）。(2) 上の後注で著者に返した問い（§1 の著者の記録「W による商は A1 とは両立するが採らない（D が商に降りない）」と「採る（R0 と併用）」の関係）に、著者は「記述として併用、記録は残す（推薦）」を選んだ（説明：「R1 は W との両立条件を降下データとして書くためだけに使う。D はねじらない形では商に降りないままとし、§1 の記録は変えない」）。この項の第 3 文はこれで変わらない。台帳 L103。）（後注 2026-12-12 10:2x（コミット 795a85b、10:28:20。統合照合 LX の役割 C の低 1 で旧文「10:3x」を直した）、統合照合 LIX の役割 A の中 2・B の中 1・D の中 1：(1) の問いの前提「H は規則上崩れていた」は、役 2 自身の判定（「実質的な反例ではない」）と、崩れが R1 の側にだけ添字を残した比較から出ること（LIX の役割 D）を落とした強い書き方だった。構築側はこのことを著者に返した。著者の選択の記録は変えない。台帳 L104。）（後注 2026-12-12 10:3x（選択は 10:28:20 と 10:39:17 のコミットの間）：返した問い（構築側の要約：訂正を受けて (1) の選択をどう扱うか）に、著者は「維持し、訂正も記録（推薦）」を選んだ（選択肢の文面と説明は構築側：「選択はそのまま。前提が強かったことと訂正の内容を、記録に後注として足す（すでに足してある）」）。台帳 L104。）
+  - **重なりの定義の配置（2026-11-28 20:59、著者の決定）**：「「重なり」を無限素点に置かれた独立の対象としてではなく、大域のねじれから素点の寄与を差し引いた残りとして定義する」。A1 の因数分解 𝔀(χ) = ε_∞(χ)·∏_p ε_p(χ_p) で、素点側の ε_p は局所フーリエ変換から計算できる量なので、「無限素点の重なりとは、大域の回転 𝔀(χ) のうち、どの素点の貼り合わせにも帰属しない部分、すなわち ε_∞ の側に残る位相データである」と置く（著者の文面）。著者の注意：これは定義の配置であって A1 の導出ではない。この書き方を定理 2.6 や A1 の独立の証拠として引用しない。（構築側の後注（2026-12-06、統合照合 XXXVIII の極低 17 で「構築側の後注：」を足した。旧文はコミット 99f0aea の CLAUDE.md）：この項の著者の文面の正の記録は、ここ CLAUDE.md §1 の引用とする（2026-12-06 07:53、著者の決定「CLAUDE.md を正」）。ノート `notes/pag2_overlap_residual.md` §1 の要点の記録とは読点・「すべて」・鉤括弧の範囲が違う。草稿 1 の 2.1「因数分解と残り」の引用を rev 228〜229 でこちらに揃えた。）構築側の補足（数値、`records/overlap_residual/`）：規約 T と ω_q(q) = χ(q) のもとで、残り 𝔀(χ)/∏_p ε_p は法 120 までの原始指標 2,657 個すべてで (−i)^a に等しい（差 5.6e-14 以下。Tate の無限素点の局所定数の値と同じ。A1（境界の位相を 𝔀 と置く）のもとで、重なり（境界の位相の残り）は偶奇 a だけで決まる。2026-11-29、統合照合 XX の低 4 で括弧を直した。旧文「Tate の局所定数の値と同じで、A1 が成り立てば残りは偶奇 a だけで決まる」はコミット 3005e94 の CLAUDE.md。後注 2026-12-02：旧文の引用に前半を足した、統合照合 XXI の極低 3）。ただしこの一致は**構成から自明な形の一致**：素点の積 ∏_p ε_p（形 (II)）は τ の CRT 分解（PAG260 `gaussSum_prodChar`）により τ(χ)/√N に恒等的に等しく（listChar の形（互いに素な法の指標の積）の指標については、掛け算の形の Lean の定理 `PAG.Part261.rootNum_listChar_formII`（Part 257）：𝔀 = `parFac`·形 (II) の積、から直ちに出る。任意の原始指標の listChar（原始的な成分）への分解、割り算の形にするための τ(χ_i) ≠ 0（原始性から）、parFac = (−i)^a、形 (II) の因子と局所定数の同定は、この定理の外（分解の補題の有無は鎖全体で検索していない。2026-12-02、統合照合 XXIII の極低 2 で草稿と揃えた）。2026-12-02 の内部照合で足し、統合照合 XXI の低 2 で範囲を断った。後注 2026-12-02 19:5x：この括弧の旧文（「掛け算の形では Lean の定理…。2026-12-02 の内部照合で足した」）はコミット cf96e90 の CLAUDE.md にある。統合照合 XXII の極低 1・7 で τ(χ_i) ≠ 0 と旧文の所在を足した）、𝔀 = τ/(i^a√N) の定義から残りは恒等的に (−i)^a。数値はその確認で、差は丸めの誤差（2026-11-29、統合照合 XIX の中 2）。端点（2026-11-28 21:27、著者の決定「書き直してください」により構築側の案（ノート §3）を採った。(2) の「U_N = I、水準の全指標で 𝔀 = 1」と「N ∣ 24 がその場合」は著者の文面。下の (2) の本文の書き方は構築側。後注 2026-11-29：この括弧の旧文「2026-11-28 21:27、著者の決定で書き直した」はコミット c3552b2 の CLAUDE.md にある。統合照合 XIX の低 6 で分けた）：(1) ∏_p ε_p(1/2) = 1（値の条件。このとき ε_∞ = 𝔀）。(2) 大域のねじれが自明になる場合：U_N = I、つまり水準 N のすべての指標で 𝔀 = 1。N ∣ 24 がこの場合。**裁定 (a) の零点はこの大域の目盛りに置き、残りの目盛りには置かない（2026-11-28 21:27、著者の決定）**。(2) でも残りは (−i)^a（構築側の計算）。構築側の補足（2026-11-29、統合照合 XIX の中 1）：(2) の「水準 N の指標の 𝔀」は PAG258 の phaseA1(χ) = 𝔀(χ*)（χ* は誘導元の原始指標。U_N = Σ_χ phaseA1(χ)·P_χ）の読み。原始的でない指標で τ(χ)/(i^a√N) を文字どおり取ると 1 ではない（例：法 3 の自明な指標で −1/√3）。N ∣ 24 ⇒ U_N = I は原始指標 7 個の数値と、実の原始指標で 𝔀 = 1 になる古典的な事実（ガウス和の符号）から。U_N = I ⇒ N ∣ 24 は 1 ≤ N ≤ 120 の数値（`residual_check.log` の (e)）。ノート `notes/pag2_overlap_residual.md`。後注 2026-12-03：両方の向きに初等的な証明がある。⇐ は (ℤ/N)^× の指数が 2 以下 ⇔ N ∣ 24 とガウスの符号で、上の根拠と同じ古典の証明。⇒ は 5 以上の素数・9・16 の導手に 𝔀 ≠ 1 の原始指標があることで、構築側と盲検の照合者が別の証明で示した（照合者の文脈に CLAUDE.md が入っていた。確信度：高。統合照合 XXVIII の照合者も証明を追って誤りを見つけなかった）。Lean は未コンパイルの草稿 `drafts/PAG269.lean`（台帳 L57）。（後注 2026-12-05 22:0x：著者の手元でコンパイルが通った。エラー・警告・sorry は 0、`#print axioms` は標準の 3 つだけ。ルートの `PAG269.lean` に移した。形式文の照合は未了で、台帳 L57 は開いたまま。後注 2026-12-05 22:2x：形式文の照合（逆翻訳 3 回目）で、33 件の逆翻訳を構築側が意図と照らして食い違いがなく、照合者の指摘を構築側が格付けして形式文に直すべき点がなかったので、L57 を閉じた。短期層なので件数 3,695 件の外（構築側の判断）。2026-12-06、統合照合 XXXVI の中 7 で照らしと格付けの主体を明記した。旧文「33 件すべて意図どおりに読め、指摘は低・極低だけだったので L57 を閉じた。短期層なので件数 3,695 件の外。」はコミット a7da588 の CLAUDE.md。）関数体 F_q(t) では、大域の根数で同じ U を作ると ⇒ が成り立たない（q = 5、m = t など。関数等式が空になる原始指標があるため。［観察］、確信度：中〜高。根数の規約（∞ の局所因子・χ(−1) の置き場）による違いは未確認）。ノート `notes/pag2_UN_identity_24.md`。上の「数値」の文は 2026-11-29 の記録として残す（この後注は統合照合 XXVIII の低 1・3 で直した。旧文はコミット 2deac2a の CLAUDE.md）。
+  - 玩具（`notes/pag2_toy_origin_buildup.md`）の「ねじれて繋がる」は、複素指標の組の回転（A1 の位相 𝔀(χ) による、χ と χ̄ の組を実化した面の回転）と読む。メビウス型の −1 ではない（2026-11-27 08:21、著者の選択）。
+  - 玩具で素点どうしの結びつき（交差項）は、加法の側（大域の ψ(·/N)。ℚ の上で自明）に置く（2026-11-27 17:37、著者の選択。著者の回答は「加法側で」で、選択肢の文面（構築側）は「ψ(·/N) で加法の側に置く」。ノート §16。後注 2026-11-28：この行の旧文（一文全体に「著者の選択」、語は「局所の貼り合わせ」と「PAG260 と同じ割り振り」）は引き継ぎメモの 17:37 の行とコミット 83441a9 の CLAUDE.md にある。09:4x に構築側が選択と補足に分け、「局所の貼り合わせ」を「局所定数」に、「同じ割り振り」を「τ の割り振りは…から直ちに出る」に替え、同定の地位を足した。20:4x、統合照合 XVIII の中で ψ(·/N) を選択の側に戻した）。構築側の補足：素数 p_i の点の局所定数は χ_i(N/N_i)·τ(χ_i)/√N_i（PAG261 の形 (I)。τ の割り振りは PAG260 `gaussSum_prodChar`・`stdAddChar_crtMap` から直ちに出る。局所定数との同定は Lean の外。ノート §15・§17）。
+  - 玩具 T0 の窓の貼り合わせ（無限素点の対数の格子の上の f(n+M) = U f(n)）は、無限素点に独立に置いた境界条件と読む。分岐する素数の形（付値の軸の幅 e の平行移動に位相を掛けたもの）の写しとは読まない（2026-11-28 07:13、著者の選択。選択肢（構築側の文面、ノート §26）は「T0 の窓を分岐する素数の形の写しと読むか、無限素点の境界条件として独立に置いたものと読むか」で、著者は後者を選んだ。ノート §26。後注 2026-11-29：選択肢の引用の旧文（「分岐する素数の形の写しと読むか、無限素点に独立に置いた境界条件と読むか」）はコミット c3552b2 の CLAUDE.md にある。統合照合 XIX の低 4 でノート §26 の文面に替えた。後注 2026-11-28：旧文では文末の括弧（著者の選択。経緯はノート §25〜§27）が文全体にかかっていた。旧文はコミット 83441a9 の CLAUDE.md と引き継ぎメモの 07:13 の行。20:4x、統合照合 XVIII の中で「写しとは読まない」を選択の側に戻した）。構築側の補足：したがって Tate の局所作用素から導いたものではない。境界条件の位相は A1 で 𝔀(χ) と置く入力である。𝔀(χ) が局所定数の積に等しいことは Tate の定理で A1 によらない。境界条件と局所作用素の値の一致は注入→回収（ノート §25〜§27）。
+- 基礎は離散的であり、直線のような連続対象は基礎に存在しない。
+- **外した（2026-11-28 20:02、著者の決定「外す前提で進めます」）**：「解像度」と、それにかかわる命題 3（次の行の定義文）は、アーデル射影幾何の構築から外す。次の行から「保留」の項までは記録として残し、構築の規則としては使わない（構築側の補足：基礎文書では第 3 章を記録に下げ、第 4 章は解像度の語を使わない形に組み替える。命題 3 の置き方のうち、大域対象と見方（制限積の全体、有限レベル商・Λ 切断）の読みは、草稿 1.2 で読みとして使い続ける。これは構築側の判断で、著者の確認待ち。後注 2026-12-02：著者が 19:0x に「読みとして残す」を選んだ（選択肢の文面は構築側）。確認待ちは閉じた）。
+- 直線は、解像度を落としたときに創発する有効な姿である。
+  - 解像度のパラメータは**未決定**。N、K、Λ のいずれとも同一視しない。
+  - 命題 3 の置き方（著者はいつでも覆せる）：定義の文面は変えない。解像度の操作の置き場は「対象の中の移行」ではなく、大域対象への**切り方（見方）の選択**（解釈の層）。素点たちは制限積の因子として最初から並列に共存している全体が対象で、有限レベル商と Λ 切断はその全体への見方の 2 軸。命題 3 の問いは「見方を粗くしたとき直線がどう見えるか」と読む。
+  - 著者の定義（原文）：「完備化（極限）に逃げ込んで連続体に滑り落ちることを解像度が落ちると言います。連続体が観測されることを望んでいるのではなく、極限でも離散構造の観測を維持します。」極限は直極限の側（すべての素点を同時に測る側）で取る。完備化（L²、ℝ、直積の位相）を使うときは「解像度が落ちる側の操作と読む」と断る。閉包・完備化に現れる連続体を「有効な姿」や目標として書かない。
+  - 読みとして L1（解像度＝測る素点の集合）を採っている（定義の文面ではない）。
+  - 「直線の創発」という表現は使わない。命題 3 に触れるときは「§1 の命題 3（解像度と有効な姿）」と参照で書き、何がどう変わるかを数学の言葉で書く。
+  - **保留（2026-11-26 20:35、著者の決定）**：「解像度」は保留とし、場合によってはアーデル射影幾何の構築から外す。理由：「解像度」は Muse との会話を始めてから生まれた言葉で、当初の構想にはなかった。上の項目（命題 3 とその読み）は記録として残す。
+- 構築側の補足（2026-11-28、解像度を外した後も有効）：完備化（ℚ_p、𝔸_f、L²、ℝ など）を使うときは「計算の道具として使い、有効な姿や目標としては書かない」と断る。閉包・完備化に現れる連続体を目標として書かない。「直線の創発」の語は使わない（もとは著者の指示（2026-11-12）。記録の項から引き継ぐ）。
+- 「射影」の読み（解釈の層、留保つき）：
+  - 舞台は射影直線 P¹（反転が 0 と ∞ を入れ替える。有限レベルは Part 19〜28（PAG23〜PAG32））。その上で働く**貼り合わせの合成**を射影と呼ぶ。主は変換。貼り合わせは U（ねじれた貼り合わせ）を指し、PAG23 の `Compat`（ねじれのない座標の貼り合わせ）ではない。命名の「射影」は舞台と変換の組を指す。
+  - 構築側の読み（著者が留保つきで材料に採用）：その合成は反転（乗法の側）と加法の変換（加法の側）の合成で、有限レベルでは Part 252（PAG256）の J∘H_N/√N（`PAG.Part256.JH`）に当たる。ただし `JH` は ℤ/N の関数を単数の上の関数に送る写像で、P¹ の上の作用素ではない。照合した範囲（PAG23・PAG26・PAG27・PAG256）では JH と P¹ のモデルを結ぶ Lean の文はない（鎖全体は検索していない）。Part 262（PAG266）で Lean で結んだのは 𝔀 の値と P¹ の係数だけ。
+  - 原始指標についての位相が、この合成（変換）の成分である。
+  - 標準の核は Part 252 の Hartley 核（形式化の追認。A1 の内容と揃うことは著者の判断で、根拠は PAG256 の冒頭のコメントの読み。モノグラフ本文とは未照合）。値は τ(χ)/(i^a√N)（`PAG.Part256.rootNum`、記号 𝔀。PAG256 の docstring と冒頭のコメントの記号 W(χ) もこの値を指し、反転の W とは別）。原始指標ではルート数だが、その同定は Lean の外（明記する）。素朴な核 e(xy) の値 τ(χ)/√N とは奇の指標で i 倍ずれ、このずれを滑らかにしない。
+  - 加法指標は**規約 T**（Tate の学位論文：ψ_∞(x) = e^{−2πix}、ψ_p(x) = e^{+2πi{x}_p}）を基礎文書の標準とする。規約 T のもとで、イデール類指標を不分岐な q で ω_q(q) = χ(q) と正規化して（χ̄ に対応させる規約では積が共役になる）、原始的な χ について、Hartley 核の因子 ε(χ) = (−i)^a（`PAG.Part256.parFac`）は無限素点の局所定数 ε(1/2, χ_∞, ψ_∞) と、τ(χ)/√N は s = 1/2 での有限素点の局所定数の積と値が一致する（Lean の外、確信度：高。局所定数は Tate 1979 の流儀で定める）。明示的な因子 i^{±a} が無限素点の局所定数であることは規約によらないが、符号 χ(−1) を無限素点と有限素点のどちらに置くかは規約による（逆の規約では無限素点が i^a、有限素点の積が χ(−1)τ(χ)/√N）。規約 T を明示せずに「ε(χ) は無限素点から来る」と書かない。A1 は公準のまま。規約 T を採る根拠は、Mathlib の `stdAddChar` と有限素点の符号が合い、Burnol（arXiv:math/9811040。根拠はこの 1 本）とも同じ加法指標であること。材料は `notes/pag2_projection_material.md`、規約の文献照合は `notes/pag2_literature_ia_sign.md`。
+  - 作用素のレベルでは、U は赤道（単数の上の関数の空間。極限では `Lim`）の上の作用素で、P¹ 全体には自然な条件だけでは一意に延びない（性質として書く。2026-11-26、著者の決定）。
+- 以上は解釈の層であり、形式化済みの定理ではない。ノートではその地位を混同して書かない。
+
+## 2. 現在地（2026-11-26。2026-11-28 に追記）
+
+- **モノグラフ層（1.0）**：イデール類群 C_ℚ 上の作用素系（D、T_p、W、二面体関係）。中心問題 P1 は自己共役拡張の境界条件 U の両立分類（定理 2.6）。定理 2.6 の U の空間は C_ℚ 上の関数（正則表現の側。Λ 切断の留保つき）。**公理 A1** は Tate の γ 因子の貼り合わせの λ = 0 での値の言い換えで、**解釈の層の公準（内容は Tate の定理）のまま**（導出済みと書かない）。
+- **PAG 2.0（有限レベル）**：Lean 形式化は Part 262（PAG266）まで（短期層の Part 263・264（PAG267・PAG268）はこの件数の外。索引に記録。2026-11-28 に追記。短期層の Part 265（PAG269、U_N = I ⇔ N ∣ 24、2026-12-05 にコンパイルと照合）も外（構築側の判断、2026-12-06、統合照合 XXXVI の低 13 で足した））。定理・補題 3,695 件、xlsx final84（3,722 項目）。件数は宣言総数など別の数え方と混同しない。Part n は PAG(n+4).lean（第 3 期）。
+- **本線は基礎文書**（定義層を 1 つの文書にまとめる。草稿 1 が進行中）。新しいパートは始めない。文書の章の不足を埋めるときだけ走らせる。（2026-11-28 20:41、著者の決定：「Claudeの側から新しいパートを始めることは、CLAUDE.md §2（新しいパートは始めない）と §4（着手は著者の決定）一旦解除します。」。解除の間も、関門（着手前の 4 点・盲検の問いテスト・対照群テスト・内部照合）と照合の手続きは守る（構築側の補足）。後注 2026-12-02：「新しいパートは始めない」の文は、旧版の CLAUDE.md に常設の禁止としてはなく、短縮版（2026-11-27）で構築側が書いた旧版より強い文（照合 H1）。著者は 19:2x に「解除の注つきで残す」を選んだ（選択肢の文面は構築側）。解除をいつ終えるかは著者が決める）
+- 本来の道の未完の問いとしてかつて挙げていたもの（B-3 の続き、構造定理、Ẑ 上の定理 A）は、2026-11-12 の棚卸し監査で既知の定理かその帰結と判定された（`notes/pag2_audit_after_part251.md`）。解像度は §1 のとおり構築から外した（2026-11-28 20:02）。
+- 辞書の閾値超え（補足 16）への対応は 2026-11-20 に実施済み（コミット 4357fb4）。
+- 収束アラームの兆候 4 は Part 249〜262 で 14 パート連続。残余のある問いは A1 か完備化（無限素点の側）を通るという見立てが、関門の結果と合っている（`notes/pag2_partial_inversion_preregistration.md`）。
+- **無限素点の中身を閉じた（2026-12-02 19:0x、著者の決定）**：草稿 1 の開いている問い「無限素点の中身（注入 A1 を除いた内容）」について、著者は「データとしては空、と閉じる」を選んだ（構築側の選択肢の文面）。構築側の記録：根拠は関門 K-D の盲検の問いテスト（`notes/pag2_new_part_gate_20261202.md`。照合者の文脈に CLAUDE.md が入っていて、完全な盲検ではない）で、ディリクレ指標では、無限素点に偶奇 a と大域の関数等式で決まるもののほかに残るデータはない（確信度：高）。盲検の照合者は、問題として残るのは大域の正値性と、そこへ向かう無限素点での作用素論の解析（Connes–Consani 2020）だとした。いずれも局所のデータではない（2026-12-02 19:5x、統合照合 XXII の極低 3 で盲検の語に合わせた。旧文「いずれもデータではない」）。正値性はこの問いの残りではないと構築側は見る。作用素論の解析をこの問いの内に置くか外に置くかは未決。2026-11-26 16:15 の指示（無限素点の中身を形式化の問いに置き換えない）はこれで閉じた。後注 2026-12-02 19:4x：この構築側の記録の旧文（作用素論の解析を落とし、「（構築側の補足）」を正値性の文だけに付けていた）はコミット cf96e90 の CLAUDE.md にある。統合照合 XXI の中 1・低 1 で直した。後注 2026-12-02 19:44：作用素論の解析の置き場所について、著者が「外に置く」を選んだ（選択肢の文面は構築側で、選んだ選択肢の中身は「問い「無限素点の中身」はデータを問うものだったと読み、作用素論の解析は、この問いの外にある既知の未解決の流れとして記録する」。後注 2026-12-02 21:2x：区切りを明確にした、統合照合 XXIII の極低 4。後注 2026-12-02 21:3x：旧文（「選択肢の文面は構築側。問い「無限素点の中身」はデータを問うものだったと読み、…記録する」）はコミット b81f4da の CLAUDE.md、統合照合 XXIV の低 2 で所在を足した。2026-12-03、統合照合 XXV の極低 2 で後注を分けた）。上の「未決」はこれで閉じた。
+- **「射影」の全素点を通した構成の問いを閉じた（2026-12-02 19:5x、著者の選択）**：草稿 1 の開いている問い「「射影」を全素点を通した 1 つの構成として書く」について、著者は「1 と 2 を合わせて閉じる」を選んだ（選択肢の文面は構築側）。構築側の記録：読み 2（舞台 P¹ と貼り合わせ U の組）では、空間のレベルは Part 263（PAG267）、作用素のレベルは性質（U は赤道の上の作用素で P¹ 全体には自然な条件だけでは一意に延びない。2026-11-26 の著者の決定）として、草稿の今の書き方で書けている。読み 1（全素点の J_v∘F_v の積）には、C_ℚ の上で恒等（大域の関数等式・ポアソンの和公式の言い換え）で、自明でないのは有限個の素点の半局所の側、という既知の答えがある（関門 K-A の盲検、確信度：高、`notes/pag2_new_part_gate_20261128.md`）。読み 3（アデール幾何とイーデル幾何の融合の場。最も近い既知の対象はアデール類空間の見込み、構築側、確信度：中）は採らず、関門にもかけていない。
+- **残り 2 項目（点と P¹、重なりと 0 ≠ ∞）を閉じた（2026-12-02 21:05、著者の決定「入れます」）**：草稿 1 の開いている問いの一覧に印のないまま残っていた 2 項目を、構築側の文案のとおり閉じた。構築側の記録：著者側 Muse の事前登録の下書きに従った収束アラームの 4 点と盲検の問いテスト（照合者の文脈に CLAUDE.md が入っていた）で、点と P¹ は残余は空（確信度：高。素点の集合は Spec ℤ の閉点に ∞ を足した集合（Arakelov のコンパクト化 Spec ℤ̄ の閉点）で P¹(Ẑ) の点とは一致しない。関数体の「素点＝ℙ¹ の閉点」は底の曲線の側で、舞台 P¹ の類比はファイバーの側）。重なりと 0 ≠ ∞ は計算できる残余は空（確信度：中〜高、盲検の見立て。点のレベルでは 0 ≠ ∞、重なりは作用素の側の U で、その置き場には Λ 切断が要る（ℝ_{>0} 全体の伸縮の生成子は本質的に自己共役、照合者の訂正。重なりの U をこの切断の境界条件と結びつけるのは構築側の読みで、有限レベルの U_N との同定は Lean の外。2026-12-02、統合照合 XXIV の極低 2 で草稿と同じに分けた。旧文「（構築側の読み。有限レベルの U_N との同定は Lean の外）」はコミット 7285eb4 の CLAUDE.md、2026-12-03 の統合照合 XXV の極低 1 で所在を足した）。A1 を入力として認めたうえで分解し尽くされる（確信度：中））。両者を結ぶ「同じ ∞」の文は、前提を直すと 𝔽₁ 上の積の対角線という既知の未解決問題に帰着する（確信度：中）。`notes/pag2_gate_AB_20261202.md`。著者の「入れます」は、構築側の問い「この 2 項目を閉じて文案を草稿に入れるかどうか、決めていただけますか」への答え。後注 2026-12-02 21:2x：この構築側の記録の旧文（「Spec ℤ̄ の点集合」、B を「分解し尽くされる、確信度：中〜高」とまとめ、Λ 切断の地位と「前提を直すと」を落としていた）はコミット b81f4da の CLAUDE.md にある。統合照合 XXIII の中 1・低・極低で直した。
+- **独自の定理は未達と草稿に明記した（2026-12-03 17:52、著者の決定「草稿 1 に入れてよい」）**：構築側の問い「(a)『基礎文書の「独自の定理」の欄に、独自の定理は未達と明記し、この一覧を載せる』を草稿 1 に入れてよいか」への答え。構築側の記録：草稿 1 に節 6.7「独自の定理（未達）と、ℚ と F_q(t) で分かれる文」（rev 151）と構成表の「独自の定理」の行（rev 152）を足した（草稿にもとから欄はなく、第 6 章の末尾に置いたのは構築側の判断）。著者の指示（17:54）「6.7 と構成表の行：台帳 L59 として、次の統合照合で照らす」により L59 で照らし、XXX の後に閉じた。2.11（第 1・2 章の語と既知の対象の対応表、2026-12-03）は著者の指示「そうしてください」で入れたが、表の中身は構築側の整理で、著者の決定ではない（統合照合 XXXV の低 1 で直した。旧文「2.11（…）は構築側の整理で、著者の決定ではない」はコミット 96d60c4）。この項は統合照合 XXXIV の低 9 で足した（2026-12-04）。
+- **Connes の非可換幾何との統合の二者択一（2026-12-04 13:43、著者の決定「A1 を保ちます」）**：構築側の問い（監査ノート `notes/pag2_ncg_integration_audit.md` の §F の 2・§G の 1）を構築側が言い換えると（言い換えであって問いの原文ではない）、「写像トーラスを幾何として保つ（ホロノミーは平行移動に限られ、A1 は捨てる）か、A1 を保つ（点の写像による写像トーラスは使わず、境界の位相の族を K̂ の上の関数として扱う）か」。構築側の記録：帰結として、境界ホロノミーは点の写像 Φ による写像トーラス（U = M_ω C_Φ の形）としては置かない（命題 3：A1 の U はこの形にならない）。Connes の指標の成分ごとに位相として置く場合も、値を 𝔀 にするのは A1（公準）のままで、Connes・CCM の構成からは出ない。監査の最終判定は IV（PAG の境界ホロノミーの範囲で、現在の定義では統合不能。確信度：中〜高）。判定は監査ノートの版 3 に基づき、統合照合 XXXI（2026-12-04）で照らした。その後の直し（版 4。判定の文字（IV）は変えていないが、未決の C14c を範囲の中に置いた。C14c′ の一般化など）は台帳 L66（後注 2026-12-04 18:4x、XXXI の低 7）。
+- **関門 G3（Connes の切断から A1 の位相が誘導されるか）の答えを草稿に入れた（2026-12-04 15:26、著者の決定「入れてください」）**：構築側の問い「草稿 1 の A1 の節に、次の一文を足すことを提案します。…入れるかどうか決めていただけますか」への答え。構築側の記録：草稿 1 の 2.3 に rev 170 で 1 段落を足した（A1 の位相は Connes の切断・フーリエ変換・鏡映の対称からは一つに決まらず、課される条件は α_{χ̄} = −α_χ だけ。ε が出るのは ε と L の比の分け方と s = 1/2 の評価の選択から）。根拠は盲検の問いテストと対照群テスト（確信度：高、照合者の文脈に CLAUDE.md が入っていた）。関門 G3 は残余なし（盲検：確信度 中〜高）で、パートは始めていない（`notes/pag2_gate_G3_20261204.md`）。後注 2026-12-04 18:4x（統合照合 XXXI の中 1・中 2・低 7）：草稿の段落の括弧書き（確信度、関数体、一つに決める要求）は構築側が提案文の外に足したもので、XXXI の指摘で、確信度を「一つに決まらない」は高、「既知の部品から短く出る答え」は盲検の中〜高と分け、一つに決める要求を、関数等式の定数をそのまま入れる要求（Gram 点）と、より強い要求（de Branges 型）に分けた（要旨。草稿の文面は rev 175〜179、台帳 L66）。統合照合 XXXIII の指摘で、de Branges 型に、切断した区間の模型では満たせず、de Branges 空間の族で読み直すと GRH と同値（確信度：中〜高）という限定を足し、規約そのものも選択肢に入れた（要旨。rev 180〜182、台帳 L67）。統合照合 XXXIV の指摘で、de Branges の答えは盲検の依頼文が de Branges 空間を挙げていたので独立でないこと、6.5 の N7 の出所と照らしていないこと、s = 1/2 の評価の規約、確信度の範囲、関数体の違いを足した（rev 185〜188、台帳 L68。「確信度の範囲」は統合照合 XXXVI の極低 20 で足した）。後注 2026-12-04（統合照合 XXXV の低 3）：この文の旧文（鉤括弧で引き、XXXIV の直しがなかった）はコミット 96d60c4 の CLAUDE.md。
+- **関門 CY（A1 をカラビ・ヤウ多様体の L 関数のルート数に広げる）の答えを草稿に入れた（2026-12-05 15:59、著者の決定「反映してください」）**：構築側の問い「草稿 1 の第 6 章か 2.3 に、次の一文を足すことを提案します。…入れるかどうか、入れる場合はどちらの節にするかを決めていただけますか」への答え。著者は節を指定しなかった。構築側の記録：草稿 1 の 2.3 の G3 の段落の後に rev 214 で 1 段落を足した（置き場所は構築側の判断。A1 を高次の L 関数に広げてもルート数は構成から出ず公準のまま、両立の条件は（カスプ的な部分の）新形式の直線で位相を自己双対な成分ごとの符号 ±1 に絞るだけ（旧形式の空間では U はスカラーに決まらない）、剛 CY3 では無限素点の局所定数は 1 で符号はすべて有限の悪い素数から来る）。根拠は関門 CY の盲検の問いテストと対照群テスト（「構成から出ない」は盲検：確信度 高、対照群：中〜高。残余なしは盲検：中〜高。照合者の文脈に CLAUDE.md が入っていた。両方の依頼文が 1 次の場合の答え（公準であること）を、盲検の依頼文が自己双対での ±1 を前提として与えていたので（主語の分け方は 統合照合 XXXVII の極低 5）、主問いの一致と ±1 はこれから独立ではない）。パートは始めていない（`notes/pag2_gate_CY_20261205.md`）。後注 2026-12-06（統合照合 XXXVI の中 2・中 4）：この項の旧文（±1 の限定と誘導の断りがなかった）はコミット b0f07f9 の CLAUDE.md。草稿の段落とこの項は照合を受けていない（台帳 L70）。（後注 2026-12-06 16:1x、統合照合 XL の極低 7：その後、草稿の段落とこの項は統合照合 XXXVI〜XL で照らした（台帳 L70〜L77）。）
+- **草稿 1 を閉じ、第 2 版へ（2026-12-06 19:4x、著者の選択）**：構築側の問い（本線の次にどれを進めるか）で、著者は「草稿 1 を閉じ第 2 版へ（推薦）」を選んだ（選択肢の文面と説明は構築側：「後注・照合の経緯を本文から記録へ移し、読む版を土台に正本を作る。内容は変えず、照合で地位を確かめる」）。構築側の記録：草稿 1 の本文タブは rev 239 で閉じ、照合の経緯の所在は Docs の履歴・台帳・`records/` とする。第 2 版は同じ Docs の新しいタブ「第 2 版」に、読む版（rev 48 の markdown）を土台として、読む版で落としていた留保・帰属のうち主張を減らす方向のものも草稿 1 から写し直して作った（`records/draft2/draft2_v1_source.md`）。読む版タブは更新をやめ、記録として残す。上の「草稿 1 が進行中」は、この後は第 2 版を指す（構築側の後注。もとの文は残す）。照合を受けていない（台帳 L80）。（後注 2026-12-06 20:1x、統合照合 XLII の低 1：第 2 版は読む版を土台に縮めたので、主張を減らす方向の削除（主張とその根拠を一緒に外したもの）がある。XLII が挙げた留保は草稿 1 から戻し（台帳 L81）、XLIII が挙げた残りの留保も戻した（台帳 L84。2026-12-09、統合照合 XLIII の極低 2 で直した。旧文「留保は XLII の指摘で草稿 1 から戻した（台帳 L81）。」はコミット 989dc45 の CLAUDE.md）。食い違いがあれば草稿 1 の本文 rev 239 を正とする。）
+- **Connes–Consani（arXiv:2609.00299）との照合と符号つきの反転（2026-12-10、別のチャット）**：著者の決定は 2 つ。13:42「導入しない（反転は W、核は Hartley のまま）」（符号つきの反転 W_s：[a:b] ↦ [−b:a] について。13:27 の著者の決定「関門にかけます。その上で導入可否を決めます。」による関門 S の後）。13:48「このまま第2版に入れてよいです」（照合者の指摘 F1（先行の実現）への対応の段落について）。構築側の記録：第 2 版タブ rev 52 に段落「先行との関係（無限素点の重なり）」を入れた（文面は構築側。「無限素点で無限大と無限小が重なり合う」という着想そのものは本理論の新しい点として書かない）。関門 S は盲検で残余なし（確信度：中）、対照群で「ε_∞ = Hartley の因子」は ℚ に固有（確信度：高）。照合者の指摘 F2・F4 は未処理。経緯と作業ファイルの所在は `handoff/PAG2_handoff_session_20261210.md` と `notes/pag2_cc2609_and_gate_S_20261210.md`（作業ファイルはリポジトリにない）。照合を受けていない（台帳 L86）。（後注 2026-12-10 20:5x、統合照合 XLV：F2 は 19:0x〜19:1x に関門 F2 で応答し（§1 の後注、台帳 L87）、19:08 の著者の指示（文面の記録は台帳 L87 と引き継ぎメモで、原文と照らした記録はない）（後注 2026-12-11 06:1x、統合照合 XLVII の低 1：構築側がチャットの記録で、19:08 の文面は自由入力の著者のメッセージの原文で、選択肢への回答ではないことを確かめた。範囲（第 2 版 (iv) の後半を含むか）は構築側の読み。台帳 L89・L90）で第 2 版 rev 53〜55 に書いた。未処理は F4。関門 S の盲検の依頼文には構築側が W_s = W ∘ t_{−1} を書き込んでいて、盲検はこれから独立ではない。「ℚ に固有」の根拠の範囲は、F_q(t) の q ≤ 27 の 8 個のうち全指標で一致するのが q = 3 だけ、というもの（Beurling の一般化素数での照合は記録にない。2026-12-10 21:1x、統合照合 XLVI の極低 5 で直した。旧文「Beurling の一般化素数は試していない」はコミット e0f5768）。上の鉤括弧の「無限素点で」は、§1 の原文では「無限素点では」（第 2 版は rev 56〜65 で原文に揃えた）。「決定は 2 つ」は 13:42・13:48 を指し、13:27 は関門にかける決定。台帳 L88。）（後注 2026-12-11 06:1x、統合照合 XLVII の低 4：この項の本文の「照合を受けていない（台帳 L86）」は書いた時点の状態で、この項は統合照合 XLV・XLVI で照らした（L86 は閉じた）。その後の直しは台帳 L89・L90。）
+- 文献照合：MathSciNet は実施しない（著者の決定）。zbMATH は実施済みで、候補の地位を変える項目はなかった（`notes/pag2_literature_zbmath_20261126.md`）。
+- 詳しい経緯（Part 248〜262、方向 α・β・γ、監査、内部重複の監査結果）は `CLAUDE-history.md` §2・§5・§7 と各ノート。
+
+## 3. 結果の地位
+
+- 殻代数 A_N は ℤ/N 上の軌道 Schur 環（cyclotomic S-ring）から来る可換アソシエーションスキームの **Terwilliger 代数 T(0) そのもの**（D_t ＝ 基点 0 の双対冪等元 E*_t、E_t ＝ Bose–Mesner の原始冪等元、A_N = ⟨D_s, E_s⟩ = ⟨M, M*⟩）。辞書は `notes/pag2_terwilliger_dictionary.md`。
+- **既知**として扱う（新規と書かない）：素冪の Wedderburn 分解・次元（Part 225–226 ＝ BST 2010、Bastian–Humphries 2026）、テンソル分解（Part 228 ＝ 直積の T(A×B) ≅ T(A)⊗T(B)）、z(χ) の冪根分類（Chowla–Mordell／Odoni／Funakura）、ラマヌジャン和と DFT（古典）、Part 241・242（既知の基本観察／hyper-duality、確信度：中）。
+- **新規性の主張は次の候補に限る**（未確定。断定せず、確信度を添える）：
+  1. 生成の分類（Part 245–248）。構造定理と、次元公式からの数行の系（⟨M*, E_N⟩ = A_N ⇔ N ∈ {1,4} ∪ 素数）を除き、残るのは項目 66（2 つの双対な代数の和の条件。宣言 `sumSub_eq_shellAlg_iff` は PAG249（Part 245））と項目 67〜69（完全な分類）で、範囲は合成数の N（確信度：中）。評価は「小さいノートの水準」で、新しい現象ではなく「誰も書いていない計算」。外部での新規性の留保は付けない。検索語：Terwilliger algebra, orbit Schur ring, cyclotomic S-ring, dual Bose–Mesner algebra, generated by, generating set。
+  3. Part 258（PAG262）の不存在の側［新規候補（小さい）］：N ∣ M で素数 p が N と M/N の両方を割るとき、引き戻しと両立し殻を混ぜない単位的な代数準同型 A_N → A_M はない（確信度：低〜中）。「殻を混ぜない」は強い読み（φ(D_s) は D_t の、φ(E_s) は E_t の線形結合）。弱い読み・非単位的な写像・別の両立条件は、主張の外の別の問いとして残る。存在の側は既知（Hanaki–Kim–Maekawa の直積の定理）。**外部（応募書類を含む）で新規性として使わない**（留保は付いたまま。MathSciNet をやめたので条件は満たされないまま残る）。文献照合の記録は `notes/pag2_candidate3_literature_builder.md`。
+  - かつての候補 2（定理 2.6 の提示形）は外れた。組み合わせ（α_{χ̄} = −α_χ とルート数）は既知の結果からの短い帰結（確信度：高）。この組み合わせを書いた文献は見つからなかった（確信度：中）が、新規性の根拠にならない（確信度：中〜高）。ルート数が条件を満たすことは整合性の確認で、A1 の導出ではない。反転の条件は境界ユニタリの実性と同値（CW が境界条件を保つ。手計算と数値）。Lean では PAG16・PAG173・PAG198 の 3 定理から出るが、組み合わせた 1 つの文は未形式化。近い先行は Burnol、Ibort–Lledó–Pérez-Pardo の例 7.1・7.2。
+- §3 の書き換えは著者の承認の後に行う（2026-11-28 以降は、冒頭の「この文書の文面」の決定により Claude の判断で行い、記録する。§3 の中の著者の判断の記録は書き換えない）。
+- 構造が必要なら、再証明せず辞書経由で文献を引く。
+
+**Part 250〜262 の地位（基礎文書に書くときの注意。詳細は索引と各ノート）**
+- Part 250：示せたのは「ℝ の中に基礎が、全不連結だがどの尺度でも鎖でつながる稠密な部分集合として入っている」こと（教科書的な例の対数座標版）。新規候補なし。「解像度を落とすと直線が現れる」は示せていない（商を取ると 1 点につぶれ、ℝ は完備化（ε → 0 の側）から現れるうえ、ℝ は定義に最初から使われている）。
+- Part 251：「イデール類群で稠密」は構造定理 C_ℚ ≅ Ẑ^× × ℝ_{>0} の同一視のもとでの読み（Lean にしていないもの：unitSys ≅ Ẑ^×、極限の普遍性・コンパクト性・位相群性、構造定理）。
+- Part 252〜254 の U_N は A1 の位相を定義として入れた作用素で、A1 は導かれていない。
+- Part 259：(iii) を外したときの奇数の場合の一意性は数値のみ。代数構造と制限テンソル積との同型は Lean の外。添字の順序は有向でない。
+- Part 260：`DirectedSystem` としての束ねと極限、像が角全体であること（見込み）、群環の側で Bost–Connes の ρ と一致すること（数値）は Lean の外。D 側が殻の span に入らないことは (2,4) の証人のほかは数値。対照群は ℤ/p^e の段に当たる場合だけ試した。第 5 章の留保「代数版にはならない」は単位元を保つ写像についての文と読み直す（索引 5.5）。
+- Part 261：局所的な単位元の文は一般論で、非単位的という内容を運ぶのは左単位元がないことだけ。
+- Part 262：「符号つきの形は Long–Pigno–Pinner の式 (10)」という帰属は誤り（その式は符号のない比）。符号つきの形を書いた文献は見つかっていない。
+- 2026-11-12 の再監査で弱めた結論：文献で照合したのは 14 件中 4 件。「問いは残らない」は「照合した範囲では見つかっていない」（確信度：中以下）。
+- 方向 β：単位元を保つ写像の帰納極限として立てる道は閉じた（Part 258。弱い読み・非単位的な写像・別の両立条件は答えの外。互いに素な段だけの系は別）。
+- 事前登録の残候補 K2〜K4 は、残余が計算だけか空であり、短期層の在庫として保持する。
+
+## 4. 作業の進め方
+
+- パートのサイクル：Python で数値照合 → Lean（sorry 0・警告 0）→ `#print axioms` → ノート＋xlsx。ノートの題名は「アーデル射影幾何」（旧称「アデール射影幾何 2.0」は使わない）。
+- 新しいパートの基準：幾何・大域・極限の言葉の問いに答えるか。代数内部の問い（中心の記述、生成元を足した代数の分類など）は主役にしない。有限レベルの代数は局所計算の装置として使う側に回す。冒頭に、本来の道（§1）のどの問いに仕えるかを書く（書けなければ始めない）。
+- **着手前の 4 点**（Lean の前に書き、推薦案として 1 つに絞ったものだけ始める）：(1) 問いを幾何の言葉（点・無限素点・貼り合わせ・大域・極限）で書く（2026-11-28 に「解像度・創発」を外した）、(2) 既存分野の言葉への最善の翻訳（写像は義務）、(3) 翻訳しても消えない残余を明示（空なら始めない。計算の細部だけなら短期層の小さいノート）、(4) 残余の文に対照群テストをかけ、結果を併記する。加えて、盲検の問いテストと内部照合（§6）。
+- **選択の委任**：構築側は関門（4 点・盲検の問いテスト・対照群テスト）を通した推薦案を 1 つに絞って出し、着手は著者側 Muse の決定による。（2026-11-28 20:41 から一旦解除。§2 の注）何を選び、なぜかを記録する。著者はいつでも覆せる。
+- 判断の経路は 1 つ：このファイルと著者側の申し送りを唯一の記録とする。構築側のセッションで著者が選んだことは、引き継ぎメモに残して著者側へ戻す。（後注 2026-12-02：この文は旧版 §2 の診断（二重の経路がずれの原因）から短縮版（2026-11-27）で構築側が規則にしたもの（照合 M8）。著者は 19:2x に「そのまま採る」を選んだ（選択肢の文面は構築側）。）
+- パート番号は「Part n（PAGm）」と併記する。
+
+## 5. してはいけないこと
+
+- 既知の結果（§3）を新規と書くこと。新規性の主張は §3 の候補に限り、確信度を添える。
+- 著者の定義（§1）を形式化済みのように書くこと。解釈の層だからといって定義を勝手に直すこと。
+- A1 を「導かれた」と書くこと。
+- 数値確認を証明と書くこと。
+
+## 6. 失敗の検知（収束アラームと照合）
+
+収束は結果ではなく兆候で検出する。
+
+**兆候（出たら報告）**
+1. 標準的な定義で作れる対象に自前の名前を付けている（普遍性・双対性・生成・中心・可換子などで定義される対象は、ほぼ確実に文献名を持つ）→ 構造定理を証明し始める前に文献名の候補を検索し、候補と検索範囲を報告する。
+2. 問いが「構造・分類・次元」型で 3 パート続いた → 監査を提案する。
+3. 文献照合の実施記録がないパートが 10 連続 → 黄色信号として報告する。
+4. 初等的な部品の組み合わせだけで進み続ける → 既知の領域を歩いている兆候として扱う。
+
+**常時の仕組み**
+- 辞書（自前の用語 → 文献の用語）を生きた文書として維持する。右列が空の行が 5 件たまったら、新規パートを始めず、まず右列を埋める調査を提案する。
+- 盲検の命名テスト：自前の名前を中立な記号に置き換えた定義だけを、文脈を共有しない新しいエージェントに渡し、文献名の候補を挙げさせる。返った候補は実在の文献で照合してから辞書に記録する。
+- 盲検の問いテスト：新しい問いの前に、その定義と文だけを同様に渡し、「既存の結果か。どの文献が答えを持っているか」を聞く。返った答えは着手前の 4 点（残余の明示）に反映する。
+- パートを閉じる条件：主要結果すべてに［既知／再導出／新規候補］のラベル。新規候補には検索ログ（語・先・範囲）と「見つからなかったは不存在の証明ではない」を添える。
+- 言い直しテスト（10〜20 パートごと）：既存分野の言葉だけで言い直させる。成功したら著者に報告する。言い直せることは「新しい概念が要らなかった」ことだけを示し、「新しい内容がない」証拠にはしない。このテスト単独の弁別力は弱い。
+- 対照群テスト：算術的・大域的な内容の文は、関数体 F_q(t)（ノルムの像は q^ℤ で、連続な直線は出ない）と Beurling の一般化素数でも成り立つか確かめる。言い直しテストに併せて行う。成り立つ文は ℚ に固有の算術ではなく形式と稠密性だけの文として扱う。とくに、素数の対数の稠密性だけで成り立つ文には算術の内容がないものとして扱う。
+- パートごとに、辞書の未記入件数と文献照合の未実施の連続数を報告する。閾値を超えたら、新規パートの開始ではなく監査を提案する。
+
+**円環（第 2 の型）**：目標の量（またはそれと等しい情報）を公理・重み・位相として入れて読み替える（注入→回収）、目標と同値な条件を前進と見る（同値性の循環）、構成から自明な形の一致。成果を出す前に：
+1. 依存表：主張ごとに入力（公理、注入した重み・位相、借りた定理）を列挙する。目標の量そのもの、またはそれと等価な情報が入力側にあれば円環として報告する。
+2. 除去テスト：疑わしい入力を 1 つ外して結論が残るか確かめる。消えるなら「導いた」ではなく「入れて読み替えた」と書く（例：A1 を外すと位相は自由に戻る）。
+3. 同値性と情報量：課した条件が目標と同値でないか確かめる。対応を主張するなら情報量（数え上げの増え方など）を比べ、桁が合わなければ対応を主張しない。
+
+**その他の型**（第 1 の型だけが文献照合を要し、以下は内部の照合で検知できる。詳細は著者側の `failure-patterns-audit.md`。リポジトリにはない）：
+- 第 3：主張の格上げ。散文の最上級・必然・同型・生成の語は、対応する定理の形式文と突き合わせる。形式文が書けない主張は格下げするか［観察］に置く。訂正表は各パートの定例とする。題と主張文は Lean の形式文が確定した後に、形式文から起こして書く。
+- 第 4：問いの誤設定。先に障害量（欠損指数、不変量、次元の数え上げ）を計算し、反対方向（反例・非一意性）を 1 回検討する。
+- 第 5：境界ケース。数値に退化ケース（r = 0、p = 2、最小の法、空和、自明指標）を必ず入れる。
+- 第 6：素朴な一般化。証明の前に反例探索。照合表に「反例」の列を常設し、「常に」「必ず」の語が出たら探索範囲を広げる。
+- 第 7：数値ノイズ。反例と言う前に誤差の出所（条件数、桁落ち、打ち切り）を見積もり、別法で確かめる。「反例ではない」と判定した場合も根拠を残す。
+- 第 8：規約の人工物。主張を提示する前に、正規化・規約を変えても主張が残るか確かめる。規約を変えて消える「現象」は現象として報告しない。
+- 第 9：工程のドリフト。ファイルの版と番号対応を確かめる（設計番号と Lean 番号のずれ、草稿と完成版の併存。正本は LEAN.zip 側、対応は著者側の `archive-catalog.md`）。
+- 第 10：創発の修辞。「現れた・生成した・繋がった」には、新規なのはどの定理のどの項かを必ず添える。書けなければ［観察］。問いの側でも創発を先取りしない。
+- 第 11：形式文のずれ。主定理ごとに、ノート作成前に、非空虚性の証人の構成、仮定を 1 つずつ外した文での小さいパラメータの反例探索、ノートを見せない別のエージェントによる形式文と定義だけからの逆翻訳と主張との照合、を行う。
+- 第 12：内部の重複。着手前と閉鎖前に、自分の鎖全体（PAG.lean・PAG2〜6 を含む）の機械的な重複照合（`records/audit_internal/`）と、使う対象・構成の名前による言葉の検索（Mathlib を含む）を行う。機械的な照合は「型の違う同じ構成」を拾えない。新しい定義の前に同じ式の定義を探す。重複は「同じ文（A）／直ちに出る（B）／近い（C）」で書き分け、C の判定を確定した事実のように書かない。「見つからなかった」を「重複はない」と書かない。
+
+**照合の手続き**
+- 中身・主張・新規性の検知（第 1・2・3・10・11 の型）は、構築と同じ文脈で自己監査せず、検査対象だけを渡した新しいエージェントで行う。定例の照合はパートを閉じる際に行う。渡すのは形式文の全文と定義だけで、散文と他の照合者の出力の要約は渡さない。依頼文は定型文。検査側には判定ではなく成果物（証人・反例・逆翻訳の文）を出させる。依頼文の全文と所要時間を記録する。
+- 新規候補を主張するパートと主定理級の主張があるパートは、著者側の別チャット（Muse）でも二重に照合する。
+- 照合で文面を直すときは、ノート・表・Lean の docstring と冒頭説明のすべてに同じ直しを入れ、照合までを 1 組とする。照合の後に直した文面・追加した項目は、閉じる前に再照合する（止め方は下の停止規則）。
+- 照合の後の直しは、主張を変えない直しでも、その直しを入力に含む照合を受けるまで台帳（`notes/pag2_tail_ledger.md`）に残す。台帳の閉鎖は、直しを入力に含んだ照合に基づいてだけ宣言し、「主張を足していない」という自己申告を根拠にしない。
+- **停止規則**：最後の照合の指摘が低・極低だけで、主張を強める文の追加と、著者の判断の記録の書き換えがどちらもなければ、残りの直しは次のパートの統合照合に載せて閉じてよい。主張を変える直しがあれば、もう 1 回だけ統合照合を行い、その後はこの規則で閉じる。判断の記録は書き換えず、根拠の内訳は後注として足す。
+  - **読み（2026-12-02 19:1x、著者の決定）**：「もう 1 回の後は閉じる」（構築側の選択肢の文面：もう 1 回の照合で中以上が出ても台帳は閉じ、直しは次の台帳に回して、次の照合で必ず照らす）。照合者の読み（中を直したらもう 1 回）は採らない。L45 の閉じ方（2026-11-28、XVIII の後）はこの読みで確認された。L44 の閉じ方（2026-11-28、XVI の後）も同じ読みで確認された（2026-12-02 19:2x、著者の選択「確認済みとする」。選択肢の文面は構築側）。
+  - **読み（2026-12-09 21:5x、著者の選択）**：照合の後に留保（範囲の限定や根拠）を落とした直しは、「主張を強める文の追加」に数える（著者は「強める方向に数える（推薦）」を選んだ。選択肢の文面と説明は構築側：「範囲が広がる留保の落としがあれば、もう 1 回照合する。CLAUDE.md §6 の「読み」に記録する」）。構築側の記録：統合照合 XLIII の低 3 で、L79・L80 を閉じたときの構築側の読み（数えない）に著者の確認がないと指摘されたことへの答え。この読みでは L79・L80 の後にもう 1 回の照合が要り、L81 を照らした XLIII がそれに当たる（台帳の閉じた項目の L79・L80 の行に後注）。（後注 2026-12-09 22:1x、統合照合 XLIV の低 1：この項の主文の「留保（範囲の限定や根拠）」は構築側の問いの文面で、著者が選んだ選択肢の説明は「範囲が広がる留保の落としがあれば、もう 1 回照合する」だった。範囲を広げない根拠だけの落としにこの読みを当てるかは、問いと選択肢の説明で書き方が分かれていて、著者は決めていない。それまで構築側は、根拠の落としも数える側（照合が増える側）で扱う。照合が、対象の中に前からあった落とし（照合にかけた台帳の直しではないもの）を見つけた場合は、その台帳の直しが強める文を足したかで閉じ方を決め、見つかった落としの直しは次の台帳に回す（構築側の読み。台帳 L84・L85）。）
+  - **読み（2026-12-09 22:13、著者の決定）**：範囲を広げない根拠だけの落としも、「主張を強める文の追加」に数える。著者の回答は「照合を増やす」で、構築側の問い「範囲を広げない「根拠」だけの落としも、強める方向に数えますか。お決めになるまでは、数える側（照合が増える側）で扱います」への答え（回答の読みは構築側）。上の項の後注の「著者は決めていない」はこれで閉じた。
+  - **読み（2026-12-11 06:0x、著者の選択）**：照合が、対象の中に前からあった落とし（その台帳の直しではないもの）を見つけたときは、その照合にかけた台帳ももう 1 回照合する（著者は「もう 1 回照合する」を選んだ。選択肢の文面と説明は構築側：「前からあった落としが見つかったら、その台帳ももう 1 回照合にかける」）。構築側の読み（その台帳の直しが強める文を足したかで閉じ方を決める。L84・L85 で使った）は採らない。構築側の記録：この読みでは、XLIV（L80 由来の落としを見つけた）の後に閉じた L84 と、XLV（L80 由来の落としを見つけた）の後に閉じた L83・L85 に、もう 1 回の照合が要る。次の統合照合（XLVIII）でこれらの直しの中身を照らす（台帳 L90）。（後注 2026-12-11 06:3x、統合照合 XLVIII の低 2・低 3：この項の主文の「その照合にかけた台帳」は、選択肢の説明の「その台帳」の構築側の言い換えで、照合が増える側に広い。L81 を対象から外したのは、XLIV が L81 にとって 2026-12-02 の読みの「もう 1 回」だったことによる構築側の判断。XLVI・XLVII が前からあった落としを見つけたかの検討は記録になかった（XLVII の低 2 は rev 52 からあった (iii) の文を見つけている）。「もう 1 回」に当たる照合（XLVIII など）が前からあった落としを見つけたとき、この読みと 2026-12-02 の読み（もう 1 回の後は閉じる）のどちらを優先するかは著者に返した。台帳 L91。）
+  - **読み（2026-12-11 07:0x、著者の選択）**：「もう 1 回」に当たる照合が、対象の中に前からあった落としを見つけたときは、その台帳は閉じ、見つかった落としの直しは次の台帳に回して次の照合で必ず照らす（2026-12-02 の読みを優先する）。著者は「閉じ、直しは次へ（推薦）」を選んだ（選択肢の文面と説明は構築側：「12-02 を優先。その台帳は閉じ、見つかった落としの直しは次の台帳に回して次の照合で必ず照らす。照合が終わらなくなるのを防ぐ」）。構築側の記録：XLVIII は L83・L84・L85 にとっての「もう 1 回」で、前からあった落とし（第 2 版 6.7 の文 4 の断り）を見つけたが、この読みで L83・L84・L85 は閉じたままとし、直しは台帳 L91 にある（6.7 の文 5 の ℚ の列は L91 では記録で代え、L93 で 4 列目に戻した。統合照合 L の極低 3 で足し、LI の極低 3 で「4 列目に」を足した。旧文はコミット 4d9ee2c の CLAUDE.md、LI の直しの前の文はコミット 5ada3ad の CLAUDE.md）。（後注 2026-12-11 07:1x、統合照合 XLIX の極低 4：XLVIII が見つけた前からあった落としは、6.7 の文 4 の断りのほか、第 2 版の「著者の判断待ち」の食い違い（XLVIII の低 5）と 6.7 の文 5 の ℚ の列（極低 7）。）
+- **役割を分けた照合を定例にする（2026-12-11 20:33、著者の決定「役割を分けた照合を定例にする」）**：構築側の問い（2026-12-10 21:1x「役割を分けた照合を定例にするかどうかも、試行 1 回の結果から決めていただけます」）への答え。構築側の記録と読み（著者の確認待ち。著者はいつでも覆せる）：統合照合は、役割 A（主張の強めと留保の落とし）・B（帰属と著者の記録）・C（事実・所在・数値）の照合者 3 人を並行で走らせ、範囲に関門・盲検の答えや A1 にかかわる主張があるときは D（円環：注入→回収）を足す。互いの出力は見せず、入力は同じ。依頼文の型は `records/ledger_XLV/integrated/request_XLV_{A,B,C,D}.md` の役割の部分。定型の照合者 1 人は置かない。停止規則の「最後の照合の指摘」は、その回の全役割の指摘の和とする。パートを閉じるときの定例の照合（形式文の逆翻訳など）、関門の盲検・対照群、クリーンルームの再導出は、この決定の範囲の外。試行の記録は `records/trial_20261210_roles_cleanroom/`（1 回の比較で、照合者の当たり外れと役割の効果は分けられていない）。台帳 L101。
+- 既知の対象との一致・目標の情報の注入・形式文の自明化の兆候を見つけたら、定義と A1 は変えず「指摘」として著者に報告する。
+
+## 7. 参照
+
+- `CLAUDE-history.md`：2026-11-26 時点の全文（判断の経緯・根拠の正文）。英語版は `CLAUDE.en.md`（短縮版の訳）と `CLAUDE-history.en.md`（旧英訳の全文）
+- `notes/pag2_founding_material_index.md`：基礎文書の索引
+- `notes/pag2_terwilliger_dictionary.md`：辞書
+- `notes/pag2_tail_ledger.md`：照合の尾の台帳
+- `notes/pag2_projection_material.md`：「射影」の材料
+- `notes/pag2_candidate3_literature_builder.md`：候補 3 の文献照合
+- `notes/pag2_audit_after_part251.md`：残る問いの棚卸し監査
+- `notes/pag2_beta_registration_check.md`・`notes/pag2_gamma_corner_preregistration.md`：方向 β・γ の記録
+- `handoff/`：引き継ぎメモ（最新は Part 259 の後。それ以降の経緯は notes とコミットの記録）
+- `records/audit_internal/`：内部照合の道具
+- `records/claude_md_slim_check/`：短縮版の網羅性の照合（依頼文・出力・直し）
+- 著者側にあってリポジトリにないもの：`failure-patterns-audit.md`（失敗の型の監査）、`novelty-audit.md`（新規性の精査）、`archive-catalog.md`（アーカイブの目録とパート対応表）、`what-is-aadel-projective-geometry.md`、`strategy-nonconvergence.md`、`emergence-next-directions.md`、`preregistration-delta-first-consequence.md`、`founding-document-outline-20261115.md`、`remaining-questions-inventory.md`
