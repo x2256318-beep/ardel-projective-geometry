@@ -1,0 +1,10 @@
+（著者が渡したファイル（2026-12-24 07:21）の写し。著者側（Muse）の環境、コミット d6b8db6 の版。lake env lean drafts/PAG270_witness.lean：exit 0、警告 0 との報告。）
+
+'PAG.Part270.Witness.BSproj_one_south' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.BSproj_north_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.BNproj_south_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.BNproj_one_north' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.ev45_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.ev45_candidateA_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.ev45_candidateB_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.exists_candidateA_ne_candidateB' depends on axioms: [propext, Classical.choice, Quot.sound]
