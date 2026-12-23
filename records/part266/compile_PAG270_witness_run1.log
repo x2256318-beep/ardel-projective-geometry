@@ -1,0 +1,18 @@
+（著者のメッセージ（2026-12-24 07:08）に貼られたログの写し。実行は著者側（Muse）の環境、2026-12-24 06:52〜06:55 の報告の中、コミット f4ea9c2 の版。
+ lake build PAG270 は成功（7037 jobs）、lake env lean drafts/PAG270_witness.lean は exit 0 との報告。1 件目と 2 件目の警告の置き換えの表示（取り消し線）は文字だけに直した。）
+
+drafts/PAG270_witness.lean:34:2: warning: Try this:  haveI → have
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+drafts/PAG270_witness.lean:38:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Hint: Replace the deprecated name:  if_neg → ite_eq_right
+'PAG.Part270.Witness.BSproj_one_south' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.BSproj_north_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.BNproj_south_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.BNproj_one_north' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.ev45_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.ev45_candidateA_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.ev45_candidateB_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PAG.Part270.Witness.exists_candidateA_ne_candidateB' depends on axioms: [propext, Classical.choice, Quot.sound]

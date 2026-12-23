@@ -10,7 +10,9 @@ A と B が違う純テンソルの入力があることを出す。
 
 範囲：点 ([0:1], [1:0]) が、P¹(ℤ/45) の 2 つのチャートのどちらにも入らない 6 点の 1 つに当たることは、
 この文の外（数え上げは `records/part266/numeric/six_points.py`）。
-地位：未コンパイル（構築側の環境に Lean がない）。著者側でのコンパイルを待つ。短期層で、件数の外。
+地位：コミット f4ea9c2 の版は、2026-12-24 に著者側（Muse）の環境で通った（終了コード 0、8 件とも標準の 3 公理、警告 2 件。
+ログは `records/part266/compile_PAG270_witness_run1.log`）。その後、警告 2 件（`haveI` と非推奨の `if_neg`）を直した。
+直した版の再コンパイルは未了。短期層で、件数の外。
 -/
 
 namespace PAG.Part270.Witness
@@ -31,11 +33,11 @@ theorem BSproj_one_south (K : ℕ) (hK : 1 ≤ K) :
 /-- 南の畳み込みは、北だけの点 [1:0] で 0。 -/
 theorem BSproj_north_zero (K : ℕ) (hK : 1 ≤ K) (Φ Ψ : ProjLine (p ^ K) → ℂ) :
     BSproj K hK Φ Ψ (mk ⟨(1, 0), 1, 0, by simp⟩) = 0 := by
-  haveI : Fact (1 < p ^ K) := ⟨Nat.one_lt_pow (by omega) hp.out.one_lt⟩
+  have : Fact (1 < p ^ K) := ⟨Nat.one_lt_pow (by omega) hp.out.one_lt⟩
   have h0 : ¬ IsUnit (0 : ZMod (p ^ K)) := not_isUnit_zero
   have e := projFun_north K hK (BSproj K hK Φ Ψ) 0
   rw [← e, BSproj, LinearEquiv.apply_symm_apply]
-  exact if_neg h0
+  exact ite_eq_right h0
 
 /-- 北の畳み込みは、南だけの点 [0:1] で 0。 -/
 theorem BNproj_south_zero (K : ℕ) (hK : 1 ≤ K) (Φ Ψ : ProjLine (p ^ K) → ℂ) :
