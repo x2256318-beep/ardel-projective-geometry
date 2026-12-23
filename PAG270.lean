@@ -1,7 +1,7 @@
 import PAG28
 
 /-!
-# Part 266（PAG270）：法 45 の対称な双線形演算の 2 つの組み立て（短期層、草稿）
+# Part 266（PAG270）：法 45 の対称な双線形演算の 2 つの組み立て（短期層）
 
 出所：Muse 側の補足 `bsym45-supplement-20261214.zip` の `Bsym45-transported-check-20261214.lean`
 （2026-12-14）。著者の指示（2026-12-23 22:33「番号を振り直す。内容を精査する。正しければ採用する。」）により、
@@ -10,7 +10,11 @@ import PAG28
 宣言の中身は変えていない。末尾に、CRT の同型が反転 `Wproj` を成分ごとの反転に移すことの補題
 `crt45ProjEquiv_Wproj` を構築側が足した。
 
-地位：未コンパイル（構築側の環境に Lean がない）。著者の手元でのコンパイルと `#print axioms` の確認を待つ。
+地位：コンパイル済み。草稿の版（コミット 078fadb の `drafts/PAG270.lean`）を、2026-12-24 に著者側（Muse）の環境で
+コンパイルし、終了コード 0、エラー・警告なし、`#print axioms` の 14 件はすべて propext・Classical.choice・Quot.sound だけ
+との報告を受けた（`records/part266/compile_result_PAG270_20261224.md`。構築側はログの原本を見ていない）。
+その後、構築側がコメントを直し、末尾に残りの 19 件の `#print axioms` を足してルートに移した（形式文と証明は変えていない）。
+この版の再コンパイルは未了（台帳 L133）。
 短期層で、件数 3,695 件の外（構築側の判断）。
 -/
 
@@ -681,7 +685,7 @@ open PAG.Part27
 
 /-- **CRT の同型は反転を成分ごとの反転に移す**：P¹(ℤ/45) ≃ P¹(ℤ/9) × P¹(ℤ/5) のもとで、
     `Wproj`（[a:b] ↦ [b:a]）は 9 成分と 5 成分の `Wproj` の組（対角の反転）に当たる。
-    構築側が足した補題（未コンパイル。証明は代表元の上の定義どおりの等式）。 -/
+    構築側が足した補題（証明は代表元の上の定義どおりの等式）。 -/
 theorem crt45ProjEquiv_Wproj (q : ProjLine 45) :
     crt45ProjEquiv (Wproj q) =
       (Wproj (crt45ProjEquiv q).1, Wproj (crt45ProjEquiv q).2) := by
@@ -691,3 +695,24 @@ theorem crt45ProjEquiv_Wproj (q : ProjLine 45) :
 end PAG.Part270
 
 #print axioms PAG.Part270.crt45ProjEquiv_Wproj
+
+-- 補助の補題（2026-12-24 に構築側が足した。全定理に付ける規則による）
+#print axioms PAG.Part270.Wpull_add
+#print axioms PAG.Part270.Wpull_smul
+#print axioms PAG.Part270.BsymProj_W
+#print axioms PAG.Part270.BSproj_add_left
+#print axioms PAG.Part270.BSproj_add_right
+#print axioms PAG.Part270.BSproj_smul_left
+#print axioms PAG.Part270.BSproj_smul_right
+#print axioms PAG.Part270.BNproj_add_left
+#print axioms PAG.Part270.BNproj_add_right
+#print axioms PAG.Part270.BNproj_smul_left
+#print axioms PAG.Part270.BNproj_smul_right
+#print axioms PAG.Part270.BsymProj_add_left
+#print axioms PAG.Part270.BsymProj_add_right
+#print axioms PAG.Part270.BsymProj_smul_left
+#print axioms PAG.Part270.BsymProj_smul_right
+#print axioms PAG.Part270.unimod45_iff
+#print axioms PAG.Part270.projRel45_iff
+#print axioms PAG.Part270.Wpull_BSproj_Wpull
+#print axioms PAG.Part270.Wpull_BNproj_Wpull
