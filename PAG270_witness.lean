@@ -13,7 +13,8 @@ A と B が違う純テンソルの入力があることを出す。
 地位：コミット f4ea9c2 の版は、2026-12-24 に著者側（Muse）の環境で通った（終了コード 0、8 件とも標準の 3 公理、警告 2 件。
 ログは `records/part266/compile_PAG270_witness_run1.log`）。警告 2 件（`haveI` と非推奨の `if_neg`）を直した版
 （コミット d6b8db6）は、同じ環境で警告 0 で通った（ログは `records/part266/compile_PAG270_witness_run2.log`）。
-その後に変えたのはこの冒頭のコメントと置き場所（`drafts/` からルートへ）だけ。短期層で、件数の外。
+その後に変えたのはこの冒頭のコメントと置き場所（`drafts/` からルートへ）だけ。形式文の逆翻訳は
+`records/part266/witness_check/`（食い違いなし。値 0 と 45/4 は、チャートの外を 0 で延ばす規約による）。短期層で、件数の外。
 -/
 
 namespace PAG.Part270.Witness
