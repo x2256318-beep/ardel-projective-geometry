@@ -1,0 +1,25 @@
+2 0 trivial: prod=0.5000-0.0000j (≠1 ⇒ χ≠1 は要る)
+3 0 trivial: prod=0.3333-0.0000j (≠1 ⇒ χ≠1 は要る)
+3 1 quad odd: et^2=-1.0000+0.0000j
+5 0 trivial: prod=0.2000-0.0000j (≠1 ⇒ χ≠1 は要る)
+5 1 odd non-quad: et^2=-0.4472-0.8944j
+5 2 quad even: et^2=1.0000-0.0000j (=+1, ⇒ odd は要る)
+5 3 odd non-quad: et^2=-0.4472+0.8944j
+7 0 trivial: prod=0.1429+0.0000j (≠1 ⇒ χ≠1 は要る)
+7 1 odd non-quad: et^2=0.7012-0.7130j
+7 3 quad odd: et^2=-1.0000+0.0000j
+7 5 odd non-quad: et^2=0.7012+0.7130j
+11 0 trivial: prod=0.0909-0.0000j (≠1 ⇒ χ≠1 は要る)
+11 1 odd non-quad: et^2=-0.8341-0.5517j
+11 3 odd non-quad: et^2=0.1742+0.9847j
+11 5 quad odd: et^2=-1.0000+0.0000j
+11 7 odd non-quad: et^2=0.1742-0.9847j
+11 9 odd non-quad: et^2=-0.8341+0.5517j
+13 0 trivial: prod=0.0769+0.0000j (≠1 ⇒ χ≠1 は要る)
+13 1 odd non-quad: et^2=0.4547-0.8907j
+13 3 odd non-quad: et^2=0.8321-0.5547j
+13 5 odd non-quad: et^2=0.9970-0.0772j
+13 6 quad even: et^2=1.0000-0.0000j (=+1, ⇒ odd は要る)
+13 7 odd non-quad: et^2=0.9970+0.0772j
+13 9 odd non-quad: et^2=0.8321+0.5547j
+13 11 odd non-quad: et^2=0.4547+0.8907j

@@ -47,6 +47,7 @@ noncomputable def epsT' (χ : MulChar (ZMod p) ℂ) : ℂ :=
 noncomputable def epsInf' (χ : MulChar (ZMod p) ℂ) : ℂ :=
   gaussSum χ⁻¹ (ZMod.stdAddChar (N := p)) / ((Real.sqrt p : ℝ) : ℂ)
 
+omit hp in
 lemma sqrt_mul_sqrt : ((Real.sqrt p : ℝ) : ℂ) * ((Real.sqrt p : ℝ) : ℂ) = (p : ℂ) := by
   rw [← Complex.ofReal_mul, Real.mul_self_sqrt (Nat.cast_nonneg p)]
   simp
@@ -102,21 +103,26 @@ theorem epsT_ne_one_of_quadratic_odd (χ : MulChar (ZMod p) ℂ) (hχ : χ ≠ 1
   rw [h, one_pow] at h2
   norm_num at h2
 
-/-- 非空虚性の証人：p = 3 に、2 次で χ(−1) = −1 の自明でない指標がある。 -/
+instance fact_prime_three : Fact (Nat.Prime 3) := ⟨by norm_num⟩
+
+/-- 非空虚性の証人：p = 3 に、2 次で χ(−1) = −1 の自明でない指標がある（ℂ 値のルジャンドル指標。
+書き方は PAG119 の `Lc_ne_one` と PAG129 の `quadraticChar_neg_one` の使い方に倣う）。 -/
 theorem exists_quadratic_odd_three :
     ∃ χ : MulChar (ZMod 3) ℂ, χ ≠ 1 ∧ χ.IsQuadratic ∧ χ (-1) = -1 := by
+  have hc : ringChar (ZMod 3) ≠ 2 := by rw [ZMod.ringChar_zmod_n]; norm_num
   refine ⟨(quadraticChar (ZMod 3)).ringHomComp (Int.castRingHom ℂ), ?_, ?_, ?_⟩
-  · intro h
-    have := congrArg (fun χ : MulChar (ZMod 3) ℂ => χ (-1)) h
-    simp only [MulChar.ringHomComp_apply, MulChar.one_apply (isUnit_one.neg)] at this
-    have hq : quadraticChar (ZMod 3) (-1) = -1 := by decide
-    rw [hq] at this
-    norm_num at this
+  · exact (MulChar.ringHomComp_ne_one_iff (f := Int.castRingHom ℂ) Int.cast_injective).mpr
+      (quadraticChar_ne_one hc)
   · exact (quadraticChar_isQuadratic (ZMod 3)).comp _
-  · simp only [MulChar.ringHomComp_apply]
-    have hq : quadraticChar (ZMod 3) (-1) = -1 := by decide
-    rw [hq]
+  · show ((quadraticChar (ZMod 3) (-1) : ℤ) : ℂ) = -1
+    rw [quadraticChar_neg_one hc, ZMod.card, ZMod.χ₄_nat_three_mod_four (by norm_num)]
     simp
+
+/-- 3 の証人を定理に当てた文：p = 3 に、ε_t ≠ 1 の自明でない指標がある
+（逆翻訳の照合者の指摘「証人と定理が結ばれていない」による）。 -/
+theorem exists_epsT_ne_one_three : ∃ χ : MulChar (ZMod 3) ℂ, χ ≠ 1 ∧ epsT χ ≠ 1 := by
+  obtain ⟨χ, h1, hq, hodd⟩ := exists_quadratic_odd_three
+  exact ⟨χ, h1, epsT_ne_one_of_quadratic_odd χ h1 hq hodd⟩
 
 /-- **4.** (ℤ/5)^× に 2 乗が 1 でない元がある（指数 4 > 2）。 -/
 theorem units_five_exponent : ∃ u : (ZMod 5)ˣ, u ^ 2 ≠ 1 := by
@@ -141,5 +147,6 @@ end PAG.Part271
 #print axioms PAG.Part271.epsT_sq_of_quadratic_odd
 #print axioms PAG.Part271.epsT_ne_one_of_quadratic_odd
 #print axioms PAG.Part271.exists_quadratic_odd_three
+#print axioms PAG.Part271.exists_epsT_ne_one_three
 #print axioms PAG.Part271.units_five_exponent
 #print axioms PAG.Part271.five_contrast
