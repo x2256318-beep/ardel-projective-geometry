@@ -1,0 +1,68 @@
+=== q = 3 ===
+k=1  chi(-1)=-1  eps_t=+0.000000+1.000000i  eps_inf=-0.000000-1.000000i  prod=+1.000000-0.000000i
+      g/sqrt q=+0.000000+1.000000i  chi(-1)g(chibar)/sqrt q=-0.000000-1.000000i  |eps_t - g/sqrt q|=3.3e-16  |eps_inf - conj(eps_t)|=7.2e-16  |g g(chibar) - chi(-1) q|=2.7e-15
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 1.1e-15
+      Q2(a) c=t-1: eps_t=-0.000000-1.000000i eps_inf=-0.000000-1.000000i eps_(t-1)=-1.000000+0.000000i prod=+1.000000-0.000000i
+=== q = 5 ===
+k=1  chi(-1)=-1  eps_t=-0.525731+0.850651i  eps_inf=-0.525731-0.850651i  prod=+1.000000-0.000000i
+      g/sqrt q=-0.525731+0.850651i  chi(-1)g(chibar)/sqrt q=-0.525731-0.850651i  |eps_t - g/sqrt q|=2.5e-16  |eps_inf - conj(eps_t)|=3.1e-16  |g g(chibar) - chi(-1) q|=2.4e-15
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 8.0e-16
+      Q2(a) c=t-1: eps_t=+0.525731-0.850651i eps_inf=-0.525731-0.850651i eps_(t-1)=-1.000000+0.000000i prod=+1.000000-0.000000i
+k=2  chi(-1)=+1  eps_t=+1.000000-0.000000i  eps_inf=+1.000000+0.000000i  prod=+1.000000-0.000000i
+      g/sqrt q=+1.000000-0.000000i  chi(-1)g(chibar)/sqrt q=+1.000000-0.000000i  |eps_t - g/sqrt q|=7.5e-17  |eps_inf - conj(eps_t)|=3.1e-16  |g g(chibar) - chi(-1) q|=3.3e-15
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 8.6e-16
+      Q2(a) c=t-1: eps_t=+1.000000-0.000000i eps_inf=+1.000000+0.000000i eps_(t-1)=+1.000000-0.000000i prod=+1.000000-0.000000i
+k=3  chi(-1)=-1  eps_t=+0.525731+0.850651i  eps_inf=+0.525731-0.850651i  prod=+1.000000-0.000000i
+      g/sqrt q=+0.525731+0.850651i  chi(-1)g(chibar)/sqrt q=+0.525731-0.850651i  |eps_t - g/sqrt q|=3.1e-16  |eps_inf - conj(eps_t)|=4.4e-16  |g g(chibar) - chi(-1) q|=1.8e-15
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 9.7e-16
+      Q2(a) c=t-1: eps_t=-0.525731-0.850651i eps_inf=+0.525731-0.850651i eps_(t-1)=-1.000000+0.000000i prod=+1.000000-0.000000i
+=== q = 7 ===
+k=1  chi(-1)=-1  eps_t=-0.922284+0.386514i  eps_inf=-0.922284-0.386514i  prod=+1.000000-0.000000i
+      g/sqrt q=-0.922284+0.386514i  chi(-1)g(chibar)/sqrt q=-0.922284-0.386514i  |eps_t - g/sqrt q|=3.1e-16  |eps_inf - conj(eps_t)|=1.6e-16  |g g(chibar) - chi(-1) q|=5.4e-15
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 1.1e-15
+      Q2(a) c=t-1: eps_t=+0.922284-0.386514i eps_inf=-0.922284-0.386514i eps_(t-1)=-1.000000+0.000000i prod=+1.000000-0.000000i
+k=2  chi(-1)=+1  eps_t=+0.895953-0.444148i  eps_inf=+0.895953+0.444148i  prod=+1.000000-0.000000i
+      g/sqrt q=+0.895953-0.444148i  chi(-1)g(chibar)/sqrt q=+0.895953+0.444148i  |eps_t - g/sqrt q|=1.6e-16  |eps_inf - conj(eps_t)|=8.1e-16  |g g(chibar) - chi(-1) q|=5.5e-15
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 2.6e-15
+      Q2(a) c=t-1: eps_t=+0.895953-0.444148i eps_inf=+0.895953+0.444148i eps_(t-1)=+1.000000-0.000000i prod=+1.000000-0.000000i
+k=3  chi(-1)=-1  eps_t=+0.000000+1.000000i  eps_inf=+0.000000-1.000000i  prod=+1.000000-0.000000i
+      g/sqrt q=+0.000000+1.000000i  chi(-1)g(chibar)/sqrt q=-0.000000-1.000000i  |eps_t - g/sqrt q|=2.4e-16  |eps_inf - conj(eps_t)|=4.1e-16  |g g(chibar) - chi(-1) q|=5.2e-15
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 8.3e-16
+      Q2(a) c=t-1: eps_t=-0.000000-1.000000i eps_inf=+0.000000-1.000000i eps_(t-1)=-1.000000+0.000000i prod=+1.000000-0.000000i
+k=4  chi(-1)=+1  eps_t=+0.895953+0.444148i  eps_inf=+0.895953-0.444148i  prod=+1.000000-0.000000i
+      g/sqrt q=+0.895953+0.444148i  chi(-1)g(chibar)/sqrt q=+0.895953-0.444148i  |eps_t - g/sqrt q|=4.6e-16  |eps_inf - conj(eps_t)|=1.6e-16  |g g(chibar) - chi(-1) q|=3.8e-15
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 1.8e-15
+      Q2(a) c=t-1: eps_t=+0.895953+0.444148i eps_inf=+0.895953-0.444148i eps_(t-1)=+1.000000-0.000000i prod=+1.000000-0.000000i
+k=5  chi(-1)=-1  eps_t=+0.922284+0.386514i  eps_inf=+0.922284-0.386514i  prod=+1.000000-0.000000i
+      g/sqrt q=+0.922284+0.386514i  chi(-1)g(chibar)/sqrt q=+0.922284-0.386514i  |eps_t - g/sqrt q|=1.0e-15  |eps_inf - conj(eps_t)|=5.6e-16  |g g(chibar) - chi(-1) q|=6.8e-15
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 1.9e-15
+      Q2(a) c=t-1: eps_t=-0.922284-0.386514i eps_inf=+0.922284-0.386514i eps_(t-1)=-1.000000+0.000000i prod=+1.000000-0.000000i
+=== q = 9 ===
+k=1  chi(-1)=-1  eps_t=+0.816497-0.577350i  eps_inf=+0.816497+0.577350i  prod=+1.000000-0.000000i
+      g/sqrt q=+0.816497-0.577350i  chi(-1)g(chibar)/sqrt q=+0.816497+0.577350i  |eps_t - g/sqrt q|=8.1e-16  |eps_inf - conj(eps_t)|=9.5e-16  |g g(chibar) - chi(-1) q|=2.2e-14
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 2.6e-15
+      Q2(a) c=t-1: eps_t=-0.816497+0.577350i eps_inf=+0.816497+0.577350i eps_(t-1)=-1.000000+0.000000i prod=+1.000000-0.000000i
+k=2  chi(-1)=+1  eps_t=-1.000000+0.000000i  eps_inf=-1.000000-0.000000i  prod=+1.000000-0.000000i
+      g/sqrt q=-1.000000+0.000000i  chi(-1)g(chibar)/sqrt q=-1.000000-0.000000i  |eps_t - g/sqrt q|=6.7e-16  |eps_inf - conj(eps_t)|=2.5e-16  |g g(chibar) - chi(-1) q|=5.8e-15
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 2.9e-15
+      Q2(a) c=t-1: eps_t=-1.000000+0.000000i eps_inf=-1.000000-0.000000i eps_(t-1)=+1.000000-0.000000i prod=+1.000000-0.000000i
+k=3  chi(-1)=-1  eps_t=+0.816497-0.577350i  eps_inf=+0.816497+0.577350i  prod=+1.000000-0.000000i
+      g/sqrt q=+0.816497-0.577350i  chi(-1)g(chibar)/sqrt q=+0.816497+0.577350i  |eps_t - g/sqrt q|=6.5e-16  |eps_inf - conj(eps_t)|=1.4e-15  |g g(chibar) - chi(-1) q|=2.0e-14
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 2.3e-15
+      Q2(a) c=t-1: eps_t=-0.816497+0.577350i eps_inf=+0.816497+0.577350i eps_(t-1)=-1.000000+0.000000i prod=+1.000000-0.000000i
+k=4  chi(-1)=+1  eps_t=+1.000000-0.000000i  eps_inf=+1.000000+0.000000i  prod=+1.000000-0.000000i
+      g/sqrt q=+1.000000-0.000000i  chi(-1)g(chibar)/sqrt q=+1.000000-0.000000i  |eps_t - g/sqrt q|=4.6e-16  |eps_inf - conj(eps_t)|=1.1e-15  |g g(chibar) - chi(-1) q|=9.6e-15
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 2.8e-15
+      Q2(a) c=t-1: eps_t=+1.000000-0.000000i eps_inf=+1.000000+0.000000i eps_(t-1)=+1.000000-0.000000i prod=+1.000000-0.000000i
+k=5  chi(-1)=-1  eps_t=-0.816497-0.577350i  eps_inf=-0.816497+0.577350i  prod=+1.000000-0.000000i
+      g/sqrt q=-0.816497-0.577350i  chi(-1)g(chibar)/sqrt q=-0.816497+0.577350i  |eps_t - g/sqrt q|=5.6e-16  |eps_inf - conj(eps_t)|=1.7e-15  |g g(chibar) - chi(-1) q|=1.8e-14
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 3.0e-15
+      Q2(a) c=t-1: eps_t=+0.816497+0.577350i eps_inf=-0.816497+0.577350i eps_(t-1)=-1.000000+0.000000i prod=+1.000000-0.000000i
+k=6  chi(-1)=+1  eps_t=-1.000000-0.000000i  eps_inf=-1.000000+0.000000i  prod=+1.000000-0.000000i
+      g/sqrt q=-1.000000-0.000000i  chi(-1)g(chibar)/sqrt q=-1.000000+0.000000i  |eps_t - g/sqrt q|=2.0e-15  |eps_inf - conj(eps_t)|=4.5e-16  |g g(chibar) - chi(-1) q|=8.6e-15
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 5.1e-15
+      Q2(a) c=t-1: eps_t=-1.000000+0.000000i eps_inf=-1.000000+0.000000i eps_(t-1)=+1.000000-0.000000i prod=+1.000000-0.000000i
+k=7  chi(-1)=-1  eps_t=-0.816497-0.577350i  eps_inf=-0.816497+0.577350i  prod=+1.000000-0.000000i
+      g/sqrt q=-0.816497-0.577350i  chi(-1)g(chibar)/sqrt q=-0.816497+0.577350i  |eps_t - g/sqrt q|=1.1e-16  |eps_inf - conj(eps_t)|=2.5e-16  |g g(chibar) - chi(-1) q|=1.6e-14
+      Q2(a) c∈F_q^×: max |prod-1|, |eps_t(c)-chibar(c)eps_t|, |eps_inf(c)-chi(c)eps_inf| = 4.1e-15
+      Q2(a) c=t-1: eps_t=+0.816497+0.577350i eps_inf=-0.816497+0.577350i eps_(t-1)=-1.000000+0.000000i prod=+1.000000+0.000000i
