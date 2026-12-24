@@ -1,0 +1,4 @@
+統合照合 XCVII（台帳 L147・L148、2026-12-24）
+- 4 役ともこちらの Claude（並行）。起動 19:55、終了 19:57〜19:58。依頼文は records/ledger_XCVII/integrated/request_XCVII_{A,B,C,D}.md。出力は各エージェントが /tmp/xcvii_out/ に書いた全文をそのまま写した。
+- 4 役とも、システムが文脈に CLAUDE.md とユーザーの記憶を入れていたと申告し、根拠には使っていないとした。
+- 構築側の照らし (d) は author_record_check_d.txt。
