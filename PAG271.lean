@@ -7,8 +7,9 @@ import Mathlib
 Lean にする。新規性はない（着手前の 4 点で残余は空。`notes/pag2_UN_identity_24.md` §3・§4）。
 
 読み（Lean の外。盲検の問いテスト `records/part267/blind/blind_output.md` の計算による。照合者の文脈に
-CLAUDE.md が入っていて、完全な盲検ではない）：K = F_p(t)、法 m = t、加法指標を剰余の跡、Tate の規約、
-s = 1/2 とすると、χ（(F_p[t]/(t))^× ≅ F_p^× の自明でない指標）の局所定数は
+CLAUDE.md が入っていて、完全な盲検ではない。依頼文が L = 1 と結論（法 t では大域の根数が 1）を与えていたので、
+項目 1 の「L = 1 の言い換え」は依頼文から独立ではない）：K = F_p(t)、法 m = t、加法指標を剰余の跡、Tate の規約、
+s = 1/2、指標の持ち上げは不分岐の素点 p で χ_p(p) = χ(p)（盲検の §1。逆の正規化では ε_t と ε_∞ の値が入れ替わり、積は変わらない）とすると、χ（(F_p[t]/(t))^× ≅ F_p^× の自明でない指標）の局所定数は
   素点 (t)：ε_t = g(χ)/√p、  素点 ∞：ε_∞ = χ(−1)·g(χ⁻¹)/√p、  ほかの素点：1。
 この同定はこのファイルの外で、ここでは右辺の量を定義して扱う。
 
@@ -31,11 +32,11 @@ open AddChar
 
 variable {p : ℕ} [hp : Fact p.Prime]
 
-/-- 素点 (t) の局所定数：g(χ)/√p。 -/
+/-- 素点 (t) の局所定数とする量：g(χ)/√p（同定は Lean の外、盲検の計算による）。 -/
 noncomputable def epsT (χ : MulChar (ZMod p) ℂ) : ℂ :=
   gaussSum χ (ZMod.stdAddChar (N := p)) / ((Real.sqrt p : ℝ) : ℂ)
 
-/-- 素点 ∞ の局所定数：χ(−1)·g(χ⁻¹)/√p。 -/
+/-- 素点 ∞ の局所定数とする量：χ(−1)·g(χ⁻¹)/√p（同定は Lean の外、盲検の計算による）。 -/
 noncomputable def epsInf (χ : MulChar (ZMod p) ℂ) : ℂ :=
   χ (-1) * gaussSum χ⁻¹ (ZMod.stdAddChar (N := p)) / ((Real.sqrt p : ℝ) : ℂ)
 
