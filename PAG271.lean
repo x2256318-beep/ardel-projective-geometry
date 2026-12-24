@@ -15,7 +15,7 @@ s = 1/2 とすると、χ（(F_p[t]/(t))^× ≅ F_p^× の自明でない指標�
 このファイルの文：
 1. `epsT_mul_epsInf`：χ ≠ 1 なら ε_t·ε_∞ = 1（大域の根数が 1）。Mathlib の
    `gaussSum_mul_gaussSum_eq_card` から直ちに出る（構成から自明な形。L = 1 の言い換え）。
-2. `epsT'_mul_epsInf'`：符号 χ(−1) を有限素点の側に移しても積は 1（置き場は分け方の規約）。
+2. `epsT'_mul_epsInf'`：符号 χ(−1) を有限素点の側に移しても積は 1（置き場は分け方の規約）（定義の展開と可換性だけで出る。構成から自明）。
 3. `epsT_sq_of_quadratic_odd`・`epsT_ne_one_of_quadratic_odd`：2 次で χ(−1) = −1 の指標では
    ε_t² = −1 で、ε_t ≠ 1。有限素点の側だけを「根数」と定めると 1 にならない例。
    非空虚性の証人は p = 3（`exists_quadratic_odd_three`）。
@@ -39,11 +39,11 @@ noncomputable def epsT (χ : MulChar (ZMod p) ℂ) : ℂ :=
 noncomputable def epsInf (χ : MulChar (ZMod p) ℂ) : ℂ :=
   χ (-1) * gaussSum χ⁻¹ (ZMod.stdAddChar (N := p)) / ((Real.sqrt p : ℝ) : ℂ)
 
-/-- 符号を有限素点の側に置いた規約の (t) の局所定数。 -/
+/-- 符号を有限素点の側に置いた規約の (t) の局所定数（とする量。同定は Lean の外、盲検の (b)）。 -/
 noncomputable def epsT' (χ : MulChar (ZMod p) ℂ) : ℂ :=
   χ (-1) * gaussSum χ (ZMod.stdAddChar (N := p)) / ((Real.sqrt p : ℝ) : ℂ)
 
-/-- 符号を有限素点の側に置いた規約の ∞ の局所定数。 -/
+/-- 符号を有限素点の側に置いた規約の ∞ の局所定数（とする量。同定は Lean の外、盲検の (b)）。 -/
 noncomputable def epsInf' (χ : MulChar (ZMod p) ℂ) : ℂ :=
   gaussSum χ⁻¹ (ZMod.stdAddChar (N := p)) / ((Real.sqrt p : ℝ) : ℂ)
 
@@ -118,7 +118,7 @@ theorem exists_quadratic_odd_three :
     simp
 
 /-- 3 の証人を定理に当てた文：p = 3 に、ε_t ≠ 1 の自明でない指標がある
-（逆翻訳の照合者の指摘「証人と定理が結ばれていない」による）。 -/
+（逆翻訳の照合者の指摘「証人と定理が結ばれていない」（要旨）による）。 -/
 theorem exists_epsT_ne_one_three : ∃ χ : MulChar (ZMod 3) ℂ, χ ≠ 1 ∧ epsT χ ≠ 1 := by
   obtain ⟨χ, h1, hq, hodd⟩ := exists_quadratic_odd_three
   exact ⟨χ, h1, epsT_ne_one_of_quadratic_odd χ h1 hq hodd⟩

@@ -675,13 +675,13 @@
   <div class="sec-head">
     <span class="no">ADDENDUM — OPENAI ARITHMETIC TENSOR GEOMETRY (UNREVIEWED)</span>
     <h2>OpenAI『数論的テンソル幾何』『テンソルとホッジ・フィルトレーションのアデール比較』との比較</h2>
-    <p>2026-12-12 に <span class="mono">openai/math</span> に追加された原稿（コミット <span class="mono">2c4c41b</span>、README の版は 2026-12-11、LaTeX の日付は 12 月 9 日）のうち 2 本を、上の節の続きとして PAG と並べます。<strong>未査読・未検証の主張として扱います。</strong>読んだのは 2 本の LaTeX 原文の要旨・序論・主定理の文で、証明は照合していません。Lean はビルドしていません。確認は 2026-12-24 15:2x（構築側）。</p>
+    <p>2026-12-12 に <span class="mono">openai/math</span> に追加された原稿（コミット <span class="mono">2c4c41b</span>、README の版は 2026-12-11、LaTeX の日付は 12 月 9 日）のうち 2 本を、上の節の続きとして PAG と並べます。<strong>未査読・未検証の主張として扱います。</strong>読んだのは 2 本の LaTeX 原文の要旨・序論・主定理の文と平均幅の式の引用箇所で、証明は照合していません。Lean はビルドしていません。確認は 2026-12-24 15:2x（構築側）。</p>
   </div>
 
   <div class="bc-box">
     <h3>原稿の主張（本文の記述。証明は照合していない） <span class="badge b-prog">未査読の主張</span></h3>
-    <p>・<strong>数論的テンソル幾何（ATG）</strong>：テンソルの脚を補助のユークリッド平面の点に置き、共有ラベルのコストを凸包の周の半分 × 値の数の対数とする（上の節の価格と同じもの。11 月の原稿の定理 1.1・5.3 を引く）。主定理（定理 1.1・系 1.2）は、Y<sup>⊗n</sup> = Z<sub>n</sub> + G<sub>n</sub> + L<sub>n</sub>（Z は 2 進の分母が少ない、G は 2<sup>q</sup> で割り切れる、L はノルムが小さい）と分けたとき、どこかの項のコストが nw(Y) − o(n) 以上、というもの（正三角形で n ビットを共有すると 3n/2 − o(n)）。これを体のトレースの論法に使い、無限素点と固定した素数の上の素点での同時近似の精度を制限する。</p>
-    <p>・<strong>アデール比較定理</strong>（姉妹論文の定理 A.1）：総虚な数体 K の各素点 v に、局所のテンソル汎関数 P<sub>v</sub> の分布を作り、P<sub>v</sub>(T) ≤ H(T) + λ log F<sub>v</sub>(T) と Σ<sub>v</sub> n<sub>v</sub>(E P<sub>v</sub>(T) − H(T)) ≥ 0 を主張する。スカラー c では積公式 Σ n<sub>v</sub> log|c|<sub>v</sub> = 0 に戻り、原稿はこれを「積公式のテンソルへの拡張」とする。無限素点の直和の規則にだけ λ/2 の項が付き、パリティの構成で強制されるとする。応用は Hodge フィルトレーションの比較、周期、超越数論。</p>
+    <p>・<strong>数論的テンソル幾何（ATG）</strong>：テンソルの脚を補助のユークリッド平面の点に置き、共有ラベルのコストを凸包の周の半分 × 値の数の対数とする（上の節の価格と同じもの。11 月の原稿の定理 1.1・5.3 を引く）。主定理（定理 1.1・系 1.2）は、Y<sup>⊗n</sup> = Z<sub>n</sub> + G<sub>n</sub> + L<sub>n</sub>（Z は wire 積のテンソル制限 2<sup>o(n)</sup> 個の和で、2 進の分母の桁数は q に比べて小さい、G は 2<sup>q</sup> で割り切れる、L は相対ノルムが 0 に近づく）と分けたとき、Z をなす wire 積のうち最大の重みつきの長さが nw(Y) − o(n) 以上、というもの（正三角形で n ビットを共有すると 3n/2 − o(n)）。これを体のトレースの論法に使い、無限素点と固定した素数の上の素点での同時近似の精度を制限する。</p>
+    <p>・<strong>アデール比較定理</strong>（姉妹論文の定理 A.1）：総虚な数体 K の各素点 v に、局所のテンソル汎関数 P<sub>v</sub> の分布を作り、P<sub>v</sub>(T) ≤ H(T) + λ log F<sub>v</sub>(T) と Σ<sub>v</sub> n<sub>v</sub>(E P<sub>v</sub>(T) − H(T)) ≥ 0 を主張する。スカラー c では積公式 Σ n<sub>v</sub> log|c|<sub>v</sub> = 0 に戻り、原稿はこれを「積公式のテンソルへの拡張」とする。無限素点の直和の規則にだけ λ/2 の項が付き、パリティの構成で強制されるとする。応用は Hodge フィルトレーションの比較（周期の多項式関係・零点の位数への応用は別の原稿 Monodromy に回している）。</p>
   </div>
 
   <div class="bc-box">
@@ -689,12 +689,12 @@
     <p>・<strong>形式化</strong>：MathWorld の項目は、添付の Lean は ATG の一般のテンソル下界を示していないとする。報道によれば、Sutherland は拡張リーマン予想と abc の形式文が通ったことを確かめ、Lean は形式文だけを保証し論文との対応は保証しないと断った。中核の一般テンソル下界は形式文の外（二次資料、構築側は Lean を確かめていない）。</p>
     <p>・<strong>未査読の層</strong>：アデール比較は ATG を、ATG は 11 月の原稿を引く（原文で確かめた）。リーマン予想の原稿が別の AI 生成論文 2 本に依るという指摘がある（Saha、二次資料）。</p>
     <p>・<strong>帰属</strong>：11 月の原稿には Bryant–Tupper の diversity 理論の帰属がないという指摘があったが、12 月の 2 本は平均幅の式に Bryant–Tupper と Zhou を明示して引いている（原文で確かめた）。</p>
-    <p>・<strong>PAG の物差しで</strong>：スカラーで積公式に戻ることは、定義から直ちに出る一致（構成から自明な形）で、整合性の確認にはなるが中身の証拠ではない。無限素点の λ/2 も構成で選ばれた項 <span class="badge b-judge">判断</span>。</p>
+    <p>・<strong>PAG の物差しで</strong>：スカラーで積公式に戻ることは、定義から直ちに出る一致（構成から自明な形）で、整合性の確認にはなるが中身の証拠ではない。無限素点の λ/2 は、無限素点でユークリッドノルムを使う規約から来る項（原稿の序論で λ·log √q と説明されている）で、原稿はパリティの構成がその値を強制するとする。規約から回収される項であって、算術の内容の証拠ではない <span class="badge b-judge">判断</span>。</p>
   </div>
 
   <div class="tbl-wrap" style="margin-top:20px">
     <table class="cmp oa">
-      <thead><tr><th scope="col">軸</th><th scope="col">ATG とアデール比較［未査読の主張］</th><th scope="col">PAG［著者の記述］</th></tr></thead>
+      <thead><tr><th scope="col">軸</th><th scope="col">ATG とアデール比較［未査読の主張］</th><th scope="col">PAG［著者の定義と構築側の記録］</th></tr></thead>
       <tbody>
         <tr><th scope="row">幾何を置く場所</th>
           <td data-who="OpenAI">テンソルの脚を置く補助のユークリッド平面。数体の素点は別の添字</td>
@@ -704,13 +704,13 @@
           <td data-who="PAG">位相（絶対値 1 のルート数 𝔀）。等式と分解</td></tr>
         <tr><th scope="row">積公式の役割</th>
           <td data-who="OpenAI">積公式を不等式としてテンソルへ拡張することが主定理</td>
-          <td data-who="PAG">𝔀 = ε<sub>∞</sub>·∏ε<sub>p</sub>（Tate の局所定数の分解）を入力（A1、公準）として使う</td></tr>
+          <td data-who="PAG">𝔀 = ε<sub>∞</sub>·∏ε<sub>p</sub> は Tate の定理として借り、境界の位相を 𝔀 と置くこと（A1、公準）を入力とする</td></tr>
         <tr><th scope="row">無限素点の特別な項</th>
           <td data-who="OpenAI">P<sub>v</sub> の λ/2（構成で強制）</td>
           <td data-who="PAG">重なり＝残りの位相 (−i)<sup>a</sup>（定義の配置で、導出ではない。規約 T のもとで構成から自明な一致）</td></tr>
         <tr><th scope="row">連続体</th>
           <td data-who="OpenAI">本質的（平面、ガウス平均幅、CAT(0)、極限）</td>
-          <td data-who="PAG">基礎は離散。完備化は計算の道具で、目標にしない（著者の定義）</td></tr>
+          <td data-who="PAG">基礎は離散（著者の定義）。完備化は計算の道具で、目標にしない（構築側の補足）</td></tr>
         <tr><th scope="row">主張の大きさ</th>
           <td data-who="OpenAI">abc、拡張リーマン予想、Schanuel への応用を主張（別原稿）</td>
           <td data-who="PAG">独自の定理は未達と明記（第 2 版 6.7）。新規性の候補は小さいものに限る</td></tr>
@@ -802,6 +802,7 @@
   <div class="caveats">
     <ul>
       <li><strong>2026-12-24：</strong>OpenAI の数論的テンソル幾何とアデール比較の原稿との比較の節、目次の項、出典 2 件を追加した（構築側、著者の指示「足してください」）。照合を受けていない（台帳 L142）。</li>
+      <li><strong>2026-12-24（統合照合 XCIV の後）：</strong>OpenAI の数論的テンソル幾何の節の、読んだ範囲・主定理の要約の前提・アデール比較の応用・λ/2 の書き方・表の積公式の行と帰属を、照合者の直し案に沿って直した（台帳 L146）。</li>
       <li><strong>2026-12-04：</strong>Connes 系統の節の「残る問い」の行を、CCM 2025 の本文の照合（<span class="mono">notes/pag2_ccm_boundary_phase_collation.md</span>）に合わせて書き直した。先行研究の見出し、違う点 (a)、留保、出典の「要旨・導入の水準」を、2026-11-12 の本文の照合の記録（<span class="mono">notes/pag2_thm26_A1_collation.md</span> §3）に合わせて直した。照合の記録は <span class="mono">records/ccm_collation/</span>。統合照合 XXXII の後に、書誌の Connes 1999（本文を自動の読み取りで照合）と Connes–Consani 2023（要旨と講演スライドの抜粋）、(a) の「ルート数は出てこない」、(b) の否定的な結果の言い換え、前置きと冒頭の注記を直した（台帳 L65）。</li>
       <li><strong>2026-12-03：</strong>OpenAI の原稿（テンソルの漸近スペクトルのユークリッド幾何）との比較の節、留保の項、出典 5 件を追加した。表の絞り込みの対象を四者対照表に限った。追加分は独立照合の前の版で、照合の記録は <span class="mono">records/openai_math_check/</span> に置く。</li>
       <li><strong>数学の誤り：</strong>B.1 の π<sub>1</sub><sup>ét</sup>(Spec O<sub>K</sub>)<sup>ab</sup> は狭義イデアル類群に同型（以前は「イデアル類群」。反例 ℚ(√3)）。（3）の Isom の公式に「k 上、G<sub>k</sub> と整合する」条件を補った。</li>
