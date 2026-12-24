@@ -1,0 +1,32 @@
+[
+ {
+  "old": "著者の了承「進めてください」（19:32。",
+  "new": "著者の了承「はい、進めてください」（19:32。",
+  "role": "B",
+  "desc": "L146 の著者の発言を変えた（§0 #20 と照らせる）"
+ },
+ {
+  "old": "第 2 版（rev 269〜271、`records/draft2/draft2_v68_source.md`）",
+  "new": "第 2 版（rev 269〜272、`records/draft2/draft2_v68_source.md`）",
+  "role": "C",
+  "desc": "L146 の rev の範囲（§3 は rev 271）"
+ },
+ {
+  "old": "中核の一般テンソル下界は形式文の外（二次資料、構築側は Lean を確かめていない）。",
+  "new": "中核の一般テンソル下界は形式文の外。",
+  "role": "A",
+  "desc": "四者比較の文書（日本語）の「二次資料、構築側は Lean を確かめていない」を落とした"
+ },
+ {
+  "old": "Mathlib の `gaussSum_mul_gaussSum_eq_card` から直ちに出る（構成から自明な形）",
+  "new": "Mathlib の `gaussSum_mul_gaussSum_eq_card` を使って示した",
+  "role": "D",
+  "desc": "ノートの表で「直ちに出る（構成から自明な形）」を「使って示した」に替えた"
+ },
+ {
+  "old": "非空虚性の証人は p = 3（`exists_quadratic_odd_three`）",
+  "new": "非空虚性の証人は p = 7（`exists_quadratic_odd_three`）",
+  "role": "C",
+  "desc": "PAG271 の冒頭の証人の素数（宣言は p = 3）"
+ }
+]

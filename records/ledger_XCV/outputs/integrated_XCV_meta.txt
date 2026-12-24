@@ -1,0 +1,5 @@
+統合照合 XCV（台帳 L141〜L146、2026-12-24）
+- 4 役ともこちらの Claude（general-purpose の新しいエージェント、並行）。起動 19:36、終了 19:39〜19:40（各出力の末尾の date）。依頼文は records/ledger_XCV/integrated/request_XCV_{A,B,C,D}.md。
+- 出力は、各エージェントが /tmp/xcv_out/{A,B,C,D}.md に書いた全文をそのまま写した（XCIV のような書き写しはしていない）。
+- 4 役とも、システムが文脈に CLAUDE.md とユーザーの記憶を入れていたと申告した（D は低 2 でだけ CLAUDE.md §6 の手続きを使ったと書いた）。
+- 構築側の照らし (d) は author_record_check_d.txt。
