@@ -14,7 +14,7 @@ A と B が違う純テンソルの入力があることを出す。
 ログは `records/part266/compile_PAG270_witness_run1.log`）。警告 2 件（`haveI` と非推奨の `if_neg`）を直した版
 （コミット d6b8db6）は、同じ環境で警告 0 で通った（ログは `records/part266/compile_PAG270_witness_run2.log`）。
 その後に変えたのはこの冒頭のコメントと置き場所（`drafts/` からルートへ）だけ。形式文の逆翻訳は
-`records/part266/witness_check/`（食い違いなし。値 0 と 45/4 は、チャートの外を 0 で延ばす規約による）。短期層で、件数の外。
+`records/part266/witness_check/`（照合者 1 人の逆翻訳を構築側が意図と照らし、食い違いなし。照合者の文脈に CLAUDE.md が入っていて、完全な盲検ではない。値 0 と 45/4 は、チャートの外を 0 で延ばす規約による）。短期層で、件数の外。
 -/
 
 namespace PAG.Part270.Witness
