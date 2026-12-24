@@ -1,0 +1,4 @@
+統合照合 XCVI（台帳 L146・L147、2026-12-24）
+- 4 役ともこちらの Claude（並行）。起動 19:46、終了 19:48〜19:49。依頼文は records/ledger_XCVI/integrated/request_XCVI_{A,B,C,D}.md。出力は各エージェントが /tmp/xcvi_out/ に書いた全文をそのまま写した。
+- 4 役とも、システムが文脈に CLAUDE.md とユーザーの記憶を入れていたと申告し、根拠には使っていないとした。
+- 構築側の照らし (d) は author_record_check_d.txt。D の高 1 は構築側が別に計算して確かめた（builder_swap_check.py・.log）。
