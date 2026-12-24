@@ -74,7 +74,6 @@ theorem epsT_mul_epsInf (χ : MulChar (ZMod p) ℂ) (hχ : χ ≠ 1) :
   rw [div_mul_div_comm, sqrt_mul_sqrt]
   have hp0 : (p : ℂ) ≠ 0 := by exact_mod_cast hp.out.ne_zero
   rw [div_eq_one_iff_eq hp0, ← h1]
-  ring
 
 /-- **2.** 符号 χ(−1) を有限素点の側に置いても積は同じ。 -/
 theorem epsT'_mul_epsInf' (χ : MulChar (ZMod p) ℂ) :
